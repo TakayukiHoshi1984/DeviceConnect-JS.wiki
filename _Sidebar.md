@@ -21,3 +21,4 @@
  * [[2.19.System]]
  * [[2.20.Touch]]
  * [[2.21.Vibration]]
+* [[3.dConnectSDKForJavascriptTest]]
