@@ -31,4 +31,6 @@
  * [[2.29.Touch]]
  * [[2.30.Vibration]]
  * [[2.31.PowerMeter]]
+ * [[2.32.Humidity]]
+ * [[2.33.Illuminance]]
 * [[3.dConnectSDKForJavascriptTest]]
