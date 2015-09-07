@@ -33,4 +33,5 @@
  * [[2.31.PowerMeter]]
  * [[2.32.Humidity]]
  * [[2.33.Illuminance]]
+ * [[2.34.TV]]
 * [[3.dConnectSDKForJavascriptTest]]
