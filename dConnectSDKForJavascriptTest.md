@@ -61,16 +61,16 @@ Android端末のChromeブラウザから、以下のURLを開いてください�
 file:///sdcard/test/index.html
 ```
 
-<a href="dConnectSDKForJavascriptTest/image01.png" target="_blank">
-<img src="dConnectSDKForJavascriptTest/image01.png" border="0"
+<a href="img_dConnectSDKForJavascriptTest/image01.png" target="_blank">
+<img src="img_dConnectSDKForJavascriptTest/image01.png" border="0"
  width="250" height="350" alt="" /></a>
 
 テストを行うデバイスのリンクをクリックすると、そのデバイスに対してのテストが開始されます。
 
 ※PC上のブラウザからテストを行うときは、スマートフォン上のDevice Connect ManagerのAllow External IPの設定をONにしてください。<br>
 
-<a href="dConnectSDKForJavascriptTest/image02.png" target="_blank">
-<img src="dConnectSDKForJavascriptTest/image02.png" border="0"
+<a href="img_dConnectSDKForJavascriptTest/image02.png" target="_blank">
+<img src="img_dConnectSDKForJavascriptTest/image02.png" border="0"
  width="350" height="274" alt="" /></a>
 
 ### <a name="section2.1">2.1 iOS<br>
