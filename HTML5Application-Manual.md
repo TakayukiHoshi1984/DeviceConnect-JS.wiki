@@ -51,14 +51,14 @@ Device Connectで、サポートしている標準Profileを以下に示しま�
 
 Device Connectに接続し値を取得するサンプルを作りながら解説していきます。Device Connectでは、HTML5で開発されるアプリケーションは、スマートデバイス内のローカルに起動しているHTTPサーバに問い合わせをおこなう事で、ハードウェアの操作や、情報取得を行う事が可能です。
 
-<a href="HTMLApplicationManual/image1.png" target="_blank">
-<img src="HTMLApplicationManual/image1.png" border="0"
+<a href="img_HTMLApplicationManual/image1.png" target="_blank">
+<img src="img_HTMLApplicationManual/image1.png" border="0"
  width="808" height="290" alt="" /></a><br>
 <center>図1. Device Connect Managerへの問い合わせ</center>
 
 
 
-### <a name="section2_3">2.3 サンプルの作成 
+### <a name="section2_3">2.3 サンプルの作成
 それでは、簡単なサンプルを作りながら解説していきます。JavaScriptで、Ajaxを用いて、Device Connect Managerに問い合わせし、結果のJSONを取得するサンプルを作成します。下記のindex.htmlを入力し、任意のサーバにアップロードします。
 <br>
 <br>
@@ -97,24 +97,24 @@ index.html<br>
 任意のサーバにアップロードしたindex.html に、AndroidのChromeブラウザを起動し、接続します。ボタンを押して、Device ConnectのVersionが取得できたら成功です。
 
 
-<center><a href="HTMLApplicationManual/image2.png" target="_blank">
-<img src="HTMLApplicationManual/image2.png" border="0"
+<center><a href="img_HTMLApplicationManual/image2.png" target="_blank">
+<img src="img_HTMLApplicationManual/image2.png" border="0"
  width="272" height="255" alt="" /></a></center>
  <br>
- 
+
  Requestでは、Host名とURIを指定し、HTTP 1.1のGETプロトコルでDevice Connect Managerに問い合わせをおこないます。Responseで、問い合わせに対する返答が、JSONフォーマットで返ってきます。<br>
  <br>
- 
+
  Request<br>
- 
+
  ```html
  GET /gotapi/availability HTTP/1.1
  Host: 127.0.0.1:4035
  ```
- 
+
  <br>
  Response<br>
- 
+
 ```xml
 {
      "product":"Device Connect Manager",
@@ -123,8 +123,8 @@ index.html<br>
      "result":0,
 }
 ```
- 
- 
+
+
 
 ## <a name="section3">3. SDKを用いたHTML5アプリケーションの開発
 Device Connectとの通信には、いくつかの手順を行う必要があります。Androidでアプリケーションを開発する際に、最初にAccessTokenを取得します。また、接続したハードウェアのServiceIdをService Discovery Profileにアクセスして取得します。AccessTokenとServiceIdを用いて、操作したいハードウェアのプラグインに対して処理の送信が可能となります。
@@ -132,7 +132,7 @@ Device Connectとの通信には、いくつかの手順を行う必要があり
 <center><a href="https://raw.githubusercontent.com/wiki/DeviceConnect/DeviceConnect-Android/DeviceConnectApplicationManual/image12.png" target="_blank">
 <img src="https://raw.githubusercontent.com/wiki/DeviceConnect/DeviceConnect-Android/DeviceConnectApplicationManual/image12.png" border="0"
  width="202" height="226" alt=""/></a></center><br>
- 
+
 
 ### <a name="section3_1">3.1. AccessTokenをDevice Connectから取得
 Device Connectにアクセスするアプリは、OAuth(Local)認証で用いるAccessTokenを、Device Connect Managerより発行してもらう必要があります。本サンプルから、Device Connect SDK JavaScript版を用いて解説します。<br>
@@ -177,7 +177,7 @@ function authorization(){
     		"serviceinformation", "servicediscovery");
 
 
-     dConnect.authorization(scopes, myAppName, 
+     dConnect.authorization(scopes, myAppName,
         function(clientId, newAccessToken) {
                 // accessToken
                 accessToken = newAccessToken;
@@ -201,11 +201,11 @@ function authorization(){
 ```
 
 
-<center><a href="HTMLApplicationManual/image4.png" target="_blank">
-<img src="HTMLApplicationManual/image4.png" border="0"
+<center><a href="img_HTMLApplicationManual/image4.png" target="_blank">
+<img src="img_HTMLApplicationManual/image4.png" border="0"
  width="466" height="274" alt=""/></a></center><br>
 これでAccessTokenが取得できます。
- 
+
 
 ### <a name="section3_2">3.2. ServiceIDの取得
 
@@ -248,11 +248,11 @@ index.html
             <input data-icon="grid" data-inline="true" data-mini="true" onclick="javascript:authorization();" type="button" value="accessToken" />
             <input data-icon="grid" data-inline="true" data-mini="true" onclick="javascript:searchDevice();" type="button" value="Search Devices" />
         </div>
-        
+
         <ul class="list" data-role="listview" id="list"></ul>
     </div>    
 </body>  
-            
+
 </hrml>
 ```
 
@@ -274,7 +274,7 @@ function authorization(){
     		"serviceinformation", "servicediscovery");
 
 
-       dConnect.authorization(scopes, myAppName, 
+       dConnect.authorization(scopes, myAppName,
     	function(clientId, newAccessToken) {
     			// accessToken
     			accessToken = newAccessToken;
@@ -310,8 +310,8 @@ function searchDevice() {
 ```
 
 <center>
-<a href="HTMLApplicationManual/image5.png" target="_blank">
-<img src="HTMLApplicationManual/image5.png" border="0"
+<a href="img_HTMLApplicationManual/image5.png" target="_blank">
+<img src="img_HTMLApplicationManual/image5.png" border="0"
  width="322" height="262" alt="" /></a>
 </center><br>
 これで、デバイスの一覧が取得できました。<br>
@@ -323,8 +323,8 @@ function searchDevice() {
 ```
 
 ServiceIdとプラグインの箇所には、Service Discovery Profileで取得した、Device Connectから接続可能なデバイスのServiceIdとプラグイン名が挿入されます。次の章では、searchServiceInformation(serviceId)で、serviceIdで指定したデバイスのProfile一覧を取得します。
- 
- 
+
+
 ### <a name="section3_3">3.3.デバイスプラグインのRESTfulでの問い合わせ処理実装
 
 ここまでの実装で取得した「AccessToken」「ServiceId」を使用して、デバイスプラグインへRESTfulでの問い合わせ処理の実装を行います。<br>
@@ -362,7 +362,7 @@ function authorization(){
     		"serviceinformation", "servicediscovery");
 
 
-       dConnect.authorization(scopes, myAppName, 
+       dConnect.authorization(scopes, myAppName,
     	function(clientId, newAccessToken) {
     			// accessToken
     			accessToken = newAccessToken;
@@ -470,8 +470,8 @@ URIが、POSTの場合はdConnect.post()を、PUTの場合はdConnect.put()を�
 
 ここまでの作成を終えた後、このサンプルをインストールして起動すると、以下のような画面が表示されます。
 
-<center><a href="HTMLApplicationManual/image6.png" target="_blank">
-<img src="HTMLApplicationManual/image6.png" border="0"
+<center><a href="img_HTMLApplicationManual/image6.png" target="_blank">
+<img src="img_HTMLApplicationManual/image6.png" border="0"
  width="270" height="480" alt="" /></a></center>
 
 
@@ -522,13 +522,13 @@ index.html
             <input data-icon="grid" data-inline="true" data-mini="true" onclick="javascript:authorization();" type="button" value="accessToken" />
             <input data-icon="grid" data-inline="true" data-mini="true" onclick="javascript:searchDevice();" type="button" value="Search Devices" />
         </div>
-        
+
         <ul class="list" data-role="listview" id="list"></ul>
-        
+
         <div id="result" data-theme="a"></div>
     </div>    
 </body>  
-            
+
 </hrml>
 ```
 
@@ -550,7 +550,7 @@ function authorization(){
     		"serviceinformation", "servicediscovery");
 
 
-       dConnect.authorization(scopes, myAppName, 
+       dConnect.authorization(scopes, myAppName,
     	function(clientId, newAccessToken) {
     			// accessToken
     			accessToken = newAccessToken;
@@ -619,7 +619,7 @@ function searchServiceInformation(serviceId) {
 function searchProfile(serviceId, profile) {
    	if (profile == "mediastream_recording") {
         doTakePhoto(serviceId);
-    } 
+    }
 }
 
 // 写真を撮影しWebに表示
@@ -654,7 +654,7 @@ function doTakePhoto(serviceId) {
 Profile一覧から、mediastream_recordingを選択すると写真の撮影が行われ、ページの一番下に撮影した画像が表示されます。
 
 <center>
-<a href="HTMLApplicationManual/image7.png" target="_blank">
-<img src="HTMLApplicationManual/image7.png" border="0"
+<a href="img_HTMLApplicationManual/image7.png" target="_blank">
+<img src="img_HTMLApplicationManual/image7.png" border="0"
  width="466" height="274" alt="" /></a>
 </center>
