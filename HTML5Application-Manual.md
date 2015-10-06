@@ -476,7 +476,7 @@ URIが、POSTの場合はdConnect.post()を、PUTの場合はdConnect.put()を�
 
 
 ここから先は、Host Pluginが必須になります。mediastream_recordingプロファイルが選択され、Hostプラグインが写真を撮影し、撮影した写真をブラウザに表示するサンプルを作成します。　
- Host Pluginのインストール方法は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android/wiki/2.3.Host)などを参考にしてください。
+ Host Pluginのインストール方法は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android/wiki/Host-Build)などを参考にしてください。
 
 <br>
 <br>
