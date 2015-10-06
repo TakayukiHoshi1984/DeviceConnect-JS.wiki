@@ -4,7 +4,7 @@
 |:--|:--|
 |[[AirConditioner|AirConditioner-Profile]]|エアーコンディショナー機器の操作機能を提供するprofile|
 |[[Authorization|Authorization-Profile]]|Local OAuthのクライアント操作機能を提供するProfile|
-|[[Availability|Availability-Profile]]|ホストデバイス上でDevice Connect Managerが起動しているかどうかを確認する機能を提供するAPI|
+|[[Availability|Availability-Profile]]|ホストデバイス上でDevice Connect Managerが起動しているかどうかを確認する機能を提供するProfile|
 |[[Battery|Battery-Profile]]|バッテリー情報取得機能を提供するProfile|
 |[[Camera|Camera-Profile]]|ズーム操作機能を提供するProfile|
 |[[Canvas|Canvas-Profile]]|画像の描画・削除機能を提供するProfile|
