@@ -8,7 +8,7 @@
 |[[Battery|Battery-Profile]]|バッテリー情報取得機能を提供するProfile|
 |[[Camera|Camera-Profile]]|ズーム操作機能を提供するProfile|
 |[[Canvas|Canvas-Profile]]|画像の描画・削除機能を提供するProfile|
-|Connect|ネットワーク接続情報を提供するProfile|
+|[[Connect|Connect-Profile]]|ネットワーク接続情報を提供するProfile|
 |[[DeviceOrientation|DeviceOrientation-Profile]]|センサー情報取得機能を提供するProfile|
 |[[Dice|Dice-Profile]]|Dice+が搭載するセンサー情報取得機能を提供するProfile|
 |[[DriveController|DriveController-Profile]]|駆動指示機能を提供するProfile|
