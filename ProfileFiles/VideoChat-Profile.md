@@ -486,7 +486,7 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
     <td colspan="2">oncall</td>
     <td>array</td>
     <td>-</td>
-    <td>通話を開始したデバイスの情報の配列。<br>グループチャット開始時は通話相手のデバイスが複数になる。</td>
+    <td>通話を開始したデバイスの情報の配列。</td>
   </tr>
   <tr>
     <td>デバイス名</td>
