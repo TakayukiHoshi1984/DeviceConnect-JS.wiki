@@ -440,7 +440,7 @@ PUT  http://localhost:4035/gotapi/videochat/incoming
 |VideoChat OnCall Event API|2.0.0|同期I/F|
 
 ### 概要
-通話開始イベントを受領する。。
+通話開始イベントを受領する。
 
 ### リクエスト
 |HTTPメソッド|URI|
