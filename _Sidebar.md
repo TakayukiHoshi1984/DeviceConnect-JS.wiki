@@ -38,4 +38,5 @@
         * 33 [[Touch|Touch-Profile]]
         * 34 [[TV|TV-Profile]]
         * 35 [[Vibration|Vibration-Profile]]
+        * 36 [[VideoChat|VideoChat-Profile]]
 1. [[dConnectSDKForJavascriptTest]]

@@ -37,3 +37,4 @@
 |[[Touch|Touch-Profile]]|タッチイベントを通知する機能を提供するProfile|
 |[[TV|TV-Profile]]|TV機器を操作する機能を提供するProfile|
 |[[Vibration|Vibration-Profile]]|バイブレーション操作機能を提供するProfile|
+|[[VideoChat|VideoChat-Profile]]|ビデオチャット機能を提供するProfile|
