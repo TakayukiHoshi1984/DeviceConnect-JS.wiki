@@ -131,7 +131,7 @@ PUT  http://localhost:4035/gotapi/videochat/profile
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイスのID|
-|アドレスID|addressId|string|○|指定しない場合は、接続できるすべてのアドレスを返却する<br>指定した場合は、接続先アドレスに対応する情報のみ取得できる|
+|アドレスID|addressId|string|-|指定しない場合は、接続できるすべてのアドレスを返却する<br>指定した場合は、接続先アドレスに対応する情報のみ取得できる|
 |コンフィグ|config|string|○|必要に応じてAPIキーなどを格納する任意の文字列|
 
 ### レスポンス
@@ -242,8 +242,7 @@ VideoChatの接続を行う。
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイスのID|
-|接続先アドレスID|addressId|string|○|接続先のアドレス。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
-|接続先グループID|groupId|string|○|接続先のアドレス。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
+|接続先アドレスID|addressId|string|-|接続先のアドレス|
 |映像リソースURI|video|string|○|<ul><li>true: デバイス標準のカメラから取得できる映像を利用する。</li><li>false: 映像リソースを利用しない。<li>URI: 指定されたURIの映像リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |音声リソースURI|audio|string|○|<ul><li>true: デバイス標準のマイクから取得できる映像を利用する。</li><li>false: 音声リソースを利用しない。</li><li>URL: 指定されたURIの音声リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |コンフィグ|config|string|○|必要に応じてAPIキーなどを格納する任意の文字列|
@@ -294,8 +293,7 @@ POST  http://localhost:4035/gotapi/videochat/call
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイスのID|
-|接続先アドレスID|addressId|string|○|接続先のアドレス。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
-|接続先グループID|groupId|string|○|接続先のグループ。<br>addressIdとgroupIdの両方を省略した場合はエラーになる。|
+|接続先アドレスID|addressId|string|-|接続先のアドレス|
 |コンフィグ|config|string|○|必要に応じてAPIキーなどを格納する任意の文字列|
 
 
@@ -405,14 +403,6 @@ PUT  http://localhost:4035/gotapi/videochat/incoming
     <td>string</td>
     <td>-</td>
     <td>発信元デバイスのアドレス。</td>
-  </tr>
-  <tr>
-    <td>接続先グループID</td>
-    <td></td>
-    <td>groupId</td>
-    <td>string</td>
-    <td>-</td>
-    <td>発信元デバイスが参加しようとしているグループ。</td>
   </tr>
 </table>
 
@@ -621,16 +611,8 @@ PUT  http://localhost:4035/gotapi/videochat/hangup
     <td></td>
     <td>addressId</td>
     <td>string</td>
-    <td>○</td>
-    <td>発信元デバイスのアドレス。<br>addressIdが省略された場合には、groupIdが格納される。</td>
-  </tr>
-  <tr>
-    <td>接続先グループID</td>
-    <td></td>
-    <td>groupId</td>
-    <td>string</td>
-    <td>○</td>
-    <td>発信元デバイスが参加しようとしているグループ。<br>groupIdが省略された場合には、addressIdが格納される。</td>
+    <td>-</td>
+    <td>発信元デバイスのアドレス</td>
   </tr>
 </table>
 
