@@ -6,13 +6,13 @@
 |[VideoChat Update Profile API](#videochat_update_profile)|プロフィール情報を更新する。|
 |[VideoChat Get Address API](#videochat_get_address)|接続先のアドレス一覧を取得する。|
 |[VideoChat Call API](#videochat_call)|VideoChatの接続を行う。|
-|[VideoChat Stop Call API](#videochat_stop_call)|接続中のVideoChatの切断を行う。|
+|[VideoChat Stop Call API](#videochat_stop_call)|接続中のビデオチャットの切断を行う。|
 |[VideoChat Incoming Event API](#videochat_incoming)|他デバイスからの着信イベントを受領する。|
 |[VideoChat OnCall Event API](#videochat_oncall)|通話開始イベントを受領する。|
 |[VideoChat Hangup Event API](#videochat_hangup)|切断イベントを受領する。|
 
 ## 機能概要
-スマートデバイスが持つ VideoChat を操作する機能を提供する。
+スマートデバイスが持つビデオチャットを操作する機能を提供する。
 
 ## 参考API
 なし
