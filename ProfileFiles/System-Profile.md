@@ -125,7 +125,7 @@ GET  http://localhost:4035/gotapi/system
     "supports":[
         "authorization",
         "availability",
-        "service_discovery",
+        "servicediscovery",
     	"serviceinfomation",
         "system"
     ],
@@ -137,7 +137,7 @@ GET  http://localhost:4035/gotapi/system
            "supports": [
                "authorization",
                "battery",
-               "service_discovery",
+               "servicediscovery",
                "serviceinfomation",
                "system"
            ],
@@ -150,7 +150,7 @@ GET  http://localhost:4035/gotapi/system
            "supports": [
                "authorization",
                "light",
-               "service_discovery",
+               "servicediscovery",
                "serviceinfomation",
                "system"
            ],
