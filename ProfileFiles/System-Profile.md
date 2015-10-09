@@ -120,21 +120,41 @@ GET  http://localhost:4035/gotapi/system
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "version":"1.0",
     "supports":[
-        "network_service_discovery",
+        "authorization",
+        "availability",
+        "service_discovery",
+    	"serviceinfomation",
         "system"
     ],
    "plugins": [
        {
            "id": "xxx1.localhost.deviceconnect.org",
-           "name": "Exampleデバイスプラグイン"
+           "name": "Exampleデバイスプラグイン",
+           "version": "1.0.0",
+           "supports": [
+               "authorization",
+               "battery",
+               "service_discovery",
+               "serviceinfomation",
+               "system"
+           ],
+           "packageName": "com.example.deviceplugin"
        },
        {
            "id": "xxx2.localhost.deviceconnect.org",
-           "name": "Sampleデバイスプラグイン"
+           "name": "Sampleデバイスプラグイン",
+           "version": "1.0.0",
+           "supports": [
+               "authorization",
+               "light",
+               "service_discovery",
+               "serviceinfomation",
+               "system"
+           ],
+           "packageName": "com.sample.deviceplugin"
        }
    ]
 }
@@ -184,7 +204,6 @@ PUT  http://localhost:4035/gotapi/system/device/wakeup					```
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -228,7 +247,6 @@ DELETE  http://localhost:4035/gotapi/system/events?sessionKey=xxx&accessToken=xx
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -268,7 +286,6 @@ PUT  http://localhost:4035/gotapi/system/keyword
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
