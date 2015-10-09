@@ -71,7 +71,7 @@ Device Connect ManagerのバージョンやサポートするAPI一覧、イン�
   </tr>
   <tr>
     <td>属性値</td>
-    <td rowspan="4"></td>
+    <td rowspan="5"></td>
     <td>id</td>
     <td>string</td>
     <td>-</td>
