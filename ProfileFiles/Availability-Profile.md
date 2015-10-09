@@ -48,7 +48,6 @@ GET http://localhost:4035/gotapi/availability
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```

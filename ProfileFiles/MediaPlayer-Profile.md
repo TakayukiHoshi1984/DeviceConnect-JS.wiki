@@ -65,7 +65,6 @@ PUT  http://localhost:4035/gotapi/media_player/media
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -217,7 +216,6 @@ GET  http://localhost:4035/gotapi/media_player/media?serviceId=xxxxx.localhost.d
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "mimeType":"audio/mpeg",
     "title" : "Artificial Horizon",
@@ -401,7 +399,6 @@ GET  http://localhost:4035/gotapi/media_player/media_llist?serviceId=xxxxx.local
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "count”:2,
     "media":
@@ -486,7 +483,6 @@ GET  http://localhost:4035/gotapi/media_play/play_status?serviceId=xxxxx.localho
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "status": "play"
 }
@@ -535,7 +531,6 @@ PUT  http://localhost:4035/gotapi/media_player/play
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -584,7 +579,6 @@ PUT  http://localhost:4035/gotapi/media_player/stop
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -632,7 +626,6 @@ PUT  http://localhost:4035/gotapi/media_player/pause
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -681,7 +674,6 @@ PUT  http://localhost:4035/gotapi/media_player/resume
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -730,7 +722,6 @@ PUT  http://localhost:4035/gotapi/media_player/seek
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -770,7 +761,6 @@ GET  http://localhost:4035/gotapi/media_player/seek?serviceId=xxxxx.localhost.de
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "pos": 180
 }
@@ -821,7 +811,6 @@ PUT  http://localhost:4035/gotapi/media_player/volume
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -860,7 +849,6 @@ GET  http://localhost:4035/gotapi/media_player/volume?serviceId=xxxxx.localhost.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "volume" : 0.7
 }
@@ -907,7 +895,6 @@ PUT  http://localhost:4035/gotapi/media_player/mute
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -945,7 +932,6 @@ DELETE  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -983,7 +969,6 @@ GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.de
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "mute" : false
 }
@@ -1091,7 +1076,6 @@ GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.de
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi"
     "profile" : "media_player",

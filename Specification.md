@@ -106,7 +106,6 @@ Device Connect Managerはレスポンスを返却する際に下記のパラメ�
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "playStatus":{
         "mediaId":"mid001",

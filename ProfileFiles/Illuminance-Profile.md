@@ -46,7 +46,6 @@ GET http://localhost:4035/gotapi/illuminance?servieId=localhost.dconnect.com&acc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "illuminance":250
 }

@@ -39,7 +39,6 @@ Device Connect RESTful APIのイベントAPIの基底となるフレームワー
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "deviceorientation",
@@ -111,7 +110,6 @@ PUT http://localhost:4035/gotapi/deviceorientation/ondeviceorientation
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -156,7 +154,6 @@ DELETE http://localhost:4035/gotapi/deviceorientation/ondeviceorientation?servic
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```

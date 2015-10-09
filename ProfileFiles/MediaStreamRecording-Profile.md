@@ -133,7 +133,6 @@ GET  http://localhost:4035/gotapi/mediastream_recording/mediarecorder?serviceId=
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "recorders":[
         {
@@ -191,7 +190,6 @@ POST http://localhost:4035/gotapi/mediastream_recording/takephoto
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "uri":"http://localhost:8080/files?url=content%3a%2f%2fimg%2ftest%2ejpeg",
     "path":"/private_dir/img/test.jpeg"
@@ -243,7 +241,6 @@ POST  http://localhost:4035/gotapi/mediastream_recording/record
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "uri":"http://localhost:4035/files?url=content%3a%2f%2fimg%2ftest%2emp4"
     "path":"/img/test.mp4"
@@ -293,7 +290,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/pause
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -340,7 +336,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/resume
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -388,7 +383,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/stop
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -435,7 +429,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/mutetrack
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -482,7 +475,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -589,7 +581,6 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "imageWidth": {
         "min": 400,
@@ -651,7 +642,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -739,7 +729,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile":"mediastream_recording",
@@ -790,7 +779,6 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "uri":"http://localhost:4035/preview?url=content%3a%2f%2fimg%2ftest%2ejpeg"
 }
@@ -829,8 +817,8 @@ DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=loca
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
+
 }
 ```
 ## <a name="mediastream_change_event">MediaStream Recording Status Change Event API
@@ -931,7 +919,6 @@ DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=loca
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"mediastream_recording",

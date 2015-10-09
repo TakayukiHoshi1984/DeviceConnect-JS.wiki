@@ -62,7 +62,6 @@ GET http://localhost:4035/gotapi/airconditioner&serviceId=localhost.deviceconnec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "powerstate":"ON"
 }
@@ -109,7 +108,6 @@ PUT  http://localhost:4035/gotapi/airconditioner
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -155,7 +153,6 @@ DELETE  http://localhost:4035/gotapi/airconditioner
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -198,8 +195,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationpowersaving&serviceId=l
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result":0,
+     "result":0,
     "operationpowersaving":"PowerSaving"
 }
 ```
@@ -246,7 +242,6 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationpowersaving
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -289,7 +284,6 @@ GET http://localhost:4035/gotapi/airconditioner/operationmodesetting&serviceId=l
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "operationmodesetting":"PowerSaving"
 }
@@ -337,7 +331,6 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationmodesetting
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -380,8 +373,7 @@ GET http://localhost:4035/gotapi/airconditioner/roomtemperature&serviceId=localh
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result":0,
+     "result":0,
     "roomtemperature":24
 }
 ```
@@ -424,8 +416,7 @@ GET http://localhost:4035/gotapi/airconditioner/temperaturevalue&serviceId=local
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result":0,
+	"result":0,
     "temperaturevalue":24
 }
 ```
@@ -472,7 +463,6 @@ PUT  http://localhost:4035/gotapi/airconditioner/temperaturevalue
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -516,7 +506,6 @@ GET http://localhost:4035/gotapi/airconditioner/airflowvalue&serviceId=localhost
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "airflowvalue":0.2,
     "airflowauto":true
@@ -568,7 +557,6 @@ PUT  http://localhost:4035/gotapi/airconditioner/airflowvalue
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -651,7 +639,6 @@ GET http://localhost:4035/gotapi/airconditioner/enlproperty&serviceId=localhost.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "properties":[
         {
@@ -710,7 +697,6 @@ PUT  http://localhost:4035/gotapi/airconditioner/enlproperty
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```

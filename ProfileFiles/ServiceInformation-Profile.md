@@ -102,7 +102,6 @@ GET http://localhost:4035/gotapi/serviceinformation?servieId=localhost.devicecon
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "connect":{
         "wifi":true

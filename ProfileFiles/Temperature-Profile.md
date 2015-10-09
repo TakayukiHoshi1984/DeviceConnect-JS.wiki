@@ -47,7 +47,6 @@ GET http://localhost:4035/gotapi/temperature?servieId=localhost.dconnect.com&acc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "temperature":25,
     "type":1

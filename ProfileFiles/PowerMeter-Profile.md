@@ -52,7 +52,6 @@ GET http://localhost:4035/gotapi/powermeter&serviceId=localhost.deviceconnect.or
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "powerstate":"ON"
 }
@@ -99,7 +98,6 @@ PUT  http://localhost:4035/gotapi/powermeter
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -145,7 +143,6 @@ DELETE  http://localhost:4035/gotapi/powermeter
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -191,7 +188,6 @@ GET http://localhost:4035/gotapi/powermeter/integratedpowervalue&serviceId=local
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "integratedpowervalue":[0,5,10,0,0,1,5,4,3,4,2,4,0,5,10,0,0,1,5,4,3,4,2,4]
 }
@@ -237,7 +233,6 @@ GET http://localhost:4035/gotapi/powermeter/instantaneouspowervalue&serviceId=lo
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "instantaneouspowervalue":60
 }

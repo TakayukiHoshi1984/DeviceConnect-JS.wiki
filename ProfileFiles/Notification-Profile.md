@@ -64,7 +64,6 @@ POST  http://localhost:4035/gotapi/notification/notify
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "notificationId":"nid001"
 }
@@ -107,7 +106,6 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -138,7 +136,6 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"notification",
@@ -173,7 +170,6 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"notification",
@@ -210,7 +206,6 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "servieId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"notification",
@@ -248,7 +243,6 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"notification",

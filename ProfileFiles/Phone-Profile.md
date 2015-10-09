@@ -56,7 +56,6 @@ POST  http://localhost:4035/gotapi/phone/call
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -105,7 +104,6 @@ PUT  http://localhost:4035/gotapi/phone/set
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -163,7 +161,6 @@ PUT  http://localhost:4035/gotapi/phone/set
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"phone",

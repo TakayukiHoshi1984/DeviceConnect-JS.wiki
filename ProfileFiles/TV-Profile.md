@@ -58,7 +58,6 @@ GET http://localhost:4035/gotapi/tv&serviceId=localhost.deviceconnect.org&access
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "powerstate":"ON"
 }
@@ -105,7 +104,6 @@ PUT  http://localhost:4035/gotapi/tv
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -151,7 +149,6 @@ DELETE  http://localhost:4035/gotapi/tv
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -202,7 +199,6 @@ PUT  http://localhost:4035/gotapi/tv/channel
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -253,7 +249,6 @@ PUT  http://localhost:4035/gotapi/tv/volume
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -306,7 +301,6 @@ PUT  http://localhost:4035/gotapi/tv/broadcastwave
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -352,7 +346,6 @@ PUT  http://localhost:4035/gotapi/tv/mute
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -398,7 +391,6 @@ DELETE  http://localhost:4035/gotapi/tv/mute
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -478,7 +470,6 @@ GET http://localhost:4035/gotapi/tv/enlproperty&serviceId=localhost.deviceconnec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "properties":[
         {
@@ -538,7 +529,6 @@ PUT  http://localhost:4035/gotapi/tv/enlproperty
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```

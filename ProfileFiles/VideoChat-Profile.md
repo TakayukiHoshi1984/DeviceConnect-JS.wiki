@@ -59,7 +59,6 @@ GET http://localhost:4035/gotapi/videochat/profile?accessToken=xxxxx&serviceId=x
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "name":"WebRTC Service",
     "addressId": "xxxxx"
@@ -109,7 +108,6 @@ PUT  http://localhost:4035/gotapi/videochat/profile
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -203,7 +201,6 @@ GET  http://localhost:4035/gotapi/videochat/address?accessToken=xxxxx&serviceId=
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "addresses": [
         {
@@ -271,7 +268,6 @@ POST  http://localhost:4035/gotapi/videochat/call
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -317,7 +313,6 @@ DELETE  http://localhost:4035/gotapi/videochat/call?accessToken=xxxxx&serviceId=
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -366,7 +361,6 @@ PUT  http://localhost:4035/gotapi/videochat/incoming
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -411,7 +405,6 @@ PUT  http://localhost:4035/gotapi/videochat/incoming
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "servieId":  "xxxxx",
     "sessionKey" : "xxxxx",
     "profile" : "videochat",
@@ -466,7 +459,6 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -527,7 +519,6 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "servieId":  "xxxxx",
     "sessionKey" : "xxxxx",
     "profile" : "videochat",
@@ -584,7 +575,6 @@ PUT  http://localhost:4035/gotapi/videochat/hangup
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -621,7 +611,6 @@ PUT  http://localhost:4035/gotapi/videochat/hangup
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "servieId":  "xxxxx",
     "sessionKey" : "xxxxx",
     "profile" : "videochat",

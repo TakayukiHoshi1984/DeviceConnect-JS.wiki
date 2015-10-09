@@ -80,7 +80,6 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"proximity",
@@ -142,7 +141,6 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"proximity",

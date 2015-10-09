@@ -107,7 +107,6 @@ GET  http://localhost:4035/gotapi/servicediscovery?accessToken=xxxxx
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "services":[
         {
@@ -218,7 +217,6 @@ Device Connect Managerが接続できる周辺機器と接続を開始または�
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"device1.localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"servicediscovery",

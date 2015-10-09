@@ -87,7 +87,6 @@ Spheroの四元数を通知するイベント。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"sphero",
@@ -175,7 +174,6 @@ Spheroの位置と速度を通知するイベント。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"sphero",
@@ -341,7 +339,6 @@ Spheroの衝突を通知するイベント。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",    
     "profile" : "sphero",

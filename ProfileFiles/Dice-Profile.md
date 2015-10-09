@@ -86,16 +86,18 @@
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"dice",
     "interface":"magnetometer",
     "attribute":"onmagnetometer",
-    "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "magnetometer" : {		"x": 1.402,
+	 "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
+    "magnetometer" : {
+		"x": 1.402,
 		"y": 1.033,
-	   "z" : 0.5,	   "filter":2,	   "interval":500
+	   "z" : 0.5,
+	   "filter":2,
+	   "interval":500
 	 }
 }
 ```
@@ -150,7 +152,6 @@
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"dice",

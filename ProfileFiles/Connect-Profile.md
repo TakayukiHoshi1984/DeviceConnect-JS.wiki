@@ -67,7 +67,6 @@ GET http://localhost:4035/gotpai/connect/wifi?serviceId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "enable": true
 }
@@ -115,7 +114,6 @@ PUT http://localhost:4035/gotapi/connect/wifi
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -154,7 +152,6 @@ DELETE http://localhost:4035/gotapi/connect/wifi?serviceId=localhost.deviceconne
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -208,7 +205,6 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile" : "connect",
@@ -260,7 +256,6 @@ GET http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.devicecon
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "enable": true
 }
@@ -308,7 +303,6 @@ PUT http://localhost:4035/gotapi/connect/bluetooth
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -347,7 +341,6 @@ DELETE http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.device
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -404,7 +397,6 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",
@@ -457,7 +449,6 @@ PUT http://localhost:4035/gotpai/connect/bluetooth/discoverable
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -501,7 +492,6 @@ DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=loc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -545,7 +535,6 @@ GET http://localhost:4035/gotpai/connect/nfc?serviceId=localhost.deviceconnect.o
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "enable": true
 }
@@ -592,7 +581,6 @@ PUT http://localhost:4035/gotapi/connect/nfc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -634,7 +622,6 @@ DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=loc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -688,7 +675,6 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",
@@ -739,7 +725,6 @@ GET http://localhost:4035/gotapi/connect/ble?serviceId=localhost.deviceconnect.o
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "enable": true
 }
@@ -787,7 +772,6 @@ PUT http://localhost:4035/gotapi/connect/ble
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -829,7 +813,6 @@ DELETE http://localhost:4035/gotapi/connect/ble?deviceId=localhost.deviceconnect
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -882,7 +865,6 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",

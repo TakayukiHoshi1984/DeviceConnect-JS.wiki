@@ -57,7 +57,6 @@ GET  http://localhost:4035/gotapi/setting/volume?serviceId=localhost.deviceconne
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "level":0.5
 }
@@ -103,7 +102,6 @@ PUT  http://localhost:4035/gotapi/setting/volume
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -148,7 +146,6 @@ GET  http://localhost:4035/gotapi/setting/date?serviceId=localhost.deviceconnect
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "date":"2014-05-05T01:01:01+0900"
 }
@@ -196,7 +193,6 @@ PUT  http://localhost:4035/gotapi/setting/date
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -243,7 +239,6 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "level":0.5
 }
@@ -291,7 +286,6 @@ PUT  http://localhost:4035/gotapi/setting/ligh
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -336,7 +330,6 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "time":30000
 }
@@ -384,7 +377,6 @@ PUT  http://localhost:4035/gotapi/setting/light
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```

@@ -81,7 +81,6 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “touch”,
@@ -173,7 +172,7 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy", "serviceId": “device1.localhost.deviceconnect.org",
+    "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “touch”,
     "attribute" : "ontouchstart",
@@ -262,7 +261,6 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “touch”,
@@ -352,7 +350,6 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “touch”,
@@ -442,7 +439,6 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
    "profile" : “touch”,
@@ -532,7 +528,6 @@ http://www.w3.org/TR/2013/REC-touch-events-20131010/
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “touch”,

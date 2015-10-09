@@ -62,7 +62,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -110,7 +109,6 @@ GET  http://localhost:4035/gotapi/file/receive?serviceId=localhost.deviceconnect
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "mimeType": "text/plain",
     "uri": "http://localhost:4035/gotapi/files?file=xxxxxxxxxxx"
@@ -225,7 +223,6 @@ GET  http://localhost:4035/gotapi/file/list?serviceId=localhost.deviceconnect.or
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "count": 2,
     "file": [
@@ -290,7 +287,6 @@ DELETE  http://localhost:4035/gotapi/file/remove?serviceId=localhost.deviceconne
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -339,7 +335,6 @@ POST http://localhost:4035/gotapi/file/mkdir
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -381,7 +376,6 @@ DELETE http://localhost:4035/gotapi/file/rmdir?serviceId=xxxxxxx&path=/sample/di
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```

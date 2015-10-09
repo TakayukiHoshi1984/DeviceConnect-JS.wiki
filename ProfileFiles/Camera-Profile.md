@@ -50,7 +50,6 @@ GET http://localhost:4035/gotapi/camera/zoom?servieId=localhost.dconnect.com&acc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "zoomPosition":50
 }
@@ -98,7 +97,6 @@ PUT http://localhost:4035/gotapi/camera/zoom
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```

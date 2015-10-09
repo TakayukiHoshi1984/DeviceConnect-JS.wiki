@@ -56,7 +56,6 @@ POST http://localhost:4035/gotapi/drive_controller/move
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -98,7 +97,6 @@ DELETE http://localhost:4035/gotapi/drive_controller/stop?servieId=localhost.dev
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -145,7 +143,6 @@ PUT http://localhost:4035/gotapi/drive_controller/rotate
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```

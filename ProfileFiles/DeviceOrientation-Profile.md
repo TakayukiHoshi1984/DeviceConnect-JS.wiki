@@ -161,7 +161,6 @@ http://dev.w3.org/geo/api/spec-source-orientation.html
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",    
     "profile" : "deviceorientation",

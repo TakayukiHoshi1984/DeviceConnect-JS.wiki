@@ -54,7 +54,6 @@ PUT http://localhost:4035/gotapi/vibration/vibrate
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```
@@ -96,7 +95,6 @@ DELETE  http://localhost:4035/gotapi/vibration/vibrate?serviceId=localhost.devic
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0
 }
 ```

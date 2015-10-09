@@ -48,7 +48,6 @@
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId": “device1.localhost.deviceconnect.org",
     “api”: “gotapi”,
     "profile" : “health”,

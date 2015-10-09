@@ -114,7 +114,6 @@ GET  http://localhost:4035/gotapi/light?servieId=localhost.dconnect.com&accessTo
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "lights":[
         {
@@ -179,7 +178,6 @@ POST http://localhost:4035/gotapi/light
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -221,7 +219,6 @@ DELETE http://localhost:4035/gotapi/light?serviceId=localhost.deviceconnect.org&
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -274,7 +271,6 @@ PUT http://localhost:4035/gotapi/light
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -411,7 +407,6 @@ GET  http://localhost:4035/gotapi/light/group?servieId=localhost.dconnect.com&ac
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "lightGroups":[
     	{
@@ -503,7 +498,6 @@ POST http://localhost:4035/gotapi/light/group
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -545,7 +539,6 @@ DELETE http://localhost:4035/gotapi/light/group?serviceId=localhost.deviceconnec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -598,7 +591,6 @@ PUT http://localhost:4035/gotapi/light/group
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -649,7 +641,6 @@ POST http://localhost:4035/gotapi/light/group/create
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -691,7 +682,6 @@ DELETE http://localhost:4035/gotapi/light/group/clear?serviceId=localhost.device
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```

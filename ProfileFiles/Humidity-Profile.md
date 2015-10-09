@@ -46,7 +46,6 @@ GET http://localhost:4035/gotapi/humidity?servieId=localhost.dconnect.com&access
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "humidity":0.6
 }

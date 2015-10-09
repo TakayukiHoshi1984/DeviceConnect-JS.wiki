@@ -48,7 +48,6 @@ GET  http://localhost:4035/gotapi/authorization/grant
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "clientId": "d94da8f1-3826-4ed5-a729-2d9499e842c9"
 }
@@ -144,7 +143,6 @@ GET  http://localhost:4035/gotapi/authorization/accesstoken?clientId=d94da8f1-38
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "accessToken": "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "scopes":[

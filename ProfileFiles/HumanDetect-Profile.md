@@ -126,7 +126,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "bodyDetects":[
         {
@@ -250,7 +249,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
     "handDetects":[
         {
@@ -767,7 +765,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result":0,
 	“faceDetects”: {
 		 “ageResults”:{
@@ -888,7 +885,6 @@ PUT http://localhost:4035/gotapi/humandetect/onbodydetection
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",    
     "profile" : "humandetect",
@@ -1006,7 +1002,6 @@ PUT http://localhost:4035/gotapi/humandetect/onhanddetection
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",    
     "profile" : "humandetect",
@@ -1518,7 +1513,6 @@ PUT http://localhost:4035/gotapi/humandetect/onfacedetection
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",    
     "profile" : "humandetect",

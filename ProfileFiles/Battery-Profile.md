@@ -58,8 +58,7 @@ GET http://localhost:4035/gotapi/battery?servieId=localhost.dconnect.com&accessT
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result": 0,
+        "result": 0,
     "charging": true,
     "chargingTime": 3600,
     "dischargingTime": 3600,
@@ -105,8 +104,7 @@ GET http://localhost:4035/gotapi/battery/charging?servieId=localhost.deviceconne
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result": 0,
+        "result": 0,
     "charging": true
 }
 ```
@@ -150,8 +148,7 @@ GET http://localhost:4035/gotapi/battery/chargingTime?servieId=localhost.devicec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result": 0,
+        "result": 0,
     "chargingTime": 3600
 }
 ```
@@ -196,8 +193,7 @@ GET http://localhost:4035/gotapi/battery/dischargingTime?servieId=localhost.devi
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result": 0,
+        "result": 0,
     "dischargingTime": 3600
 }
 ```
@@ -242,8 +238,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "result": 0,
+        "result": 0,
     "level": 0.5
 }
 ```
@@ -298,8 +293,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "servieId":  "device1.localhost.deviceconnect.org",
+        "servieId":  "device1.localhost.deviceconnect.org",
     "profile" : "battery",
     "attribute" : "onchargingchange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
@@ -378,8 +372,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
-    "servieId":  "device1.localhost.deviceconnect.org",
+        "servieId":  "device1.localhost.deviceconnect.org",
     "profile" : "battery",
     "attribute" : "onbatterychange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",

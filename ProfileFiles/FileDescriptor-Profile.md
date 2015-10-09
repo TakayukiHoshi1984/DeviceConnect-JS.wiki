@@ -56,7 +56,6 @@ GET  http://localhost:4035/gotapi/file_descriptor/open?serviceId=localhost.devic
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -105,7 +104,6 @@ PUT http://localhost:4035/gotapi/file_descriptor/close
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -154,7 +152,6 @@ GET  http://localhost:4035/gotapi/file_descriptor/read?serviceId=localhost.devic
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "size": 100,
     "fileData": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg=="
@@ -206,7 +203,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -273,7 +269,6 @@ boundaryに指定はない。
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "file_descriptor",

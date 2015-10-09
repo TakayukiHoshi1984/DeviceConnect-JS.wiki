@@ -57,7 +57,6 @@ POST http://localhost:4035/gotapi/canvas/drawimage
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -102,7 +101,6 @@ DELETE http://localhost:4035/gotapi/canvas/drawimage?serviceId=xxxx&accessToken=
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
