@@ -53,7 +53,6 @@ GET http://localhost:4035/gotapi/omnidirectional_image/roi?servieId=localhost.dc
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0,
     "uri": "http://localhost:9000/xxxxx"
 }
@@ -111,7 +110,6 @@ GET http://localhost:4035/gotapi/battery/charging?servieId=localhost.deviceconne
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
@@ -155,7 +153,6 @@ GET http://localhost:4035/gotapi/battery/chargingTime?servieId=localhost.devicec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-    "hmac":"yyyyy",
     "result": 0
 }
 ```
