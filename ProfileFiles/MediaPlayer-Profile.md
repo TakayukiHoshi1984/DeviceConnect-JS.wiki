@@ -583,7 +583,7 @@ PUT  http://localhost:4035/gotapi/media_player/stop
 }
 ```
 
-## <a name="media_player_status_pause">Media Player Pause API
+## <a name="media_player_pause">Media Player Pause API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Pause API|2.0.0|同期I/F|
