@@ -29,7 +29,7 @@ PC上のブラウザからテストする場合には、DEVICE\_Connect\_HOSTに
 
 ### <a name="section1.2">1.2 テスト用HTMLファイルの配置<br>
 
-#### <a name="section1.2.1">1.2.1 Android<br>
+#### <a name="section1.2.1">1.2.1 Androidの場合<br>
 以下のコマンドでAndroidのsdcardにtestフォルダを作成してください。既にフォルダが存在する場合、作り直す必要はありません。<br>
 
 ```
@@ -45,7 +45,7 @@ $ adb push ./js /sdcard/test
 ```
 無事転送が完了すれば、テスト用HTMLファイルの配置は完了です。
 
-#### <a name="section1.2.2">1.2.2 iOS<br>
+#### <a name="section1.2.2">1.2.2 iOSの場合<br>
 iOSの場合は、dConnectBrowserからHTMLを読み込むために、Webサーバーが必要になります。<br>
 用意したWebサーバ上に、jsフォルダ内のファイルを配置してください。<br>
 
@@ -55,7 +55,7 @@ iOSの場合は、dConnectBrowserからHTMLを読み込むために、Webサー�
 
 前提条件として、テストを行う各デバイスが接続されていることを確認して下さい。<br>
 
-### <a name="section2.1">2.1 Android<br>
+### <a name="section2.1">2.1 Androidの場合<br>
 Android端末のChromeブラウザから、以下のURLを開いてください。<br>
 ```
 file:///sdcard/test/index.html
@@ -73,7 +73,7 @@ file:///sdcard/test/index.html
 <img src="img_dConnectSDKForJavascriptTest/image02.png" border="0"
  width="350" height="274" alt="" /></a>
 
-### <a name="section2.1">2.1 iOS<br>
+### <a name="section2.2">2.2 iOSの場合<br>
 iOS端末にインストールされている、dConnectBrowserから、以下のURLを開いてください。{IP_ADDRESS}の部分には、用意したサーバーに指定されたIPアドレスを入力してください。<br>
 
 ```
