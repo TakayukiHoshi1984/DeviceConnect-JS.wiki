@@ -1,7 +1,7 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[System API](#sytem)|スマートフォンのシステム情報を提供するAPI Device Connect ManagerのバージョンやサポートするAPI一覧、インストールされているデバイスプラグイン一覧などのアプリケーション情報を取得する。|
+|[System API](#system_api)|スマートフォンのシステム情報を提供するAPI Device Connect ManagerのバージョンやサポートするAPI一覧、インストールされているデバイスプラグイン一覧などのアプリケーション情報を取得する。|
 |[Device System Wakeup API](#system_device_wakeup)|デバイスプラグインの機能を有効にする。デバイスプラグインによっては、設定画面が起動してデバイスとの接続を行う。|
 |[System Events Unregister API](#system_events_unregister)|指定されたセッションキーに紐づくイベントを一挙に解除する。|
 |[System Show Keyword API](#system_keyword)|Device Connect Managerに対し、ユーザーが登録したキーワードの表示要求をする。|
@@ -13,7 +13,7 @@
 なし
 
 
-## <a name="system">System API
+## <a name="system_api">System API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |System API|2.0.0|同期I/F|
