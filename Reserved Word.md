@@ -22,5 +22,3 @@ DeviceConnectでは、いくつかの予約語があります。
 |errorMessage|エラーメッセージ|
 |product|GotAPIサーバの名前|
 |version|GotAPIサーバのバージョン|
-|uri|URI|
-|url|URL|
