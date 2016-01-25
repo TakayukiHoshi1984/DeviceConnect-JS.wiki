@@ -25,8 +25,6 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
 |:--|:--|
 |/gotapi/proximity/ondeviceproximity|application/json|
 
-
-
 ### メッセージ
 
 <table>
@@ -47,28 +45,28 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
   <tr>
     <td>近接距離</td>
     <td rowspan=5></td>
-    <td >value</td>
+    <td>value</td>
     <td>number</td>
     <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>近接距離最小値</td>
-    <td >min</td>
+    <td>min</td>
     <td>number</td>
     <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>近接距離最大値</td>
-    <td >max</td>
+    <td>max</td>
     <td>number</td>
     <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>閾値</td>
-    <td >threshold</td>
+    <td>threshold</td>
     <td>number</td>
     <td>○</td>
     <td>cm単位の距離の閾値。</td>
@@ -135,7 +133,7 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
   <tr>
     <td>近接の有無</td>
     <td></td>
-    <td >near</td>
+    <td>near</td>
     <td>boolean</td>
     <td>-</td>
     <td>ユーザがデバイスに近接しているかどうか。<br>true: 近接している<br>false: 近接していない</td>
