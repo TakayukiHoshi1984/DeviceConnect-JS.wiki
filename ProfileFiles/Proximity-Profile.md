@@ -46,32 +46,39 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
   </tr>
   <tr>
     <td>近接距離</td>
-    <td rowspan=4></td>
+    <td rowspan=5></td>
     <td >value</td>
     <td>number</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>近接距離最小値</td>
     <td >min</td>
     <td>number</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>近接距離最大値</td>
     <td >max</td>
     <td>number</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離。</td>
   </tr>
   <tr>
     <td>閾値</td>
     <td >threshold</td>
     <td>number</td>
-    <td>-</td>
+    <td>○</td>
     <td>cm単位の距離の閾値。</td>
+  </tr>
+  <tr>
+    <td>距離識別子</td>
+    <td>range</td>
+    <td>string</td>
+    <td>○</td>
+    <td>距離に応じた文字列。IMMEDIATE,NEAR,FAR,UNKNOWN</td>
   </tr>
 </table>
 
@@ -89,7 +96,8 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
         "value":10,
         "min":5,
         "max":100,
-        "threshold":50
+        "threshold":50,
+        "range":"IMMEDIATE"
     }
 }
 ```
