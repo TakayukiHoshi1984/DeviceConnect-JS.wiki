@@ -405,7 +405,7 @@ function searchServiceInformation(serviceId) {
     builder.setAccessToken(accessToken);
     var uri = builder.build();
 
-    dConnect.get(uri, null, null, function(json) {
+    dConnect.get(uri, null, function(json) {
         if (json.result == 0) {
             var str = "";
             for (var i = 0; i < json.supports.length; i++) {
@@ -444,7 +444,7 @@ function searchServiceInformation(serviceId) {
 というURIが生成されます。このURIを用いて、dConnect.get()で、そのURIへのリクエストを送ります。レスポンスは、JSON形式で送られてきます。
 
 ```javascript
-    dConnect.get(uri, null, null, function(json) {
+    dConnect.get(uri, null, function(json) {
         if (json.result == 0) {
             var str = "";
             for (var i = 0; i < json.supports.length; i++) {
@@ -593,7 +593,7 @@ function searchServiceInformation(serviceId) {
     builder.setAccessToken(accessToken);
     var uri = builder.build();
 
-    dConnect.get(uri, null, null, function(json) {
+    dConnect.get(uri, null, function(json) {
         if (json.result == 0) {
             var str = "";
             for (var i = 0; i < json.supports.length; i++) {
