@@ -1,7 +1,7 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[MediaStream Recording MediaRecorder API](#mediastream_mediarecorder)|スマートデバイスから使用可能なカメラの一覧を取得する。|
+|[MediaStream Recording MediaRecorder API](#mediastream_mediarecorder)|スマートデバイスから使用可能なレコーダーの一覧を取得する。|
 |[MediaStream Recording Take Photo API](#mediastream_takephoto)|スマートデバイスに対して写真撮影依頼を送る。|
 |[MediaStream Recording Record API](#mediastream_record)|スマートデバイスに対して、動画撮影や音声録音の開始依頼を送る。MediaStreamRecording Stopされない場合は各デバイスが撮影できる最大時間まで撮影を行い、その後撮影を停止する。|
 |[MediaStream Recording Pause API](#mediastream_pause)|スマートデバイスに対して動画撮影または音声録音の一時停止依頼を送る。|
@@ -51,71 +51,128 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
 <table>
   <tr>
     <td><b>論理名</b></td>
-    <td colspan="2" text-align="center"><b>物理名</b></td>
+    <td colspan="3" text-align="center"><b>物理名</b></td>
     <td><b>データ型</b></td>
     <td><b>省略</b></td>
     <td><b>設定値</b></td>
   </tr>
   <tr>
     <td>処理結果</td>
-    <td colspan="2" text-align="center">result</td>
+    <td colspan="3" text-align="center">result</td>
     <td>number</td>
     <td>-</td>
     <td>0:正常応答<br>0以外:異常応答</td>
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">recorder</td>
+    <td colspan="3" text-align="center">recorder</td>
     <td>object[]</td>
     <td>-</td>
     <td>カメラデータ(object)の配列</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td rowspan="7"></td>
-    <td >id</td>
+    <td rowspan="16"></td>
+    <td colspan="2">id</td>
     <td>string</td>
     <td>-</td>
     <td>カメラを識別するID。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >name</td>
+    <td colspan="2">name</td>
     <td>string</td>
     <td>-</td>
     <td>カメラの名前。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >state</td>
+    <td colspan="2">state</td>
     <td>string</td>
     <td>-</td>
     <td>"inactive": 停止中<br>"recording": レコーディング中<br>"paused": 一時停止中</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >imageWidth</td>
+    <td colspan="2">imageWidth</td>
     <td>number</td>
-    <td>-</td>
-    <td>レコーダーの横幅。単位はピクセル。</td>
+    <td>○</td>
+    <td>レコーダーの現在の横幅。単位はピクセル。録音の場合は省略可。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >imageHeight</td>
+    <td colspan="2">imageHeight</td>
     <td>number</td>
-    <td>-</td>
-    <td>レコーダーの縦幅。単位はピクセル。</td>
+    <td>○</td>
+    <td>レコーダーの現在の縦幅。単位はピクセル。録音の場合は省略可。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >mimeType</td>
+    <td colspan="2">previewWidth</td>
+    <td>number</td>
+    <td>○</td>
+    <td>プレビューの現在の横幅。単位はピクセル。録音の場合は省略可。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td colspan="2">previewHeight</td>
+    <td>number</td>
+    <td>○</td>
+    <td>プレビューの現在の縦幅。単位はピクセル。録音の場合は省略可。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td colspan="2">previewMaxFrameRate</td>
+    <td>number</td>
+    <td>○</td>
+    <td>現在のプレビューのフレームレートの最大値。単位はfps。録音の場合は省略可。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td colspan="2">audio</td>
+    <td>object</td>
+    <td>○</td>
+    <td>音声に関する情報。省略可。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td rowspan="4"></td>
+    <td>channels</td>
+    <td>number</td>
+    <td>-</td>
+    <td>音声のチャンネル数。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td>sampleRate</td>
+    <td>number</td>
+    <td>-</td>
+    <td>音声のサンプルレート。単位はHz。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td>sampleSize</td>
+    <td>number</td>
+    <td>-</td>
+    <td>音声のサンプルサイズ。単位はビット。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td>blockSize</td>
+    <td>number</td>
+    <td>-</td>
+    <td>音声のブロックサイズ。単位はバイト。</td>
+  </tr>
+  <tr>
+    <td>属性値</td>
+    <td colspan="2">mimeType</td>
     <td>string</td>
     <td>-</td>
     <td>レコーダーのエンコードするタイプ。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >config</td>
+    <td colspan="2">config</td>
     <td>string</td>
     <td>-</td>
     <td>カメラに設定がある場合には、ここに文字列としてデータが格納されている。</td>
@@ -518,48 +575,48 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
     <td>0:正常応答<br>0以外:異常応答</td>
   </tr>
   <tr>
-    <td>画像の横幅</td>
-    <td colspan="2" text-align="center">imageWidth</td>
-    <td>object</td>
-    <td>-</td>
-    <td>サポートしているカメラの横幅の範囲。</td>
+    <td>撮影時の解像度</td>
+    <td colspan="2" text-align="center">imageSizes</td>
+    <td>object[]</td>
+    <td>○</td>
+    <td>レコーダーのサポートする画像の解像度の一覧。録音の場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td>
   </tr>
   <tr>
     <td>属性値</td>
     <td rowspan="2"></td>
-    <td >min</td>
+    <td >width</td>
     <td>number</td>
     <td>-</td>
-    <td>サポートしているカメラの横幅の最小値単位はピクセル。</td>
+    <td>画像の横幅。単位はピクセル。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >max</td>
+    <td >height</td>
     <td>number</td>
     <td>-</td>
-    <td>サポートしているカメラの横幅の最大値単位はピクセル。</td>
+    <td>画像の縦幅。単位はピクセル。</td>
   </tr>
   <tr>
-    <td>画像の縦幅</td>
-    <td colspan="2" text-align="center">imageHeight</td>
-    <td>object</td>
-    <td>-</td>
-    <td>サポートしているカメラの縦幅の範囲。</td>
+    <td>プレビュー時の解像度</td>
+    <td colspan="2" text-align="center">previewSizes</td>
+    <td>object[]</td>
+    <td>○</td>
+    <td>プレビューで利用可能な解像度の一覧。録音の場合、またはプレビューを提供しない場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td>
   </tr>
   <tr>
     <td>属性値</td>
     <td rowspan="2"></td>
-    <td >min</td>
+    <td >width</td>
     <td>number</td>
     <td>-</td>
-    <td>サポートしているカメラの縦幅の最小値単位はピクセル。</td>
+    <td>画像の横幅。単位はピクセル。</td>
   </tr>
   <tr>
     <td>属性値</td>
-    <td >max</td>
+    <td >height</td>
     <td>number</td>
     <td>-</td>
-    <td>サポートしているカメラの縦幅の最大値単位はピクセル。</td>
+    <td>画像の縦幅。単位はピクセル。</td>
   </tr>
   <tr>
     <td>MIMEタイプ</td>
@@ -615,8 +672,11 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
 |ターゲット|target|string|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
-|動画録画するときの横幅|imageWidth|number|-|単位はピクセル。|
-|動画録画するときの縦幅|imageHeight|number|-|単位はピクセル。|
+|撮影時の横幅|imageWidth|number|○|単位はピクセル。previewHeightを指定するときは省略不可。Options API GETで返された値以外を指定した場合はパラメータエラー。|
+|撮影時の縦幅|imageHeight|number|○|単位はピクセル。previewWidthを指定するときは省略不可。Options API GETで返された値以外を指定した場合はパラメータエラー。|
+|プレビュー時の横幅|previewWidth|number|○|単位はピクセル。。previewHeightを指定するときは省略不可。Options API GETで返された値以外を指定した場合はパラメータエラー。|
+|プレビュー時の縦幅|previewHeight|number|○|単位はピクセル。previewWidthを指定するときは省略不可。Options API GETで返された値以外を指定した場合はパラメータエラー。|
+|プレビュー時の最大フレームレート|previewMaxFrameRate|number|○|単位はfps。範囲は0.0より大きい小数値。|
 |MIMEタイプ|mimeType|string|-|動画録画・音声録音するときのエンコードするタイプ。|
 
 ### レスポンス
@@ -759,12 +819,53 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
+|ターゲット|target|string|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
 |URI|uri|string|-|MotionJPEGのURI|
+
+<table>
+  <tr>
+    <td><b>論理名</b></td>
+    <td colspan="2" text-align="center"><b>物理名</b></td>
+    <td><b>データ型</b></td>
+    <td><b>省略</b></td>
+    <td><b>設定値</b></td>
+  </tr>
+  <tr>
+    <td>処理結果</td>
+    <td colspan="2" text-align="center">result</td>
+    <td>number</td>
+    <td>-</td>
+    <td>0:正常応答<br>0以外:異常応答</td>
+  </tr>
+  <tr>
+    <td>URI</td>
+    <td colspan="2" text-align="center">uri</td>
+    <td>string</td>
+    <td>-</td>
+    <td>MotionJPEGのURI</td>
+  </tr>
+  <tr>
+    <td>音声配信情報</td>
+    <td colspan="2" text-align="center">audio</td>
+    <td>object</td>
+    <td>○</td>
+    <td>音声配信に関する情報。音声のみの配信をサポートしない場合は省略可。</td>
+  </tr>
+  <tr>
+    <td>音声配信URI</td>
+    <td></td>
+    <td >uri</td>
+    <td>number</td>
+    <td>-</td>
+    <td>音声配信URI。</td>
+  </tr>
+</table>
+
 
 ### リクエストサンプル
 ```
@@ -800,6 +901,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
+|ターゲット|target|string|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
