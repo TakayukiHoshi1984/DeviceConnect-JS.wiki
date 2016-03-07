@@ -94,16 +94,16 @@ $ cd sdcard
 $ mkdir test
 ```
 
-以下のコマンドで、{レポジトリフォルダ}/jsフォルダの中身をすべて、Android端末の/sdcard/testに転送してください。<br>
+以下のコマンドで、DeviceConnect-JS/dConnectSDKForJavascriptTestフォルダの中身をすべて、Android端末の/sdcard/testに転送してください。<br>
 
 ```
-$ adb push ./js /sdcard/test
+$ adb push ./dConnectSDKForJavascriptTest /sdcard/test
 ```
 無事転送が完了すれば、テスト用HTMLファイルの配置は完了です。
 
 #### <a name="section1.2.2">1.2.2 iOSの場合<br>
 iOSの場合は、dConnectBrowserからHTMLを読み込むために、Webサーバーが必要になります。<br>
-用意したWebサーバ上に、jsフォルダ内のファイルを配置してください。<br>
+用意したWebサーバ上に、dConnectSDKForJavascriptTestフォルダ内のファイルを配置してください。<br>
 
 これで、テスト用HTMLファイルの配置は完了です。
 
