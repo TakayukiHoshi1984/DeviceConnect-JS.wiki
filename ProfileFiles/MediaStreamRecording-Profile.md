@@ -125,7 +125,8 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
     <td colspan="2">previewMaxFrameRate</td>
     <td>number</td>
     <td>○</td>
-    <td>現在のプレビューのフレームレートの最大値。単位はfps。録音の場合は省略可。</td>
+    <td>現在のプレビューのフレームレートの最大値。単位はfps。録音の場合は
+省略可。</td>
   </tr>
   <tr>
     <td>属性値</td>
@@ -193,13 +194,28 @@ GET  http://localhost:4035/gotapi/mediastream_recording/mediarecorder?serviceId=
     "result":0,
     "recorders":[
         {
-            "id":"localhost.dconnect.com",
-            "name":"SW2's Camera",
+            "id":"camera01",
+            "name":"Camera",
             "state":"inactive",
             "imageWidth":480,
             "imageHeight":960,
+            "previewWidth":240,
+            "previewHeight":480,
+            "previewMaxFrameRate":30,
             "mimeType":"image/jpeg",
             "config":""
+        },
+        {
+            "id":"audio",
+            "name":"Microphone",
+            "state":"recording",
+            "audio": {
+                "channels":1,
+                "sampleRate":44100,
+                "sampleSize":8,
+                "blockSize":4096
+            },
+            "mimeType":"audio/wav"
         }
     ]
 }
@@ -601,7 +617,8 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
     <td colspan="2" text-align="center">previewSizes</td>
     <td>object[]</td>
     <td>○</td>
-    <td>プレビューで利用可能な解像度の一覧。録音の場合、またはプレビューを提供しない場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td>
+    <td>プレビューで利用可能な解像度の一覧。録音の場合、またはプレビューを
+提供しない場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td>
   </tr>
   <tr>
     <td>属性値</td>
@@ -630,7 +647,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localhost.deviceconnect.org&target=camera001&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -639,14 +656,15 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
     "product":"Device Connect Manager",
     "version":"x.x",
     "result":0,
-    "imageWidth": {
-        "min": 400,
-        "max": 800
-    },
-    "imageHeight": {
-        "min": 400,
-        "max": 800
-    },
+    "imageSizes": [
+        {"width":480, "height":240},
+        {"width":960, "height":480},
+        {"width":1920, "height":960}
+    ],
+    "previewSizes": [
+        {"width":480, "height":240},
+        {"width":960, "height":480}
+    ],
   　"mimeType": [
         "image/png",
         "video/mp4"
@@ -695,7 +713,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&mediaId=mid001&imageWidth=100&imageHeight=100&mimeType=image%2Fjpeg&accessToken=xxxxx|
+|serviceId=localhost.deviceconnect.org&target=camera01&imageWidth=960&imageHeight=480&previewWidth=480&previewHeight=240&previewMaxFrameRate=15.0&mimeType=image%2Fpng&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
@@ -822,11 +840,6 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 |ターゲット|target|string|○|レコーダーを識別するID。省略された場合にはデフォルトのレコーダーを使用する。デバイスが音声・動画の両方のレコーダーをサポートする場合、どちらのレコーダーが使用されるかどうかはデバイスプラグイン依存とする。|
 
 ### レスポンス
-|論理名|物理名|データ型|省略|設定値|
-|:--|:--|:--|:--|:--|
-|処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|URI|uri|string|-|MotionJPEGのURI|
-
 <table>
   <tr>
     <td><b>論理名</b></td>
@@ -873,7 +886,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 ```
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
@@ -881,7 +894,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
     "product":"Device Connect Manager",
     "version":"x.x",
     "result":0,
-    "uri":"http://localhost:4035/preview?url=content%3a%2f%2fimg%2ftest%2ejpeg"
+    "uri":"http://localhost:9000/xxxxx"
 }
 ```
 
@@ -910,7 +923,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=localhost.deviceconnect.org&accessToken=xxxxx					
+DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx					
 ```
 
 
