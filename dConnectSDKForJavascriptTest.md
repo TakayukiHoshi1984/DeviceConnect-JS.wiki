@@ -39,7 +39,7 @@ PC上のブラウザからテストする場合には、DEVICE\_Connect\_HOSTに
 テスト項目がタイムアウトするまでの時間を設定する場合は、TEST\_TIMEOUTをミリ秒単位で時間を設定してください。<br>
 
 #### <a name="section1.1.2">1.1.2 THETA<br>
-{レポジトリフォルダ}/tests/theta_omnidirectional_image_test.htmlをテキストエディタで開きます<br>
+DeviceConnect-JS/tests/theta_omnidirectional_image_test.htmlをテキストエディタで開きます<br>
 以下のパラメータに全天球画像が配置してあるURLを指定してください。
 
 ```
@@ -51,7 +51,7 @@ PC上のブラウザからテストする場合には、DEVICE\_Connect\_HOSTに
 
 #### <a name="section1.1.3">1.1.3 WebRTC<br>
 
-{レポジトリフォルダ}/tests/webrtc_test.htmlをテキストエディタで開きます<br>
+DeviceConnect-JS/tests/webrtc_test.htmlをテキストエディタで開きます<br>
 以下のパラメータにSkywayのAPI_Keyなどを指定してください。
 
 ```
