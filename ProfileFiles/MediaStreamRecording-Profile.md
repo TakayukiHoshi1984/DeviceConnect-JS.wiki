@@ -679,7 +679,7 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
 |MediaStream Recording Options API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを取得する。
+スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを設定する。
 
 ### リクエスト
 |HTTPメソッド|URI|
