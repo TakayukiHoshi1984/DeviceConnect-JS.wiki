@@ -24,7 +24,7 @@
 
 ### <a name="section1.1">1.1 Javascriptの修正<br>
 #### <a name="section1.1.1">1.1.1 共通部分<br>
-{レポジトリフォルダ}/dconnect-test-util.jsをテキストエディタで開きます。<br>
+{レポジトリフォルダ}/dConnectSDKForJavascriptTest/dconnect-test-util.jsをテキストエディタで開きます。<br>
 以下の二つのパラメータを必要に応じて修正してください。<br>
 
 ```
@@ -39,7 +39,7 @@ PC上のブラウザからテストする場合には、DEVICE\_Connect\_HOSTに
 テスト項目がタイムアウトするまでの時間を設定する場合は、TEST\_TIMEOUTをミリ秒単位で時間を設定してください。<br>
 
 #### <a name="section1.1.2">1.1.2 THETA<br>
-DeviceConnect-JS/tests/theta_omnidirectional_image_test.htmlをテキストエディタで開きます<br>
+{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/theta_omnidirectional_image_test.htmlをテキストエディタで開きます。<br>
 以下のパラメータに全天球画像が配置してあるURLを指定してください。
 
 ```
@@ -51,7 +51,7 @@ DeviceConnect-JS/tests/theta_omnidirectional_image_test.htmlをテキストエ�
 
 #### <a name="section1.1.3">1.1.3 WebRTC<br>
 
-DeviceConnect-JS/tests/webrtc_test.htmlをテキストエディタで開きます<br>
+{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/webrtc_test.htmlをテキストエディタで開きます。<br>
 以下のパラメータにSkywayのAPI_Keyなどを指定してください。
 
 ```
@@ -143,7 +143,16 @@ SonyCameraおよび、Thetaはスマートフォンと直接WiFi接続を行う�
 そのため、以下のような手順でテストを行う必要があります。
 ### <a name="section3.1">3.1 テストページの表示<br>
 まず、SonyCameraのQUnitが実行されるページを表示します。<br>
+<br>
+SonyCameraを使用したテストの場合は、{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/sony_camera_test.html を使用します。<br>
+<br>
+Thetaを使用したテストの場合、目的に応じて以下ファイルを参照ください。
+* 全天球イメージの確認：{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/theta_omnidirectional_image_test.html
+* 動画撮影機能の確認：{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/theta_record_test.html
+* 静止画撮影機能の確認：{レポジトリフォルダ}/dConnectSDKForJavascriptTest/tests/theta_takepicture_test.html
 
+以降の手順については、Thetaの場合もSonyCameraと同様の手順となります。
+ 
 ### <a name="section3.2">3.2 デバイスとの接続<br>
 SonyCameraなどとWiFiを接続します。<br>
 
