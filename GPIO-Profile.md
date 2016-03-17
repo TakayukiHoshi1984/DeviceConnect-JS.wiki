@@ -48,7 +48,7 @@ WebGPIO Draft Specification<br>
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&accessToken=xxxx
+POST http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&accessToken=xxxx
 ```
 ### レスポンスサンプル
 ```
