@@ -127,7 +127,7 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+PUT http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
