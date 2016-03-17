@@ -48,8 +48,13 @@ WebGPIO Draft Specification<br>
 
 ### リクエストサンプル
 ```
-POST http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&accessToken=xxxx
+POST http://localhost:4035/gotapi/gpio/export/1
 ```
+
+|POSTデータ|
+|:--|
+|servieId=localhost.dconnect.com&accessToken=xxxx&mode=1|
+
 ### レスポンスサンプル
 ```
 {
@@ -127,8 +132,13 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+PUT http://localhost:4035/gotapi/gpio/digital/1
 ```
+
+|PUTデータ|
+|:--|
+|servieId=localhost.dconnect.com&accessToken=xxxx|
+
 
 ### レスポンスサンプル
 ```
@@ -212,8 +222,12 @@ DELETE http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconn
 
 ### リクエストサンプル
 ```
-POST http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+POST http://localhost:4035/gotapi/gpio/digital/1
 ```
+
+|POSTデータ|
+|:--|
+|servieId=localhost.dconnect.com&accessToken=xxxx&value=1|
 
 ### レスポンスサンプル
 ```
@@ -295,8 +309,12 @@ GET http://localhost:4035/gotapi/gpio/analog/1?servieId=localhost.deviceconnect.
 
 ### リクエストサンプル
 ```
-POST http://localhost:4035/gotapi/gpio/analog/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+POST http://localhost:4035/gotapi/gpio/analog/1
 ```
+
+|POSTデータ|
+|:--|
+|servieId=localhost.dconnect.com&accessToken=xxxx&value=144|
 
 ### レスポンスサンプル
 ```
