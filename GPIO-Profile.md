@@ -64,7 +64,7 @@ GET http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&a
 |GPIO Digital API GET|1.0.0|同期I/F|
 
 ### 概要
-指定されたPINからデジタル値(0 or 1)を入力。
+指定されたPINからデジタル値 HIGH(1)またはLOW(1)を入力。
 
 ### リクエスト
 |HTTPメソッド|URI|
@@ -139,19 +139,19 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
 }
 ```
 
-
-## <a name="battery_discharging_time">Battery Status Discharging Time API
+## <a name="digital_put">GPIO Digital API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Battery Status Discharging Time API|2.0.0|同期I/F|
+|GPIO Digital API DELETE|1.0.0|同期I/F|
 
 ### 概要
-スマートデバイスのバッテリーの完全放電までの時間を取得する。
+指定されたPINにデジタル値のLOW(0)を出力。
+
 
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/battery/dischargingTime|
+|DELETE|/gotapi/gpio/digital/pin番号|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -167,11 +167,10 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|放電時間|dischargingTime|number|-|完全放電までの時間(秒)充電中、もしくは、システムとして取得出来ない場合はNumber.MAX_VALUE|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery/dischargingTime?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -179,25 +178,64 @@ GET http://localhost:4035/gotapi/battery/dischargingTime?servieId=localhost.devi
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-        "result": 0,
-    "dischargingTime": 3600
+    "result": 0,
 }
 ```
 
 
-## <a name="battery_level">Battery Status Level API
-
+## <a name="digital_post">GPIO Digital API POST
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Battery Status Level API|2.0.0|同期I/F|
+|GPIO Digital API POST|1.0.0|同期I/F|
 
 ### 概要
-スマートデバイスのバッテリー残量を取得する。
+指定されたPINにデジタル値のHIGH(1)またはLOW(0)を出力。
 
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/battery/level|
+|POST|/gotapi/gpio/digital/pin番号|
+
+|論理名|物理名|データ型|省略|設定値|
+|:--|:--|:--|:--|:--|
+|サービスID|serviceId|string|-|取得対象スマートデバイス|
+|値|value|number|-|出力する値<br>LOW(0), HIGH(1)|
+
+### レスポンス
+|Content-Type|形式|HTTPステータス|
+|:--|:--|:--|
+|application/json|JSON|200|
+
+|論理名|物理名|データ型|省略|設定値|
+|:--|:--|:--|:--|:--|
+|処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
+
+### リクエストサンプル
+```
+POST http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+```
+
+### レスポンスサンプル
+```
+{
+    "product":"Device Connect Manager",
+    "version":"x.x",
+    "result": 0,
+}
+```
+
+## <a name="analog_get">GPIO Analog API GET
+|インターフェース名称|Version|種別|
+|:--|:--|:--|
+|GPIO Analog API GET|1.0.0|同期I/F|
+
+### 概要
+指定されたPINのアナログ値を入力。
+
+### リクエスト
+|HTTPメソッド|URI|
+|:--|:--|
+|GET|/gotapi/gpio/analog/pin番号|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -211,12 +249,11 @@ GET http://localhost:4035/gotapi/battery/dischargingTime?servieId=localhost.devi
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|属性値|level|number|-|バッテリー残量をパーセンテージで示す。<br>範囲 0.0 <= level <= 1.0|
-
+|値|value|number|-|指定したPINのアナログ値|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/gpio/analog/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -224,25 +261,64 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-        "result": 0,
-    "level": 0.5
+    "result": 0,
+    "value": 1024,
 }
 ```
 
-
-## <a name="battery_onchargingchange">Battery Status Charging Change Event API
+## <a name="analog_get">GPIO Analog API POST
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Battery Status Charging Change Event API|2.0.0|同期I/F|
+|GPIO Analog API GET|1.0.0|同期I/F|
 
 ### 概要
-スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。
-充電中フラグの値がtrueからfalse、もしくは、falseからtrueへ変わった時にイベントが発行される。
+指定されたPINのアナログ値を出力。
+
+### リクエスト
+|HTTPメソッド|URI|
+|:--|:--|
+|POST|/gotapi/gpio/analog/pin番号|
+
+|論理名|物理名|データ型|省略|設定値|
+|:--|:--|:--|:--|:--|
+|サービスID|serviceId|string|-|取得対象スマートデバイス|
+|値|value|number|-|出力するアナログ値|
+
+### レスポンス
+|Content-Type|形式|HTTPステータス|
+|:--|:--|:--|
+|application/json|JSON|200|
+
+|論理名|物理名|データ型|省略|設定値|
+|:--|:--|:--|:--|:--|
+|処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
+
+### リクエストサンプル
+```
+POST http://localhost:4035/gotapi/gpio/analog/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+```
+
+### レスポンスサンプル
+```
+{
+    "product":"Device Connect Manager",
+    "version":"x.x",
+    "result": 0,
+}
+```
+
+## <a name="onchange">GPIO Change Event API
+|インターフェース名称|Version|種別|
+|:--|:--|:--|
+|GPIO Change Event API|1.0.0|非同期I/F(イベントI/F)|
+
+### 概要
+各PINで、入力状態のモードに設定されているPINの値を定期的に送信する。
 
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/battery/onchargingchange|application/json|
+|/gotapi/gpio/onchange|application/json|
 
 
 ### メッセージ
@@ -258,20 +334,12 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
   <tr>
 
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">battery</td>
+    <td colspan="2" text-align="center">pins</td>
     <td>object</td>
     <td>-</td>
-    <td>バッテリー情報</td>
+    <td>各PINの配列</td>
   </tr>
   <tr>
-
-    <td>充電中フラグ</td>
-    <td ></td>
-    <td >charging</td>
-    <td>boolean</td>
-    <td>-</td>
-    <td>充電状態フラグ。<br>充電中:true<br非充電中:false</td>
-  </tr>
 </table>
 
 ### メッセージサンプル
@@ -279,93 +347,17 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-        "servieId":  "device1.localhost.deviceconnect.org",
-    "profile" : "battery",
-    "attribute" : "onchargingchange",
+    "servieId":  "device1.localhost.deviceconnect.org",
+    "profile" : "gpio",
+    "attribute" : "onchange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "battery" : {
-        "charging": true
-    }
-}
-```
-
-
-
-## <a name="battery_onbatterychange">Battery Status Change Event API
-|インターフェース名称|Version|種別|
-|:--|:--|:--|
-|Battery Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
-
-### 概要
-スマートデバイスのバッテリーの状態が変化したことを通知する。
-充電時間、放電時間、バッテリー残量の値が変わった時にイベントが発行される。
-
-### イベント情報
-|イベント名|Content-Type|
-|:--|:--|
-|/gotapi/battery/onbatterychange|application/json|
-
-
-### メッセージ
-
-<table>
-  <tr>
-    <td><b>論理名</b></td>
-    <td colspan="2" text-align="center"><b>物理名</b></td>
-    <td><b>データ型</b></td>
-    <td><b>省略</b></td>
-    <td><b>設定値</b></td>
-  </tr>
-  <tr>
-
-    <td>オブジェクト</td>
-    <td colspan="2" text-align="center">battery</td>
-    <td>object</td>
-    <td>-</td>
-    <td>バッテリー情報</td>
-  </tr>
-  <tr>
-
-    <td>充電時間</td>
-    <td rowspan=3></td>
-    <td >chargingTime</td>
-    <td>number</td>
-    <td>-</td>
-    <td>完全充電までの時間(秒)</td>
-  </tr>
-  <tr>
-
-    <td>放電時間</td>
-    <td >dischargingTime</td>
-    <td>number</td>
-    <td>-</td>
-    <td>完全放電までの時間(秒)</td>
-  </tr>
-  <tr>
-
-    <td>バッテリー残量</td>
-    <td >level</td>
-    <td>number</td>
-    <td>-</td>
-    <td>バッテリー残量をパーセンテージで示す。<br>範囲 0.0 <= level <= 1.0</td>
-  </tr>
-
-</table>
-
-
-### メッセージサンプル
-```
-{
-    "product":"Device Connect Manager",
-    "version":"x.x",
-        "servieId":  "device1.localhost.deviceconnect.org",
-    "profile" : "battery",
-    "attribute" : "onbatterychange",
-    "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "battery" : {
-        "chargingTime": 3600,
-        "dischargintTime": 3600,
-        "level" : 0.5
+    "pins" : {
+        "14": 1023,
+        "15": 111,
+        "16": 201,
+        "17": 0,
+        "18": 1014,
+        "19": 99,
     }
 }
 ```
