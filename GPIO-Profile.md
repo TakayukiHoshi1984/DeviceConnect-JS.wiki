@@ -99,21 +99,18 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
     "value": 1
 }
 ```
-
-
-## <a name="battery_charging_time">Battery Status Charging Time API
-
+## <a name="digital_put">GPIO Digital API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Battery Status Charging Time API|2.0.0|同期I/F|
+|GPIO Digital API PUT|1.0.0|同期I/F|
 
 ### 概要
-スマートデバイスのバッテリーの充電状態を取得する。
+指定されたPINにデジタル値のHIGH(1)を出力。
 
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/battery/chargingTime|
+|PUT|/gotapi/gpio/digital/pin番号|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -127,11 +124,10 @@ GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|充電時間|chargingTime|boolean|-|完全充電までの時間(秒) 満充電、もしくは、非充電中の場合は0 システムとして取得出来ない場合はNumber.MAX_VALUE|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery/chargingTime?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/gpio/digital/1?servieId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -139,8 +135,7 @@ GET http://localhost:4035/gotapi/battery/chargingTime?servieId=localhost.devicec
 {
     "product":"Device Connect Manager",
     "version":"x.x",
-        "result": 0,
-    "chargingTime": 3600
+    "result": 0,
 }
 ```
 
