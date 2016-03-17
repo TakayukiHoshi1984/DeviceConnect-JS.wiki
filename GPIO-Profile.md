@@ -83,7 +83,7 @@ GET http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&a
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|属性値|value|number|-|PINの値、1 or 0が返ってくる。|
+|属性値|value|number|-|PINの値、HIGH(1) or LOW(0)が返ってくる。|
 
 ### リクエストサンプル
 ```
