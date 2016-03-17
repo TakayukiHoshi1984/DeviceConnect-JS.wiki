@@ -1,39 +1,40 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[Battery Status API](#battery)|スマートデバイスのバッテリー情報を取得する。|
-|[Battery Status Charging API](#battery_charging)|スマートデバイスの充電状態フラグを取得する。|
-|[Battery Status Charging Time API](#battery_charging_time)|スマートデバイスの充電完了時間を取得する。|
-|[Battery Status Discharging Time API](#battery_discharging_time)|スマートデバイスの放電完了時間を取得する。|
-|[Battery Status Level API](#battery_level)|スマートデバイスのバッテリー残量を取得する。|
-|[Battery Status Charging Change Event API](#battery_onchargingchange)|スマートデバイスの充電状態変化通知を受領する。|
-|[Battery Status Change Event API](#battery_onbatterychange)|スマートデバイスのバッテリー状態変化通知を受領する。|
+|[GPIO Export API](#export)|出力/入力の種類を設定する。|
+|[GPIO Digital API GET](#digital_get)|デジタルの入力。|
+|[GPIO Digital API PUT](#digital_put)|デジタルの出力。HIGHを出力。|
+|[GPIO Digital API DELECT](#digital_delete)|デジタルの出力。LOWを出力。|
+|[GPIO Digital API POST](#digital_post)|デジタルの出力。HIGH, LOWいずれかを出力|
+|[GPIO Analog API GET](#analog_get)|アナログの入力。|
+|[GPIO Analog API POST](#analog_post)|アナログの出力。PWMで出力。|
+|[GPIO Change Event API](#onchange)|定期的な値の取得。|
 
 ### 機能概要
-スマートデバイスのバッテリー情報を提供するAPI。
+General Purpose Input/Output（汎用入出力）にアクセスする機能を提供するProfile。
 
 ### 参考API
-http://www.w3.org/TR/2012/CR-battery-status-20120508/
+WebGPIO Draft Specification<br>
+[https://rawgit.com/browserobo/WebGPIO/master/index.html](https://rawgit.com/browserobo/WebGPIO/master/index.html)
 
-
-## <a name="battery">Battery Status API
+## <a name="export">GPIO Export API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Battery Status API|2.0.0|同期I/F|
+|GPIO Export API|1.0.0|同期I/F|
 
 ### 概要
-スマートデバイスのバッテリー情報を取得する。
-スマートデバイスのバッテリー情報として取得できない値がある場合は適切な値を代入してレスポンスを返却する。
+出力/入力の種類を設定する。
 
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/battery|
+|POST|/gotapi/gpio/export/pin番号|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象スマートデバイス|
+|モード|mode|int|-|設定するモード<br>0:デジタルIN, 1:デジタルOUT, 2:アナログIN, 3:アナログOUT|
 
 ### レスポンス
 
@@ -44,25 +45,15 @@ http://www.w3.org/TR/2012/CR-battery-status-20120508/
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|充電中フラグ|charging|boolean|-|充電状態フラグ。<br>充電中:true<br>非充電中:false|
-|充電時間|chargingTime|number|-|完全充電までの時間(秒) 満充電、もしくは、非充電中の場合は0 システムとして取得出来ない場合はNumber.MAX_VALUE|
-|放電時間|dischargingTime|number|-|完全放電までの時間(秒)充電中、もしくは、システムとして取得出来ない場合はNumber.MAX_VALUE|
-|バッテリー残量|level|number|-|バッテリー残量をパーセンテージで示す。<br>範囲 0.0 <= level <= 1.0|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery?servieId=localhost.dconnect.com&accessToken=xxxx
+GET http://localhost:4035/gotapi/gpio/export/1?servieId=localhost.dconnect.com&accessToken=xxxx
 ```
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
-    "version":"x.x",
-        "result": 0,
-    "charging": true,
-    "chargingTime": 3600,
-    "dischargingTime": 3600,
-    "level": 0.5
+    "result": 0,
 }
 ```
 
