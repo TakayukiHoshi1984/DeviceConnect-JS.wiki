@@ -34,7 +34,7 @@ WebGPIO Draft Specification<br>
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象スマートデバイス|
-|モード|mode|int|-|設定するモード<br>0:デジタルIN, 1:デジタルOUT, 2:アナログIN, 3:アナログOUT|
+|モード|mode|number|-|設定するモード<br>0:デジタルIN, 1:デジタルOUT, 2:アナログIN, 3:アナログOUT|
 
 ### レスポンス
 
