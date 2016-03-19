@@ -494,13 +494,11 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
   </tr>
   <tr>
     <td>接続先アドレスID</td>
-    <td></td>
     <td colspan=3>addressId</td>
     <td>string</td>
     <td>-</td>
     <td>発信元デバイスのアドレス。</td>
   </tr>
-
   <tr>
     <td>相手局リソース情報</td>
     <td colspan=3>remote</td>
