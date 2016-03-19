@@ -4,7 +4,7 @@
 |[GPIO Export API](#export)|出力/入力の種類を設定する。|
 |[GPIO Digital API GET](#digital_get)|デジタルの入力。|
 |[GPIO Digital API PUT](#digital_put)|デジタルの出力。HIGHを出力。|
-|[GPIO Digital API DELECT](#digital_delete)|デジタルの出力。LOWを出力。|
+|[GPIO Digital API DELETE](#digital_delete)|デジタルの出力。LOWを出力。|
 |[GPIO Digital API POST](#digital_post)|デジタルの出力。HIGH, LOWいずれかを出力|
 |[GPIO Analog API GET](#analog_get)|アナログの入力。|
 |[GPIO Analog API POST](#analog_post)|アナログの出力。PWMで出力。|
@@ -149,7 +149,7 @@ PUT http://localhost:4035/gotapi/gpio/digital/1
 }
 ```
 
-## <a name="digital_put">GPIO Digital API DELETE
+## <a name="digital_delete">GPIO Digital API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |GPIO Digital API DELETE|1.0.0|同期I/F|
