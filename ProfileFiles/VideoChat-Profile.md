@@ -243,6 +243,10 @@ VideoChatの接続を行う。
 |映像リソースURI|video|string|○|<ul><li>true: デバイス標準のカメラから取得できる映像を利用する。</li><li>false: 映像リソースを利用しない。<li>URI: 指定されたURIの映像リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |音声リソースURI|audio|string|○|<ul><li>true: デバイス標準のマイクから取得できる映像を利用する。</li><li>false: 音声リソースを利用しない。</li><li>URL: 指定されたURIの音声リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |コンフィグ|config|string|○|必要に応じてAPIキーなどを格納する任意の文字列|
+|出力設定|outputs|String|○|<ul><li>HOST表示: host</li><li>アプリケーション表示:app</li></ul>ホストデバイスの画面上に表示する場合はhostを指定する。省略された場合はhost指定として動作する。アプリケーション等でURIを参照して表示する場合は、appを指定する。|
+|サンプリング周波数|audioSampleRate|number|○|<ul><li>48000</li><li>44100</li><li>32000</li><li>22050</li></ul>サンプリング周波数を設定する。省略された場合は48000。|
+|量子化ビット数|audioBitDepth|String|○|<ul><li>PCM_8BIT</li><li>PCM_16BIT</li><li>PCM_FLOAT</li></ul>量子化ビット数を設定する。省略された場合はPCM_FLOAT。|
+|チャンネル数|audioChannel|String|○|<ul><li>Monaural</li><li>Stereo</li></ul>チャンネル数を設定する。省略され場合は、Monaural。|
 
 ### レスポンス
 |Content-Type|形式|HTTPステータス|
