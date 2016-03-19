@@ -243,10 +243,10 @@ VideoChatの接続を行う。
 |映像リソースURI|video|string|○|<ul><li>true: デバイス標準のカメラから取得できる映像を利用する。</li><li>false: 映像リソースを利用しない。<li>URI: 指定されたURIの映像リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |音声リソースURI|audio|string|○|<ul><li>true: デバイス標準のマイクから取得できる映像を利用する。</li><li>false: 音声リソースを利用しない。</li><li>URL: 指定されたURIの音声リソースを利用する。</li></ul>省略された場合は、trueと同じ扱い。|
 |コンフィグ|config|string|○|必要に応じてAPIキーなどを格納する任意の文字列|
-|出力設定|outputs|String|○|<ul><li>HOST表示: host</li><li>アプリケーション表示:app</li></ul>ホストデバイスの画面上に表示する場合はhostを指定する。省略された場合はhost指定として動作する。アプリケーション等でURIを参照して表示する場合は、appを指定する。|
+|出力設定|outputs|string|○|<ul><li>HOST表示: host</li><li>アプリケーション表示:app</li></ul>ホストデバイスの画面上に表示する場合はhostを指定する。省略された場合はhost指定として動作する。アプリケーション等でURIを参照して表示する場合は、appを指定する。|
 |サンプリング周波数|audioSampleRate|number|○|<ul><li>48000</li><li>44100</li><li>32000</li><li>22050</li></ul>サンプリング周波数を設定する。省略された場合は48000。|
-|量子化ビット数|audioBitDepth|String|○|<ul><li>PCM_8BIT</li><li>PCM_16BIT</li><li>PCM_FLOAT</li></ul>量子化ビット数を設定する。省略された場合はPCM_FLOAT。|
-|チャンネル数|audioChannel|String|○|<ul><li>Monaural</li><li>Stereo</li></ul>チャンネル数を設定する。省略され場合は、Monaural。|
+|量子化ビット数|audioBitDepth|string|○|<ul><li>PCM_8BIT</li><li>PCM_16BIT</li><li>PCM_FLOAT</li></ul>量子化ビット数を設定する。省略された場合はPCM_FLOAT。|
+|チャンネル数|audioChannel|string|○|<ul><li>Monaural</li><li>Stereo</li></ul>チャンネル数を設定する。省略され場合は、Monaural。|
 
 ### レスポンス
 |Content-Type|形式|HTTPステータス|
@@ -472,22 +472,22 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
 <table>
   <tr>
     <td><b>論理名</b></td>
-    <td colspan="2" text-align="center"><b>物理名</b></td>
+    <td colspan="4" text-align="center"><b>物理名</b></td>
     <td><b>データ型</b></td>
     <td><b>省略</b></td>
     <td><b>設定値</b></td>
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2">oncall</td>
+    <td colspan="4">oncall</td>
     <td>array</td>
     <td>-</td>
     <td>通話を開始したデバイスの情報の配列。</td>
   </tr>
   <tr>
     <td>デバイス名</td>
-    <td></td>
-    <td>name</td>
+    <td rowspan=30></td>
+    <td colspan=3>name</td>
     <td>string</td>
     <td>-</td>
     <td>発信元デバイスの名前。</td>
@@ -495,26 +495,211 @@ PUT  http://localhost:4035/gotapi/videochat/oncall
   <tr>
     <td>接続先アドレスID</td>
     <td></td>
-    <td>addressId</td>
+    <td colspan=3>addressId</td>
     <td>string</td>
     <td>-</td>
     <td>発信元デバイスのアドレス。</td>
   </tr>
+
+  <tr>
+    <td>相手局リソース情報</td>
+    <td colspan=3>remote</td>
+    <td>array</td>
+    <td>○</td>
+    <td>相手局リソース情報</td>
+  </tr>
+  <tr>
+    <td>映像関連情報</td>
+    <td rowspan=6></td>
+    <td colspan=2>video</td>
+    <td>array</td>
+    <td>○</td>
+    <td>映像関連情報</td>
+  </tr>
   <tr>
     <td>映像リソースURI</td>
-    <td></td>
-    <td>video</td>
+    <td rowspan=5></td>
+    <td colspan=1>uri</td>
     <td>string</td>
     <td>○</td>
-    <td>映像のリソースURI。</td>
+    <td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い。</td>
+  </tr>
+  <tr>
+    <td>MIME Type</td>
+    <td colspan=1>mimeType</td>
+    <td>string</td>
+    <td>○</td>
+    <td>映像リソースのMIMEタイプ。</td>
+  </tr>
+  <tr>
+    <td>フレームレート</td>
+    <td colspan=1>frameRate</td>
+    <td>number</td>
+    <td>○</td>
+    <td>映像リソースのフレームレート。</td>
+  </tr>
+  <tr>
+    <td>幅</td>
+    <td colspan=1>width</td>
+    <td>number</td>
+    <td>○</td>
+    <td>通知時点での幅（可変）</td>
+  <tr>
+    <td>高さ</td>
+    <td colspan=1>height</td>
+    <td>number</td>
+    <td>○</td>
+    <td>通知時点での高さ（可変）</td>
+  </tr>
+  <tr>
+    <td>音声関連情報</td>
+    <td rowspan=7></td>
+    <td colspan=2>audio</td>
+    <td>array</td>
+    <td>○</td>
+    <td>音声関連情報</td>
   </tr>
   <tr>
     <td>音声リソースURI</td>
-    <td></td>
-    <td>audio</td>
+    <td rowspan=6></td>
+    <td colspan=1>uri</td>
     <td>string</td>
     <td>○</td>
-    <td>音声のリソースURI。</td>
+    <td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td>
+  </tr>
+  <tr>
+    <td>MIME Type</td>
+    <td colspan=1>mimeType</td>
+    <td>string</td>
+    <td>○</td>
+    <td>音声リソースのMIMEタイプ。</td>
+  </tr>
+  <tr>
+    <td>サンプルレート</td>
+    <td colspan=1>sampleRate</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのサンプルレート。</td>
+  </tr>
+  <tr>
+    <td>チャンネル数</td>
+    <td colspan=1>channels</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのチャンネル数。</td>
+  <tr>
+    <td>サンプルサイズ</td>
+    <td colspan=1>sampleSize</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのサンプルサイズ。</td>
+  </tr>
+  <tr>
+    <td>ブロックサイズ</td>
+    <td colspan=1>blockSize</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのブロックサイズ。</td>
+  </tr>
+  <tr>
+    <td>自局リソース情報</td>
+    <td colspan=3>local</td>
+    <td>array</td>
+    <td>○</td>
+    <td>自局リソース情報</td>
+  </tr>
+  <tr>
+    <td>映像関連情報</td>
+    <td rowspan=6></td>
+    <td colspan=2>video</td>
+    <td>array</td>
+    <td>○</td>
+    <td>映像関連情報</td>
+  </tr>
+  <tr>
+    <td>映像リソースURI</td>
+    <td rowspan=5></td>
+    <td colspan=1>uri</td>
+    <td>string</td>
+    <td>○</td>
+    <td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い。</td>
+  </tr>
+  <tr>
+    <td>MIME Type</td>
+    <td colspan=1>mimeType</td>
+    <td>string</td>
+    <td>○</td>
+    <td>映像リソースのMIMEタイプ。</td>
+  </tr>
+  <tr>
+    <td>フレームレート</td>
+    <td colspan=1>frameRate</td>
+    <td>number</td>
+    <td>○</td>
+    <td>映像リソースのフレームレート。</td>
+  </tr>
+  <tr>
+    <td>幅</td>
+    <td colspan=1>width</td>
+    <td>number</td>
+    <td>○</td>
+    <td>通知時点での幅（可変）</td>
+  <tr>
+    <td>高さ</td>
+    <td colspan=1>height</td>
+    <td>number</td>
+    <td>○</td>
+    <td>通知時点での高さ（可変）</td>
+  </tr>
+  <tr>
+    <td>音声関連情報</td>
+    <td rowspan=7></td>
+    <td colspan=2>audio</td>
+    <td>array</td>
+    <td>○</td>
+    <td>音声関連情報</td>
+  </tr>
+  <tr>
+    <td>音声リソースURI</td>
+    <td rowspan=6></td>
+    <td colspan=1>uri</td>
+    <td>string</td>
+    <td>○</td>
+    <td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td>
+  </tr>
+  <tr>
+    <td>MIME Type</td>
+    <td colspan=1>mimeType</td>
+    <td>string</td>
+    <td>○</td>
+    <td>音声リソースのMIMEタイプ。</td>
+  </tr>
+  <tr>
+    <td>サンプルレート</td>
+    <td colspan=1>sampleRate</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのサンプルレート。</td>
+  </tr>
+  <tr>
+    <td>チャンネル数</td>
+    <td colspan=1>channels</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのチャンネル数。</td>
+  <tr>
+    <td>サンプルサイズ</td>
+    <td colspan=1>sampleSize</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのサンプルサイズ。</td>
+  </tr>
+  <tr>
+    <td>ブロックサイズ</td>
+    <td colspan=1>blockSize</td>
+    <td>number</td>
+    <td>○</td>
+    <td>音声リソースのブロックサイズ。</td>
   </tr>
 </table>
 
