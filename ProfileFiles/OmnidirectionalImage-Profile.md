@@ -102,7 +102,7 @@ ROI画像の設定を変更する。
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery/charging?servieId=localhost.deviceconnect.org&accessToken=xxxxx&width=600&height=400
+GET http://localhost:4035/gotapi/omnidirectional_image/roi/settings?servieId=localhost.deviceconnect.org&accessToken=xxxxx&width=600&height=400
 ```
 
 ### レスポンスサンプル
@@ -145,7 +145,7 @@ ROI画像の受信を終了する。
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/battery/chargingTime?servieId=localhost.deviceconnect.org&accessToken=xxxxx&uri=http://localhost:9000/xxxxx
+GET http://localhost:4035/gotapi/omnidirectional_image/roi?servieId=localhost.deviceconnect.org&accessToken=xxxxx&uri=http://localhost:9000/xxxxx
 ```
 
 ### レスポンスサンプル
