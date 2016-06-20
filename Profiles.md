@@ -38,3 +38,8 @@
 |[[TV|TV-Profile]]|TV機器を操作する機能を提供するProfile|
 |[[Vibration|Vibration-Profile]]|バイブレーション操作機能を提供するProfile|
 |[[VideoChat|VideoChat-Profile]]|ビデオチャット機能を提供するProfile|
+|[[ECG|ECG-Profile]]|ECGを通知する機能を提供するProfile|
+|[[StressEstimation|StressEstimation-Profile]]|ストレス推定を通知する機能を提供するProfile|
+|[[PoseEstimation|PoseEstimation-Profile]]|姿勢推定を通知する機能を提供するProfile|
+|[[WalkState|WalkState-Profile]]|歩行状態を通知する機能を提供するProfile|
+
