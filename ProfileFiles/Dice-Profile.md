@@ -22,7 +22,7 @@
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/dice/magnetometer/onmagnetometer|application/json|
+|/gotapi/dice/magnetometer/onMagnetometer|application/json|
 
 
 
@@ -90,7 +90,7 @@
     "api" : "gotapi",
     "profile":"dice",
     "interface":"magnetometer",
-    "attribute":"onmagnetometer",
+    "attribute":"onMagnetometer",
 	 "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "magnetometer" : {
 		"x": 1.402,
@@ -115,7 +115,7 @@
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/dice/onlocator|application/json|
+|/gotapi/dice/onDice|application/json|
 
 
 
@@ -155,7 +155,7 @@
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile":"dice",
-    "attribute":"ondice",
+    "attribute":"onDice",
     "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "dice":{
         "pip":1

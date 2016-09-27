@@ -172,8 +172,8 @@ var myAppName = "com.test.html5.app1";
 
 function authorization(){
 
-      var scopes = Array("battery", "connect", "deviceorientation", "file_descriptor", "file", "media_player",
-    		"mediastream_recording", "notification", "phone", "proximity", "settings", "vibration",
+      var scopes = Array("battery", "connect", "deviceorientation", "fileDescriptor", "file", "mediaPlayer",
+    		"mediastreamRecording", "notification", "phone", "proximity", "settings", "vibration",
     		"serviceinformation", "servicediscovery");
 
 
@@ -194,8 +194,8 @@ function authorization(){
 以下の箇所では、Hostデバイスプラグインが対応しているProfileの一覧を指定しています。
 必要に応じて、Profile名を制限してください。
 ```javascript
-      var scopes = Array("battery", "connect", "deviceorientation", "file_descriptor", "file", "media_player",
-    		"mediastream_recording", "notification", "phone", "proximity", "settings", "vibration",
+      var scopes = Array("battery", "connect", "deviceorientation", "fileDescriptor", "file", "mediaPlayer",
+    		"mediastreamRecording", "notification", "phone", "proximity", "settings", "vibration",
     		"serviceinformation", "servicediscovery");
 
 ```
@@ -268,9 +268,9 @@ var myAppName = "com.test.html5.app1";
 // アクセストークンの発行を要求
 function authorization(){
 
-      var scopes = Array("battery", "connect", "deviceorientation", "file_descriptor", "file", "media_player",
-    		"mediastream_recording", "notification", "phone", "proximity", "settings", "vibration", "light",
-    		"remote_controller", "drive_controller", "mhealth", "sphero", "dice", "temperature","camera",
+      var scopes = Array("battery", "connect", "deviceorientation", "fileDescriptor", "file", "mediaPlayer",
+    		"mediastreamRecording", "notification", "phone", "proximity", "settings", "vibration", "light",
+    		"remoteController", "driveController", "mhealth", "sphero", "dice", "temperature","camera",
     		"serviceinformation", "servicediscovery");
 
 
@@ -356,9 +356,9 @@ var myAppName = "com.test.html5.app1";
 // アクセストークンの発行を要求
 function authorization(){
 
-      var scopes = Array("battery", "connect", "deviceorientation", "file_descriptor", "file", "media_player",
-    		"mediastream_recording", "notification", "phone", "proximity", "settings", "vibration", "light",
-    		"remote_controller", "drive_controller", "mhealth", "sphero", "dice", "temperature","camera",
+      var scopes = Array("battery", "connect", "deviceorientation", "fileDescriptor", "file", "mediaPlayer",
+    		"mediastreamRecording", "notification", "phone", "proximity", "settings", "vibration", "light",
+    		"remoteController", "driveController", "mhealth", "sphero", "dice", "temperature","camera",
     		"serviceinformation", "servicediscovery");
 
 
@@ -475,7 +475,7 @@ URIが、POSTの場合はdConnect.post()を、PUTの場合はdConnect.put()を�
  width="270" height="480" alt="" /></a></center>
 
 
-ここから先は、Host Pluginが必須になります。mediastream_recordingプロファイルが選択され、Hostプラグインが写真を撮影し、撮影した写真をブラウザに表示するサンプルを作成します。　
+ここから先は、Host Pluginが必須になります。mediastreamRecordingプロファイルが選択され、Hostプラグインが写真を撮影し、撮影した写真をブラウザに表示するサンプルを作成します。　
  Host Pluginのインストール方法は、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android/wiki/Host-Build)などを参考にしてください。
 
 <br>
@@ -544,9 +544,9 @@ var myAppName = "com.test.html5.app1";
 // アクセストークンの発行を要求
 function authorization(){
 
-      var scopes = Array("battery", "connect", "deviceorientation", "file_descriptor", "file", "media_player",
-    		"mediastream_recording", "notification", "phone", "proximity", "settings", "vibration", "light",
-    		"remote_controller", "drive_controller", "mhealth", "sphero", "dice", "temperature","camera",
+      var scopes = Array("battery", "connect", "deviceorientation", "fileDescriptor", "file", "mediaPlayer",
+    		"mediastreamRecording", "notification", "phone", "proximity", "settings", "vibration", "light",
+    		"remoteController", "driveController", "mhealth", "sphero", "dice", "temperature","camera",
     		"serviceinformation", "servicediscovery");
 
 
@@ -617,7 +617,7 @@ function searchServiceInformation(serviceId) {
 
 // Profile別処理の分岐
 function searchProfile(serviceId, profile) {
-   	if (profile == "mediastream_recording") {
+   	if (profile == "mediastreamRecording") {
         doTakePhoto(serviceId);
     }
 }
@@ -626,7 +626,7 @@ function searchProfile(serviceId, profile) {
 function doTakePhoto(serviceId) {
 
     var builder = new dConnect.URIBuilder();
-    builder.setProfile("mediastream_recording");
+    builder.setProfile("mediastreamRecording");
     builder.setAttribute("takephoto");
     builder.setServiceId(serviceId);
     builder.setAccessToken(accessToken);
@@ -651,7 +651,7 @@ function doTakePhoto(serviceId) {
 }
 ```
 
-Profile一覧から、mediastream_recordingを選択すると写真の撮影が行われ、ページの一番下に撮影した画像が表示されます。
+Profile一覧から、mediastreamRecordingを選択すると写真の撮影が行われ、ページの一番下に撮影した画像が表示されます。
 
 <center>
 <a href="img_HTMLApplicationManual/image7.png" target="_blank">

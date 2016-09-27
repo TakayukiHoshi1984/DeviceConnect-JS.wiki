@@ -6,8 +6,8 @@
 |[Battery Status Charging Time API](#battery_charging_time)|スマートデバイスの充電完了時間を取得する。|
 |[Battery Status Discharging Time API](#battery_discharging_time)|スマートデバイスの放電完了時間を取得する。|
 |[Battery Status Level API](#battery_level)|スマートデバイスのバッテリー残量を取得する。|
-|[Battery Status Charging Change Event API](#battery_onchargingchange)|スマートデバイスの充電状態変化通知を受領する。|
-|[Battery Status Change Event API](#battery_onbatterychange)|スマートデバイスのバッテリー状態変化通知を受領する。|
+|[Battery Status Charging Change Event API](#battery_onChargingChange)|スマートデバイスの充電状態変化通知を受領する。|
+|[Battery Status Change Event API](#battery_onBatteryChange)|スマートデバイスのバッテリー状態変化通知を受領する。|
 
 ### 機能概要
 スマートデバイスのバッテリー情報を提供するAPI。
@@ -244,7 +244,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 ```
 
 
-## <a name="battery_onchargingchange">Battery Status Charging Change Event API
+## <a name="battery_onChargingChange">Battery Status Charging Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Battery Status Charging Change Event API|2.0.0|同期I/F|
@@ -256,7 +256,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/battery/onchargingchange|application/json|
+|/gotapi/battery/onChargingChange|application/json|
 
 
 ### メッセージ
@@ -295,7 +295,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
     "version":"x.x",
         "servieId":  "device1.localhost.deviceconnect.org",
     "profile" : "battery",
-    "attribute" : "onchargingchange",
+    "attribute" : "onChargingChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "battery" : {
         "charging": true
@@ -305,7 +305,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 
 
 
-## <a name="battery_onbatterychange">Battery Status Change Event API
+## <a name="battery_onBatteryChange">Battery Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Battery Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
@@ -317,7 +317,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/battery/onbatterychange|application/json|
+|/gotapi/battery/onBatteryChange|application/json|
 
 
 ### メッセージ
@@ -374,7 +374,7 @@ GET http://localhost:4035/gotapi/battery/level?servieId=localhost.deviceconnect.
     "version":"x.x",
         "servieId":  "device1.localhost.deviceconnect.org",
     "profile" : "battery",
-    "attribute" : "onbatterychange",
+    "attribute" : "onBatteryChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "battery" : {
         "chargingTime": 3600,

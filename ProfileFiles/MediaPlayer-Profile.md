@@ -1,22 +1,22 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[Media Player Media API](#media_player_media_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。メディア再生中にmediaIdを再指定した場合は、新たに指定されたメディアの再生が始まる事とする。|
-|[Media Player Media API](#media_player_media_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。|
-|[Media Player MediaList API](#media_player_list)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。|
-|[Media Player Status API](#media_player_status)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Play API](#media_player_play)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。停止状態以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Stop API](#media_player_stop)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
-|[Meida Player Pause API](#media_player_pause)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Resume API](#media_player_resume)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。一時停止以外の状態で呼び出された場合はエラーを返却する。|
-|[Media Player Seek API](#media_player_seek_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Seek API](#media_player_seek_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。再生中のメディアが無い場合はエラーを返却する。|
-|[Media Player Volume API](#media_player_volume_put)|スマートデバイスのメディアプレイヤーの再生音量を変更する。システム全体の音量を変更したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
-|[Media Player Volume API](#media_player_volume_get)|スマートデバイスのメディアプレイヤーの再生音量を取得する。システム全体の音量を取得したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
-|[Media Player Mute API](#media_player_mute_put)|スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。|
-|[Media Player Mute API](#media_player_mute_delete)|スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。|
-|[Media Player Mute API](#media_player_mute_get)|スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。|
-|[Media Player Status Change Event API](#media_player_status_change_event)|スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知を受領する。再生位置の変化はイベント通知対象ではないが、先述のコンテンツ再生状態の変化通知の際、再生位置が併せて通知される。|
+|[Media Player Media API](#mediaPlayer_media_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）を変更する。メディア再生中にmediaIdを再指定した場合は、新たに指定されたメディアの再生が始まる事とする。|
+|[Media Player Media API](#mediaPlayer_media_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の情報を取得する。|
+|[Media Player MediaList API](#mediaPlayer_list)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の一覧を取得する。|
+|[Media Player Status API](#mediaPlayer_status)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態（音声・映像の再生・一時停止・ミュート）を取得する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Play API](#mediaPlayer_play)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。停止状態以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Stop API](#mediaPlayer_stop)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
+|[Meida Player Pause API](#mediaPlayer_pause)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を一時停止に変更する。再生中のメディアが無い場合はエラーを返却する。再生中以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Resume API](#mediaPlayer_resume)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生状態を再生中に変更する。再生中のメディアが無い場合はエラーを返却する。一時停止以外の状態で呼び出された場合はエラーを返却する。|
+|[Media Player Seek API](#mediaPlayer_seek_put)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を変更する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Seek API](#mediaPlayer_seek_get)|スマートデバイスの再生コンテンツ（再生対象の音楽、映像）の再生位置を取得する。再生中のメディアが無い場合はエラーを返却する。|
+|[Media Player Volume API](#mediaPlayer_volume_put)|スマートデバイスのメディアプレイヤーの再生音量を変更する。システム全体の音量を変更したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
+|[Media Player Volume API](#mediaPlayer_volume_get)|スマートデバイスのメディアプレイヤーの再生音量を取得する。システム全体の音量を取得したい場合はSettingsプロファイルのVolume Settings APIを用いる事。|
+|[Media Player Mute API](#mediaPlayer_mute_put)|スマートデバイスのメディアプレイヤー再生音量のミュートを有効にする。|
+|[Media Player Mute API](#mediaPlayer_mute_delete)|スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。|
+|[Media Player Mute API](#mediaPlayer_mute_get)|スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。|
+|[Media Player Status Change Event API](#mediaPlayer_status_change_event)|スマートデバイスのコンテンツ再生状態の変化（音声または映像の再生・一時停止・ミュート、再生コンテンツ変更、音量変更）通知を受領する。再生位置の変化はイベント通知対象ではないが、先述のコンテンツ再生状態の変化通知の際、再生位置が併せて通知される。|
 
 ## 機能概要
 スマートデバイス上のメディアの再生状態の変更要求を通知するAPI。
@@ -24,7 +24,7 @@
 ## 参考API
 なし
 
-## <a name="media_player_media_put">Media Player Media API PUT
+## <a name="mediaPlayer_media_put">Media Player Media API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Media API|2.0.0|同期I/F|
@@ -36,7 +36,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/media	|
+|PUT|/gotapi/mediaPlayer/media	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -54,7 +54,7 @@
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/media
+PUT  http://localhost:4035/gotapi/mediaPlayer/media
 ```
 |PUTデータ|
 |:--|
@@ -69,7 +69,7 @@ PUT  http://localhost:4035/gotapi/media_player/media
 }
 ```
 
-## <a name="media_player_media_get">Media Player Media API GET
+## <a name="mediaPlayer_media_get">Media Player Media API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Media API|2.0.0|同期I/F|
@@ -80,7 +80,7 @@ PUT  http://localhost:4035/gotapi/media_player/media
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/media	|
+|GET|/gotapi/mediaPlayer/media	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -208,7 +208,7 @@ PUT  http://localhost:4035/gotapi/media_player/media
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_player/media?serviceId=xxxxx.localhost.deviceconnect.org&mediaId=12345&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediaPlayer/media?serviceId=xxxxx.localhost.deviceconnect.org&mediaId=12345&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -236,7 +236,7 @@ GET  http://localhost:4035/gotapi/media_player/media?serviceId=xxxxx.localhost.d
 }
 ```
 
-## <a name="media_player_list">Media Player Media List API
+## <a name="mediaPlayer_list">Media Player Media List API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player MediaList API|2.0.0|同期I/F|
@@ -247,7 +247,7 @@ GET  http://localhost:4035/gotapi/media_player/media?serviceId=xxxxx.localhost.d
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/media_list|
+|GET|/gotapi/mediaPlayer/mediaList|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -391,7 +391,7 @@ GET  http://localhost:4035/gotapi/media_player/media?serviceId=xxxxx.localhost.d
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_player/media_llist?serviceId=xxxxx.localhost.deviceconnect.org&mimeType=audio％２Fmp3&limit=10&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediaPlayer/media_llist?serviceId=xxxxx.localhost.deviceconnect.org&mimeType=audio％２Fmp3&limit=10&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -443,7 +443,7 @@ GET  http://localhost:4035/gotapi/media_player/media_llist?serviceId=xxxxx.local
 }
 ```
 
-## <a name="media_player_status">Media Player Status API
+## <a name="mediaPlayer_status">Media Player Status API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Status API|2.0.0|同期I/F|
@@ -455,7 +455,7 @@ GET  http://localhost:4035/gotapi/media_player/media_llist?serviceId=xxxxx.local
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/play_status|
+|GET|/gotapi/mediaPlayer/playStatus|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -475,7 +475,7 @@ GET  http://localhost:4035/gotapi/media_player/media_llist?serviceId=xxxxx.local
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_play/play_status?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/media_play/playStatus?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -488,7 +488,7 @@ GET  http://localhost:4035/gotapi/media_play/play_status?serviceId=xxxxx.localho
 }
 ```
 
-## <a name="media_player_play">Media Player Play API
+## <a name="mediaPlayer_play">Media Player Play API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Play API|2.0.0|同期I/F|
@@ -501,7 +501,7 @@ GET  http://localhost:4035/gotapi/media_play/play_status?serviceId=xxxxx.localho
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/play|
+|PUT|/gotapi/mediaPlayer/play|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -519,7 +519,7 @@ GET  http://localhost:4035/gotapi/media_play/play_status?serviceId=xxxxx.localho
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/play
+PUT  http://localhost:4035/gotapi/mediaPlayer/play
 ```
 
 |PUTデータ|
@@ -535,7 +535,7 @@ PUT  http://localhost:4035/gotapi/media_player/play
 }
 ```
 
-## <a name="media_player_stop">Media Player Stop API
+## <a name="mediaPlayer_stop">Media Player Stop API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Stop API|2.0.0|同期I/F|
@@ -548,7 +548,7 @@ PUT  http://localhost:4035/gotapi/media_player/play
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/stop|
+|PUT|/gotapi/mediaPlayer/stop|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -567,7 +567,7 @@ PUT  http://localhost:4035/gotapi/media_player/play
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/stop
+PUT  http://localhost:4035/gotapi/mediaPlayer/stop
 ```
 
 |PUTデータ|
@@ -583,7 +583,7 @@ PUT  http://localhost:4035/gotapi/media_player/stop
 }
 ```
 
-## <a name="media_player_pause">Media Player Pause API
+## <a name="mediaPlayer_pause">Media Player Pause API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Pause API|2.0.0|同期I/F|
@@ -596,7 +596,7 @@ PUT  http://localhost:4035/gotapi/media_player/stop
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/pause	|
+|PUT|/gotapi/mediaPlayer/pause	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -614,7 +614,7 @@ PUT  http://localhost:4035/gotapi/media_player/stop
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/pause
+PUT  http://localhost:4035/gotapi/mediaPlayer/pause
 ```
 
 |PUTデータ|
@@ -630,7 +630,7 @@ PUT  http://localhost:4035/gotapi/media_player/pause
 }
 ```
 
-## <a name="media_player_resume">Media Player Resume API
+## <a name="mediaPlayer_resume">Media Player Resume API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Resume API|2.0.0|同期I/F|
@@ -643,7 +643,7 @@ PUT  http://localhost:4035/gotapi/media_player/pause
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/resume|
+|PUT|/gotapi/mediaPlayer/resume|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -662,7 +662,7 @@ PUT  http://localhost:4035/gotapi/media_player/pause
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/resume
+PUT  http://localhost:4035/gotapi/mediaPlayer/resume
 ```
 
 |PUTデータ|
@@ -679,7 +679,7 @@ PUT  http://localhost:4035/gotapi/media_player/resume
 ```
 
 
-## <a name="media_player_seek_put">Media Player Seek API PUT
+## <a name="mediaPlayer_seek_put">Media Player Seek API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Seek API|2.0.0|同期I/F|
@@ -691,7 +691,7 @@ PUT  http://localhost:4035/gotapi/media_player/resume
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/seek|
+|PUT|/gotapi/mediaPlayer/seek|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -710,7 +710,7 @@ PUT  http://localhost:4035/gotapi/media_player/resume
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/seek
+PUT  http://localhost:4035/gotapi/mediaPlayer/seek
 ```
 
 |PUTデータ|
@@ -726,7 +726,7 @@ PUT  http://localhost:4035/gotapi/media_player/seek
 }
 ```
 
-## <a name="media_player_seek_get">Media Player Seek API GET
+## <a name="mediaPlayer_seek_get">Media Player Seek API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Seek API|2.0.0|同期I/F|
@@ -738,7 +738,7 @@ PUT  http://localhost:4035/gotapi/media_player/seek
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/seek|
+|GET|/gotapi/mediaPlayer/seek|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -753,7 +753,7 @@ PUT  http://localhost:4035/gotapi/media_player/seek
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_player/seek?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediaPlayer/seek?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -766,7 +766,7 @@ GET  http://localhost:4035/gotapi/media_player/seek?serviceId=xxxxx.localhost.de
 }
 ```
 
-## <a name="media_player_volume_put">Media Player Volume API PUT
+## <a name="mediaPlayer_volume_put">Media Player Volume API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Volume API|2.0.0|同期I/F|
@@ -778,7 +778,7 @@ GET  http://localhost:4035/gotapi/media_player/seek?serviceId=xxxxx.localhost.de
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/volume|
+|PUT|/gotapi/mediaPlayer/volume|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -799,7 +799,7 @@ GET  http://localhost:4035/gotapi/media_player/seek?serviceId=xxxxx.localhost.de
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/volume
+PUT  http://localhost:4035/gotapi/mediaPlayer/volume
 ```
 
 |PUTデータ|
@@ -815,7 +815,7 @@ PUT  http://localhost:4035/gotapi/media_player/volume
 }
 ```
 
-## <a name="media_player_volume_get">Media Player Volume API GET
+## <a name="mediaPlayer_volume_get">Media Player Volume API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Volume API|2.0.0|同期I/F|
@@ -827,7 +827,7 @@ PUT  http://localhost:4035/gotapi/media_player/volume
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/volume|
+|GET|/gotapi/mediaPlayer/volume|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -841,7 +841,7 @@ PUT  http://localhost:4035/gotapi/media_player/volume
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_player/volume?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediaPlayer/volume?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -854,7 +854,7 @@ GET  http://localhost:4035/gotapi/media_player/volume?serviceId=xxxxx.localhost.
 }
 ```
 
-## <a name="media_player_mute_put">Media Player Mute API PUT
+## <a name="mediaPlayer_mute_put">Media Player Mute API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -865,7 +865,7 @@ GET  http://localhost:4035/gotapi/media_player/volume?serviceId=xxxxx.localhost.
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/media_player/mute|
+|PUT|/gotapi/mediaPlayer/mute|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -883,7 +883,7 @@ GET  http://localhost:4035/gotapi/media_player/volume?serviceId=xxxxx.localhost.
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/media_player/mute
+PUT  http://localhost:4035/gotapi/mediaPlayer/mute
 ```
 
 |PUTデータ|
@@ -899,7 +899,7 @@ PUT  http://localhost:4035/gotapi/media_player/mute
 }
 ```
 
-## <a name="media_player_mute_delete">Media Player Mute API DELETE
+## <a name="mediaPlayer_mute_delete">Media Player Mute API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -910,7 +910,7 @@ PUT  http://localhost:4035/gotapi/media_player/mute
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/media_player/mute|
+|DELETE|/gotapi/mediaPlayer/mute|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -924,7 +924,7 @@ PUT  http://localhost:4035/gotapi/media_player/mute
 
 ### リクエストサンプル
 ```
-DELETE  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
+DELETE  http://localhost:4035/gotapi/mediaPlayer/mute?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -936,7 +936,7 @@ DELETE  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost
 }
 ```
 
-## <a name="media_player_mute_get">Media Player Mute API GET
+## <a name="mediaPlayer_mute_get">Media Player Mute API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Mute API|2.0.0|同期I/F|
@@ -947,7 +947,7 @@ DELETE  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/media_player/mute|
+|GET|/gotapi/mediaPlayer/mute|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -961,7 +961,7 @@ DELETE  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediaPlayer/mute?serviceId=xxxxx.localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -974,7 +974,7 @@ GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.de
 }
 ```
 
-## <a name="media_player_status_change_event">Media Player Status Change Event API
+## <a name="mediaPlayer_status_change_event">Media Player Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Media Player Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
@@ -1009,7 +1009,7 @@ GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.de
     <td colspan="2" text-align="center">profile</td>
     <td>string</td>
     <td>-</td>
-    <td>media_player</td>
+    <td>mediaPlayer</td>
   </tr>
   <tr>
     <td>コールバック名</td>
@@ -1078,7 +1078,7 @@ GET  http://localhost:4035/gotapi/media_player/mute?serviceId=xxxxx.localhost.de
     "version":"x.x",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi"
-    "profile" : "media_player",
+    "profile" : "mediaPlayer",
     "attribute" : "onstatuschange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "mediaPlayer" : {

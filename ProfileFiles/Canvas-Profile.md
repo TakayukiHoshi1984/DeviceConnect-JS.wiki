@@ -23,7 +23,7 @@ http://www.w3.org/TR/2dcontext/#drawing-images-to-the-canvas
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|POST|/gotapi/canvas/drawimage|
+|POST|/gotapi/canvas/drawImage|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -47,7 +47,7 @@ http://www.w3.org/TR/2dcontext/#drawing-images-to-the-canvas
 
 ### リクエストサンプル
 ```
-POST http://localhost:4035/gotapi/canvas/drawimage
+POST http://localhost:4035/gotapi/canvas/drawImage
 ```
 |Mutipartボディ|
 |:--|
@@ -76,7 +76,7 @@ POST http://localhost:4035/gotapi/canvas/drawimage
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/canvas/drawimage|
+|DELETE|/gotapi/canvas/drawImage|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -94,7 +94,7 @@ POST http://localhost:4035/gotapi/canvas/drawimage
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/canvas/drawimage?serviceId=xxxx&accessToken=yyyyy
+DELETE http://localhost:4035/gotapi/canvas/drawImage?serviceId=xxxx&accessToken=yyyyy
 ```
 
 ### レスポンスサンプル

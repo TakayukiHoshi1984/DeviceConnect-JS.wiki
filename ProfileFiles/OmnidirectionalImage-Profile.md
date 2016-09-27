@@ -26,7 +26,7 @@ ROI画像の受信を開始するAPI。
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/omnidirectional_image/roi|
+|PUT|/gotapi/omnidirectionalImage/roi|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -46,7 +46,7 @@ ROI画像の受信を開始するAPI。
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/omnidirectional_image/roi?servieId=localhost.dconnect.com&accessToken=xxxx
+GET http://localhost:4035/gotapi/omnidirectionalImage/roi?servieId=localhost.dconnect.com&accessToken=xxxx
 ```
 ### レスポンスサンプル
 ```
@@ -70,7 +70,7 @@ ROI画像の設定を変更する。
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/omnidirectional_image/roi/settings|
+|PUT|/gotapi/omnidirectionalImage/roi/settings|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -102,7 +102,7 @@ ROI画像の設定を変更する。
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/omnidirectional_image/roi/settings?servieId=localhost.deviceconnect.org&accessToken=xxxxx&width=600&height=400
+GET http://localhost:4035/gotapi/omnidirectionalImage/roi/settings?servieId=localhost.deviceconnect.org&accessToken=xxxxx&width=600&height=400
 ```
 
 ### レスポンスサンプル
@@ -127,7 +127,7 @@ ROI画像の受信を終了する。
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/omnidirectional_image/roi|
+|DELETE|/gotapi/omnidirectionalImage/roi|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -145,7 +145,7 @@ ROI画像の受信を終了する。
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/omnidirectional_image/roi?servieId=localhost.deviceconnect.org&accessToken=xxxxx&uri=http://localhost:9000/xxxxx
+GET http://localhost:4035/gotapi/omnidirectionalImage/roi?servieId=localhost.deviceconnect.org&accessToken=xxxxx&uri=http://localhost:9000/xxxxx
 ```
 
 ### レスポンスサンプル

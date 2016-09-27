@@ -41,8 +41,8 @@ Device Connect RESTful APIのイベントAPIの基底となるフレームワー
     "version":"x.x",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
-    "profile" : "deviceorientation",
-    "callback" : "ondeviceorientation",
+    "profile" : "deviceOrientation",
+    "callback" : "onDeviceOrientation",
     "sessionKey" : "xxxx",
     "orientation" : {
         "acceleration": {
@@ -99,7 +99,7 @@ Messageで指定したイベントのコールバックが登録されること�
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/deviceorientation/ondeviceorientation					
+PUT http://localhost:4035/gotapi/deviceOrientation/onDeviceOrientation					
 ```
 |PUTデータ|
 |:--|
@@ -146,7 +146,7 @@ Messageで指定したイベントのコールバックが解除されること�
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/deviceorientation/ondeviceorientation?serviceId=localhost.deviceconnect.org&sessionKey=0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405&accessToken=xxxxx					
+DELETE http://localhost:4035/gotapi/deviceOrientation/onDeviceOrientation?serviceId=localhost.deviceconnect.org&sessionKey=0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405&accessToken=xxxxx					
 ```
 
 ### レスポンスサンプル

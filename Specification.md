@@ -1,7 +1,7 @@
 ## API仕様
-Device Connect iOS Message APIはDevice Connect RESTful APIで定義されたAPIを、iOS Messageで読み替えたAPIとする。
+本ページではDevice Connect RESTful APIの共通仕様について定義する。
 
-## リクエスト RESTful例
+## リクエスト
 ### 概要
 ProfileのAPI仕様書において、リクエストのRESTは、Architectural Styles and the Design of Network-based Software Architectures CHAPTER 5 Representational State Transfer (REST)に基づいたフォーマットで定義している。
 
@@ -12,11 +12,11 @@ ProfileのAPI仕様書において、リクエストのRESTは、Architectural S
 |:--|:--|:--|:--|:--|
 |アクセストークン|accessToken|string|右記参照|Authorization Create Access Token APIで取得したアクセストークン。Availability APIのみ省略可。それ以外のAPIでは必須。|
 
-注意事項
-・デバイスIDを除くリクエストパラメータは、URLエンコードすること。
-・マルチパートで送信できるファイルは1つのみなので、その点を考慮した実装をする事。
-・各プロファイルにアクセスするために、アクセストークンが必要になります。
-　ただし、Authorizationプロファイル、SystemプロファイルとNetwork Service Discoveryプロファイルは、例外的にアクセストークン無しでもアクセスすることができます。
+### 注意事項
++ サービスIDを除くリクエストパラメータは、URLエンコードすること。
++ マルチパートで送信できるファイルは1つのみなので、その点を考慮した実装をすること。
++ HTTPリクエストにマルチパートとuriパラメータを同時に指定した場合、マルチパートが優先され、uriパラメータによるファイル指定は無視されます。
++ 各プロファイルにアクセスするために、リクエストのパラメータとしてアクセストークンが必要になります。ただし、Authorizationプロファイル、SystemプロファイルとService Discoveryプロファイルは、例外的にアクセストークン無しでもアクセスすることができます。
 
 ### HTTPメソッド一覧
 |HTTPメソッド|
@@ -38,7 +38,7 @@ Notification API
 POST http://localhost:4035/notification/notify?serviceId=取得済みサービスID&type=3&body=文字列&accessToken=xxxxxx
 ```
 
-## レスポンスJSON例
+## レスポンス
 ### 概要
 ProfileのAPI仕様書において、以下のようなレスポンス、メッセージは本資料下部の例のようなJSONとして返される。
 各Profileで対応できないレスポンスのパラメータは、省略すること。
@@ -53,7 +53,7 @@ Device Connect Managerはレスポンスを返却する際に下記のパラメ�
 |バージョン|version|string|-|Device Connect Managerのバージョン名。|
 |HMAC|hmac|string|右記参照|Device Connect Managerの正当性を示すための署名。アプリケーションが事前にHMAC生成鍵を送信していなかった場合は省略される。|
 
-### レスポンス例
+### 仕様例
 
 <table>
   <tr>

@@ -25,7 +25,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|POST|/gotapi/drive_controller/move|
+|POST|/gotapi/driveController/move|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -45,7 +45,7 @@
 
 ### リクエストサンプル
 ```
-POST http://localhost:4035/gotapi/drive_controller/move
+POST http://localhost:4035/gotapi/driveController/move
 ```
 |POSTデータ|
 |:--|
@@ -72,7 +72,7 @@ POST http://localhost:4035/gotapi/drive_controller/move
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/drive_controller/stop|
+|DELETE|/gotapi/driveController/stop|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -89,7 +89,7 @@ POST http://localhost:4035/gotapi/drive_controller/move
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/drive_controller/stop?servieId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/driveController/stop?servieId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -114,7 +114,7 @@ DELETE http://localhost:4035/gotapi/drive_controller/stop?servieId=localhost.dev
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/drive_controller/rotate|
+|PUT|/gotapi/driveController/rotate|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -132,7 +132,7 @@ DELETE http://localhost:4035/gotapi/drive_controller/stop?servieId=localhost.dev
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/drive_controller/rotate
+PUT http://localhost:4035/gotapi/driveController/rotate
 ```
 |PUTデータ|
 |:--|

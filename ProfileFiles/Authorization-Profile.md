@@ -67,7 +67,7 @@ DeviceConnectManagerにLocal OAuthを行うためのアクセストークンの�
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/authorization/accesstoken|
+|GET|/gotapi/authorization/accessToken|
 
 
 
@@ -135,7 +135,7 @@ DeviceConnectManagerにLocal OAuthを行うためのアクセストークンの�
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/authorization/accesstoken?clientId=d94da8f1-3826-4ed5-a729-2d9499e842c9&scope=file,notification,vibration&applicationName=Twitterイベントプラグイン
+GET  http://localhost:4035/gotapi/authorization/accessToken?clientId=d94da8f1-3826-4ed5-a729-2d9499e842c9&scope=file,notification,vibration&applicationName=Twitterイベントプラグイン
 ```
 
 ### レスポンスサンプル

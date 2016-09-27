@@ -37,7 +37,7 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/mediastream_recording/mediarecorder|
+|GET|/gotapi/mediastreamRecording/mediarecorder|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -183,7 +183,7 @@ W3Cではスマートデバイスの動画撮影または音声録音の開始�
 ### リクエストサンプル
 
 ```
-GET  http://localhost:4035/gotapi/mediastream_recording/mediarecorder?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediastreamRecording/mediarecorder?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -233,7 +233,7 @@ GET  http://localhost:4035/gotapi/mediastream_recording/mediarecorder?serviceId=
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|POST|/gotapi/mediastream_recording/takephoto|
+|POST|/gotapi/mediastreamRecording/takephoto|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -250,7 +250,7 @@ GET  http://localhost:4035/gotapi/mediastream_recording/mediarecorder?serviceId=
 ### リクエストサンプル
 
 ```
-POST http://localhost:4035/gotapi/mediastream_recording/takephoto					
+POST http://localhost:4035/gotapi/mediastreamRecording/takephoto					
 ```
 
 |POSTデータ|
@@ -282,7 +282,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|POST|/gotapi/mediastream_recording/record	|
+|POST|/gotapi/mediastreamRecording/record	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -303,7 +303,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 
 ### リクエストサンプル
 ```
-POST  http://localhost:4035/gotapi/mediastream_recording/record					
+POST  http://localhost:4035/gotapi/mediastreamRecording/record					
 ```
 |POSTデータ|
 |:--|
@@ -332,7 +332,7 @@ POST  http://localhost:4035/gotapi/mediastream_recording/record
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/pause|
+|PUT|/gotapi/mediastreamRecording/pause|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -351,7 +351,7 @@ POST  http://localhost:4035/gotapi/mediastream_recording/record
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/pause
+PUT  http://localhost:4035/gotapi/mediastreamRecording/pause
 ```
 
 |PUTデータ|
@@ -397,7 +397,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/pause
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/resume
+PUT  http://localhost:4035/gotapi/mediastreamRecording/resume
 ```
 
 |PUTデータ|
@@ -425,7 +425,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/resume
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/stop|
+|PUT|/gotapi/mediastreamRecording/stop|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -444,7 +444,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/resume
 ### リクエストサンプル
 
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/stop
+PUT  http://localhost:4035/gotapi/mediastreamRecording/stop
 ```
 
 |PUTデータ|
@@ -472,7 +472,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/stop
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/mutetrack|
+|PUT|/gotapi/mediastreamRecording/mutetrack|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -490,7 +490,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/stop
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/mutetrack
+PUT  http://localhost:4035/gotapi/mediastreamRecording/mutetrack
 ```
 
 |PUTデータ|
@@ -518,7 +518,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/mutetrack
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/unmutetrack|
+|PUT|/gotapi/mediastreamRecording/unmutetrack|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -536,7 +536,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/mutetrack
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
+PUT  http://localhost:4035/gotapi/mediastreamRecording/unmutetrack
 ```
 
 |PUTデータ|
@@ -563,7 +563,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/mediastream_recording/options|
+|GET|/gotapi/mediastreamRecording/options|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -647,7 +647,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/unmutetrack
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/mediastreamRecording/optinos?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -684,7 +684,7 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/options|
+|PUT|/gotapi/mediastreamRecording/options|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -708,7 +708,7 @@ GET  http://localhost:4035/gotapi/mediastream_recording/optinos?serviceId=localh
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
+PUT  http://localhost:4035/gotapi/mediastreamRecording/optinos
 ```
 
 |PUTデータ|
@@ -737,7 +737,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/mediastream_recording/onphoto|application/json|
+|/gotapi/mediastreamRecording/onphoto|application/json|
 
 
 ### メッセージ
@@ -762,7 +762,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
     <td colspan="2" text-align="center">profile</td>
     <td>string</td>
     <td>-</td>
-    <td>mediastream_recording</td>
+    <td>mediastreamRecording</td>
   </tr>
   <tr>
     <td>コールバック名</td>
@@ -809,7 +809,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
     "version":"x.x",
     "serviceId":"localhost.deviceconnect.org",
 	"api" : "gotapi",
-    "profile":"mediastream_recording",
+    "profile":"mediastreamRecording",
     "attribute":"onphoto",
     "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "photo":{
@@ -832,7 +832,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/mediastream_recording/preview|
+|PUT|/gotapi/mediastreamRecording/preview|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -882,7 +882,7 @@ PUT  http://localhost:4035/gotapi/mediastream_recording/optinos
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/mediastream_recording/preview					
+PUT http://localhost:4035/gotapi/mediastreamRecording/preview					
 ```
 |PUTデータ|
 |:--|
@@ -909,7 +909,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/mediastream_recording/preview|
+|DELETE|/gotapi/mediastreamRecording/preview|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -923,7 +923,7 @@ PUT http://localhost:4035/gotapi/mediastream_recording/preview
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx					
+DELETE http://localhost:4035/gotapi/mediastreamRecording/preview?serviceId=localhost.deviceconnect.org&target=camera01&accessToken=xxxxx					
 ```
 
 
@@ -947,7 +947,7 @@ DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=loca
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/mediastream_recording/onrecordingchange|application/json|
+|/gotapi/mediastreamRecording/onrecordingchange|application/json|
 
 
 ### メッセージ
@@ -972,7 +972,7 @@ DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=loca
     <td colspan="2" text-align="center">profile</td>
     <td>string</td>
     <td>-</td>
-    <td>mediastream_recording</td>
+    <td>mediastreamRecording</td>
   </tr>
   <tr>
     <td>コールバック名</td>
@@ -1036,7 +1036,7 @@ DELETE http://localhost:4035/gotapi/mediastream_recording/preview?serviceId=loca
     "version":"x.x",
     "serviceId":"localhost.deviceconnect.org",
     "api" : "gotapi",
-    "profile":"mediastream_recording",
+    "profile":"mediastreamRecording",
     "attribute":"onrecordingchange",
     "sessionKey":"0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "media":{

@@ -22,7 +22,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/remote_controller|
+|GET|/gotapi/remoteController|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -41,7 +41,7 @@
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/remote_controller?servieId=localhost.dconnect.com&accessToken=xxxx
+GET http://localhost:4035/gotapi/remoteController?servieId=localhost.dconnect.com&accessToken=xxxx
 ```
 
 ### レスポンスサンプル
@@ -66,7 +66,7 @@ GET http://localhost:4035/gotapi/remote_controller?servieId=localhost.dconnect.c
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|POST|/gotapi/remote_controller|
+|POST|/gotapi/remoteController|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -84,7 +84,7 @@ GET http://localhost:4035/gotapi/remote_controller?servieId=localhost.dconnect.c
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/remote_controller
+PUT http://localhost:4035/gotapi/remoteController
 ```
 
 |PUTデータ|

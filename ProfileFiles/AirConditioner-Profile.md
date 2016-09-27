@@ -2,20 +2,20 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[AirConditioner Get Power Status API](#airconditioner_get_power_status)|スマートデバイスの電源状態を取得する。|
-|[AirConditioner Power On API](#airconditioner_power_on)|スマートデバイスの電源を付ける。|
-|[AirConditioner Power Off API](#airconditioner_power_off)|スマートデバイスの電源を消す。|
-|[AirConditioner Get Operation Power Saving API](#airconditioner_get_operation_power_saving)|スマートデバイスの節電動作設定を取得する。|
-|[AirConditioner Set Operation Power Saving API](#airconditioner_set_operation_power_saving)|スマートデバイスの節電動作設定を設定する。|
-|[AirConditioner Get Operation Mode Setting API](#airconditioner_get_operation_mode_setting)|スマートデバイスの運転モード設定を取得する。|
-|[AirConditioner Set Operation Mode Setting API](#airconditioner_set_operation_mode_setting)|スマートデバイスの運転モード設定を設定する。|
-|[AirConditioner Get Room Temperature API](#airconditioner_get_room_temperature)|スマートデバイスの室温計測値を取得する。|
-|[AirConditioner Get Temperature Value API](#airconditioner_get_temperature_value)|スマートデバイスの温度設定値を取得する。|
-|[AirConditioner Set Temperature Value API](#airconditioner_set_temperature_value)|スマートデバイスの温度設定値を設定する。|
-|[AirConditioner Get Air Flow Value API](#airconditioner_get_air_flow_value)|スマートデバイスの風量設定値を取得する。|
-|[AirConditioner Set Air Flow Value API](#airconditioner_set_air_flow_value)|スマートデバイスの風量設定値を設定する。|
-|[AirConditioner Get ECHONET Lite Property API](#airconditioner_get_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）|
-|[AirConditioner Set ECHONET Lite Property API](#airconditioner_set_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）|
+|[AirConditioner Get Power Status API](#airConditioner_get_power_status)|スマートデバイスの電源状態を取得する。|
+|[AirConditioner Power On API](#airConditioner_power_on)|スマートデバイスの電源を付ける。|
+|[AirConditioner Power Off API](#airConditioner_power_off)|スマートデバイスの電源を消す。|
+|[AirConditioner Get Operation Power Saving API](#airConditioner_get_operation_power_saving)|スマートデバイスの節電動作設定を取得する。|
+|[AirConditioner Set Operation Power Saving API](#airConditioner_set_operation_power_saving)|スマートデバイスの節電動作設定を設定する。|
+|[AirConditioner Get Operation Mode Setting API](#airConditioner_get_operation_mode_setting)|スマートデバイスの運転モード設定を取得する。|
+|[AirConditioner Set Operation Mode Setting API](#airConditioner_set_operation_mode_setting)|スマートデバイスの運転モード設定を設定する。|
+|[AirConditioner Get Room Temperature API](#airConditioner_get_room_temperature)|スマートデバイスの室温計測値を取得する。|
+|[AirConditioner Get Temperature Value API](#airConditioner_get_temperature_value)|スマートデバイスの温度設定値を取得する。|
+|[AirConditioner Set Temperature Value API](#airConditioner_set_temperature_value)|スマートデバイスの温度設定値を設定する。|
+|[AirConditioner Get Air Flow Value API](#airConditioner_get_air_flow_value)|スマートデバイスの風量設定値を取得する。|
+|[AirConditioner Set Air Flow Value API](#airConditioner_set_air_flow_value)|スマートデバイスの風量設定値を設定する。|
+|[AirConditioner Get ECHONET Lite Property API](#airConditioner_get_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）|
+|[AirConditioner Set ECHONET Lite Property API](#airConditioner_set_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）|
 
 ## 機能概要
 スマートデバイスが持つエアーコンディショナー機器を操作する機能を提供するAPI。
@@ -23,7 +23,7 @@
 ## 参考API
 なし
 
-## <a name="airconditioner_get_power_status">AirConditioner Get Power Status API
+## <a name="airConditioner_get_power_status">AirConditioner Get Power Status API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -35,7 +35,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner|
+|GET|/gotapi/airConditioner|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -54,7 +54,7 @@
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -67,7 +67,7 @@ GET http://localhost:4035/gotapi/airconditioner&serviceId=localhost.deviceconnec
 }
 ```
 
-## <a name="airconditioner_power_on">AirConditioner Power On API
+## <a name="airConditioner_power_on">AirConditioner Power On API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -79,7 +79,7 @@ GET http://localhost:4035/gotapi/airconditioner&serviceId=localhost.deviceconnec
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner|
+|PUT|/gotapi/airConditioner|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -96,7 +96,7 @@ GET http://localhost:4035/gotapi/airconditioner&serviceId=localhost.deviceconnec
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner
+PUT  http://localhost:4035/gotapi/airConditioner
 ```
 
 |PUTデータ|
@@ -112,7 +112,7 @@ PUT  http://localhost:4035/gotapi/airconditioner
 }
 ```
 
-## <a name="airconditioner_power_off">AirConditioner Power Off API
+## <a name="airConditioner_power_off">AirConditioner Power Off API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -124,7 +124,7 @@ PUT  http://localhost:4035/gotapi/airconditioner
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/airconditioner|
+|DELETE|/gotapi/airConditioner|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -141,7 +141,7 @@ PUT  http://localhost:4035/gotapi/airconditioner
 
 ### リクエストサンプル
 ```
-DELETE  http://localhost:4035/gotapi/airconditioner
+DELETE  http://localhost:4035/gotapi/airConditioner
 ```
 
 |DELETEデータ|
@@ -157,7 +157,7 @@ DELETE  http://localhost:4035/gotapi/airconditioner
 }
 ```
 
-## <a name="airconditioner_get_operation_power_saving">AirConditioner Get Operation Power Saving API
+## <a name="airConditioner_get_operation_power_saving">AirConditioner Get Operation Power Saving API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -169,7 +169,7 @@ DELETE  http://localhost:4035/gotapi/airconditioner
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner/operationpowersaving|
+|GET|/gotapi/airConditioner/operationpowersaving|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -187,7 +187,7 @@ DELETE  http://localhost:4035/gotapi/airconditioner
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/operationpowersaving&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/operationpowersaving&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -200,7 +200,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationpowersaving&serviceId=l
 }
 ```
 
-## <a name="airconditioner_set_operation_power_saving">AirConditioner Set Operation Power Saving API
+## <a name="airConditioner_set_operation_power_saving">AirConditioner Set Operation Power Saving API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -212,7 +212,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationpowersaving&serviceId=l
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/operationpowersaving|
+|PUT|/gotapi/airConditioner/operationpowersaving|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -230,7 +230,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationpowersaving&serviceId=l
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner/operationpowersaving
+PUT  http://localhost:4035/gotapi/airConditioner/operationpowersaving
 ```
 
 |PUTデータ|
@@ -246,7 +246,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationpowersaving
 }
 ```
 
-## <a name="airconditioner_get_operation_mode_setting">AirConditioner Get Operation Mode Setting API
+## <a name="airConditioner_get_operation_mode_setting">AirConditioner Get Operation Mode Setting API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -258,7 +258,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationpowersaving
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner/operationmodesetting|
+|GET|/gotapi/airConditioner/operationmodesetting|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -276,7 +276,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationpowersaving
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/operationmodesetting&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/operationmodesetting&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -289,7 +289,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationmodesetting&serviceId=l
 }
 ```
 
-## <a name="airconditioner_set_operation_mode_setting">AirConditioner Set Operation Mode Setting API
+## <a name="airConditioner_set_operation_mode_setting">AirConditioner Set Operation Mode Setting API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -301,7 +301,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationmodesetting&serviceId=l
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/operationmodesetting|
+|PUT|/gotapi/airConditioner/operationmodesetting|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -319,7 +319,7 @@ GET http://localhost:4035/gotapi/airconditioner/operationmodesetting&serviceId=l
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner/operationmodesetting
+PUT  http://localhost:4035/gotapi/airConditioner/operationmodesetting
 ```
 
 |PUTデータ|
@@ -335,7 +335,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationmodesetting
 }
 ```
 
-## <a name="airconditioner_get_room_temperature">AirConditioner Get Room Temperature API
+## <a name="airConditioner_get_room_temperature">AirConditioner Get Room Temperature API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -347,7 +347,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationmodesetting
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner/roomtemperature|
+|GET|/gotapi/airConditioner/roomtemperature|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -365,7 +365,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/operationmodesetting
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/roomtemperature&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/roomtemperature&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -378,7 +378,7 @@ GET http://localhost:4035/gotapi/airconditioner/roomtemperature&serviceId=localh
 }
 ```
 
-## <a name="airconditioner_get_temperature_value">AirConditioner Get Temperature Value API
+## <a name="airConditioner_get_temperature_value">AirConditioner Get Temperature Value API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -390,7 +390,7 @@ GET http://localhost:4035/gotapi/airconditioner/roomtemperature&serviceId=localh
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner/temperaturevalue|
+|GET|/gotapi/airConditioner/temperaturevalue|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -408,7 +408,7 @@ GET http://localhost:4035/gotapi/airconditioner/roomtemperature&serviceId=localh
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/temperaturevalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/temperaturevalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -421,7 +421,7 @@ GET http://localhost:4035/gotapi/airconditioner/temperaturevalue&serviceId=local
 }
 ```
 
-## <a name="airconditioner_set_temperature_value">AirConditioner Set Temperature Value API
+## <a name="airConditioner_set_temperature_value">AirConditioner Set Temperature Value API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -433,7 +433,7 @@ GET http://localhost:4035/gotapi/airconditioner/temperaturevalue&serviceId=local
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/temperaturevalue|
+|PUT|/gotapi/airConditioner/temperaturevalue|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -451,7 +451,7 @@ GET http://localhost:4035/gotapi/airconditioner/temperaturevalue&serviceId=local
 
 ## リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner/temperaturevalue
+PUT  http://localhost:4035/gotapi/airConditioner/temperaturevalue
 ```
 
 |PUTデータ|
@@ -467,7 +467,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/temperaturevalue
 }
 ```
 
-## <a name="airconditioner_get_air_flow_value">AirConditioner Get Air Flow Value API
+## <a name="airConditioner_get_air_flow_value">AirConditioner Get Air Flow Value API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -479,7 +479,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/temperaturevalue
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airconditioner/airflowvalue|
+|GET|/gotapi/airConditioner/airflowvalue|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -498,7 +498,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/temperaturevalue
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/airflowvalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/airflowvalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -512,7 +512,7 @@ GET http://localhost:4035/gotapi/airconditioner/airflowvalue&serviceId=localhost
 }
 ```
 
-## <a name="airconditioner_set_air_flow_value">AirConditioner Set Air Flow Value API
+## <a name="airConditioner_set_air_flow_value">AirConditioner Set Air Flow Value API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -524,7 +524,7 @@ GET http://localhost:4035/gotapi/airconditioner/airflowvalue&serviceId=localhost
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/airflowvalue|
+|PUT|/gotapi/airConditioner/airflowvalue|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -545,7 +545,7 @@ GET http://localhost:4035/gotapi/airconditioner/airflowvalue&serviceId=localhost
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner/airflowvalue
+PUT  http://localhost:4035/gotapi/airConditioner/airflowvalue
 ```
 
 |PUTデータ|
@@ -561,7 +561,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/airflowvalue
 }
 ```
 
-## <a name="airconditioner_get_echonet_lite_property">AirConditioner Get ECHONET Lite Property API
+## <a name="airConditioner_get_echonet_lite_property">AirConditioner Get ECHONET Lite Property API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -573,7 +573,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/airflowvalue
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/enlproperty|
+|PUT|/gotapi/airConditioner/enlproperty|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -631,7 +631,7 @@ PUT  http://localhost:4035/gotapi/airconditioner/airflowvalue
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airconditioner/enlproperty&serviceId=localhost.deviceconnect.org&accessToken=xxxxx&epc=128,129
+GET http://localhost:4035/gotapi/airConditioner/enlproperty&serviceId=localhost.deviceconnect.org&accessToken=xxxxx&epc=128,129
 ```
 
 ### レスポンスサンプル
@@ -653,7 +653,7 @@ GET http://localhost:4035/gotapi/airconditioner/enlproperty&serviceId=localhost.
 }
 ```
 
-## <a name="airconditioner_set_echonet_lite_property">AirConditioner Set ECHONET Lite Property API
+## <a name="airConditioner_set_echonet_lite_property">AirConditioner Set ECHONET Lite Property API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -665,7 +665,7 @@ GET http://localhost:4035/gotapi/airconditioner/enlproperty&serviceId=localhost.
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airconditioner/enlproperty|
+|PUT|/gotapi/airConditioner/enlproperty|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -685,7 +685,7 @@ GET http://localhost:4035/gotapi/airconditioner/enlproperty&serviceId=localhost.
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airconditioner/enlproperty
+PUT  http://localhost:4035/gotapi/airConditioner/enlproperty
 ```
 
 |PUTデータ|

@@ -28,7 +28,7 @@ http://nodejs.org/api/fs.html
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/file_descriptor/open|
+|GET|/gotapi/fileDescriptor/open|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -48,7 +48,7 @@ http://nodejs.org/api/fs.html
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/file_descriptor/open?serviceId=localhost.deviceconnect.org&path=%2Fdir%2Ffile1.txt&flag=r&accessToken=xxxxx					
+GET  http://localhost:4035/gotapi/fileDescriptor/open?serviceId=localhost.deviceconnect.org&path=%2Fdir%2Ffile1.txt&flag=r&accessToken=xxxxx					
 ```
 
 ### レスポンスサンプル
@@ -73,7 +73,7 @@ GET  http://localhost:4035/gotapi/file_descriptor/open?serviceId=localhost.devic
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/file_descriptor/close|
+|PUT|/gotapi/fileDescriptor/close|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -92,7 +92,7 @@ GET  http://localhost:4035/gotapi/file_descriptor/open?serviceId=localhost.devic
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/file_descriptor/close
+PUT http://localhost:4035/gotapi/fileDescriptor/close
 ```
 |PUTデータ|
 |:--|
@@ -121,7 +121,7 @@ PUT http://localhost:4035/gotapi/file_descriptor/close
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/file_descriptor/read		|
+|GET|/gotapi/fileDescriptor/read		|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -144,7 +144,7 @@ PUT http://localhost:4035/gotapi/file_descriptor/close
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/file_descriptor/read?serviceId=localhost.deviceconnect.org&path=%2Fdir%2ffile1.txt&length=100&position=0&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/fileDescriptor/read?serviceId=localhost.deviceconnect.org&path=%2Fdir%2ffile1.txt&length=100&position=0&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -170,7 +170,7 @@ GET  http://localhost:4035/gotapi/file_descriptor/read?serviceId=localhost.devic
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/file_descriptor/write|
+|PUT|/gotapi/fileDescriptor/write|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -190,7 +190,7 @@ GET  http://localhost:4035/gotapi/file_descriptor/read?serviceId=localhost.devic
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/file_descriptor/write
+PUT http://localhost:4035/gotapi/fileDescriptor/write
 ```
 |Multipartボディ|
 |:--|
@@ -220,7 +220,7 @@ boundaryに指定はない。
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/file_descriptor/onwatchfile|application/json|
+|/gotapi/fileDescriptor/onwatchfile|application/json|
 
 ### メッセージ
 <table>
@@ -271,7 +271,7 @@ boundaryに指定はない。
     "version":"x.x",
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
-    "profile" : "file_descriptor",
+    "profile" : "fileDescriptor",
     "attribute" : "onwatchfile",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "file" : {

@@ -169,7 +169,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onwifichange|application/json|
+|/gotapi/connect/onWifiChange|application/json|
 
 
 ### メッセージ
@@ -208,7 +208,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
     "serviceId":  "device1.localhost.deviceconnect.org",
     "api" : "gotapi",
     "profile" : "connect",
-    "attribute" : "onwifichange",
+    "attribute" : "onWifiChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "connectStatus" : {
         "enable": true
@@ -358,7 +358,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onbluetoothchange|application/json|
+|/gotapi/connect/onBluetoothChange|application/json|
 
 
 
@@ -400,7 +400,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",
-    "attribute" : "onbluetoothchange",
+    "attribute" : "onBluetoothChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "connectStatus" : {
         "enable": true
@@ -639,7 +639,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onnfcchange|application/json|
+|/gotapi/connect/onNfcChange|application/json|
 
 
 ### メッセージ
@@ -678,7 +678,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",
-    "attribute" : "onnfcchange",
+    "attribute" : "onNfcChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "connectStatus" : {
         "enable": true
@@ -830,7 +830,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onblechange|application/json|
+|/gotapi/connect/onBleChange|application/json|
 
 ### メッセージ
 
@@ -868,7 +868,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
     "serviceId":  "device1.localhost.deviceconnect.org",
 	"api" : "gotapi",
     "profile" : "connect",
-    "attribute" : "onblechange",
+    "attribute" : "onBleChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
     "connectStatus" : {
         "enable": true
