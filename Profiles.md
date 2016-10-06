@@ -24,6 +24,7 @@
 |[[Light|Light-Profile]]|ライト機能を提供するProfile|
 |[[MediaPlayer|MediaPlayer-Profile]]|メディアの再生状態の変更機能を提供するProfile|
 |[[MediaStreamRecording|MediaStreamRecording-Profile]]|写真撮影、動画録画、音声録音の操作機能を提供するProfile|
+|[[MessageHook|MessageHook-Profile]]|メッセージ送受信の機能を提供するProfile|
 |[[Notification|Notification-Profile]]|ノーティフィケーションの操作機能を提供するProfile|
 |[[Phone|Phone-Profile]]|通話および操作機能を提供するProfile|
 |[[PowerMeter|PowerMeter-Profile]]|電力量を取得する機能を提供するProfile|
