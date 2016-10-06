@@ -1,7 +1,7 @@
 ## 目次
 | API                                 |機能概要|
 |:------------------------------------|:------|
-|[Message Hook Get Channel API](#message_hook_get_channel)|チャンネルを取得する。|
+|[Message Hook Get Channel API](#message_hook_get_channel)|チャンネル一覧を取得する。|
 |[Message Hook Send Message API](#message_hook_send_meessage)|メッセージを投稿する。|
 |[Message Hook Received Message API](#message_hook_received_meessage)|投稿されたメッセージを受信する。|
 |[Message Hook Get Message API](#message_hook_get_meessage)|直近に投稿されたメッセージを取得する。|
@@ -9,14 +9,14 @@
 ## 機能概要
 メッセージ送受信の機能を提供するAPI。
 
-##  <a name="message_hook_get_channel">Message Hook Get Channel API</a>
+## <a name="message_hook_get_channel">Message Hook Get Channel API</a>
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Message Hook Get Channel API|2.0.0|同期I/F|
 
 ### 概要
-チャンネルを取得する。
+チャンネル一覧を取得する。
 
 ### リクエスト
 |HTTPメソッド|URI|
@@ -125,7 +125,7 @@ GET http://localhost:4035/gotapi/messageHook/channel?serviceId=XXXX
 }
 ```
 
-##  <a name="message_hook_send_meessage">Message Hook Send Message API</a>
+## <a name="message_hook_send_meessage">Message Hook Send Message API</a>
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -173,7 +173,7 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
 }
 ```
 
-##  <a name="message_hook_received_meessage">Message Hook Received Message API</a>
+## <a name="message_hook_received_meessage">Message Hook Received Message API</a>
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
@@ -206,9 +206,9 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
   </tr>
 
   <tr>
-    <td>メッセージタイプ</td>
-    <td rowspan=8></td>
-    <td>messageType</td>
+    <td>メッセンジャータイプ</td>
+    <td rowspan="8"></td>
+    <td>messagerType</td>
     <td>string</td>
     <td>-</td>
     <td>メッセンジャーのタイプ<br>・facebook<br>・line<br>・slack<br>など</td>
@@ -357,9 +357,9 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
   </tr>
 
   <tr>
-    <td>メッセージタイプ</td>
-    <td rowspan=8></td>
-    <td>messageType</td>
+    <td>メッセンジャータイプ</td>
+    <td rowspan="8"></td>
+    <td>messagerType</td>
     <td>string</td>
     <td>-</td>
     <td>メッセンジャーのタイプ<br>・facebook<br>・line<br>・slack<br>など</td>
@@ -384,7 +384,7 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
   <tr>
     <td>タイムスタンプ</td>
     <td>timeStamp</td>
-    <td>int</td>
+    <td>number</td>
     <td>-</td>
     <td>投稿した時間</td>
   </tr>
@@ -394,7 +394,7 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
     <td>text</td>
     <td>string</td>
     <td>○</td>
-    <td>送られてきたメッセージ。<br>リソースURIが指定されていない時は省略されない。</td>
+    <td>送られてきたメッセージのテキスト。<br>リソースURIが指定されていない時は省略されない。</td>
   </tr>
 
   <tr>
@@ -402,7 +402,7 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
     <td>resource</td>
     <td>string</td>
     <td>○</td>
-    <td>送られてきたメッセージのリソースへのURI。<br>メッセージが指定されていない時は省略されない。。</td>
+    <td>送られてきたメッセージのリソースへのURI。<br>メッセージが指定されていない時は省略されない。</td>
   </tr>
 
   <tr>
@@ -418,12 +418,11 @@ POST http://localhost:4035/gotapi/messageHook/message?servieId=XXXX&channelId=ch
     <td>messageType</td>
     <td>string</td>
     <td>○</td>
-    <td>normal, direct, mention の文字列<br>
-（複数になる場合がある”direct, mention”など）<br>
-normal: 通常メッセージ<br>
-direct: ダイレクトメッセージ<br>
-mention: メンション付きメッセージ<br>
-＃メンション付きのメッセージのtextはメンション部分が削除されます</td>
+    <td>normal, direct, mention の文字列（複数になる場合がある”direct, mention”など）<br>
+・normal: 通常メッセージ<br>
+・direct: ダイレクトメッセージ<br>
+・mention: メンション付きメッセージ<br>
+＃メンション付きのメッセージのtextはメンション部分が削除されます。</td>
   </tr>
 
 </table>
