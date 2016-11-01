@@ -37,7 +37,7 @@
 
     <td>サービスID</td>
     <td colspan="2" text-align="center">serviceId</td>
-    <td>NSString*</td>
+    <td>string</td>
     <td>-</td>
     <td>取得対象スマートデバイス</td>
   </tr>
@@ -45,7 +45,7 @@
 
     <td>プロファイル名</td>
     <td colspan="2" text-align="center">profile</td>
-    <td>NSString*</td>
+    <td>string</td>
     <td>-</td>
     <td>walkState</td>
   </tr>
@@ -61,7 +61,7 @@
 
     <td>セッションID</td>
     <td colspan="2" text-align="center">sessionKey</td>
-    <td>NSString*</td>
+    <td>string</td>
     <td>-</td>
     <td>イベントセッションID</td>
   </tr>
@@ -69,7 +69,7 @@
 
     <td>WalkStateオブジェクト</td>
     <td colspan="2" text-align="center">walk</td>
-    <td>DConnectMessage*</td>
+    <td>object</td>
     <td>-</td>
     <td>検出値、検出したデバイスの情報を取得する。</td>
   </tr>
@@ -86,7 +86,7 @@
 
     <td>歩行状態</td>
     <td >state</td>
-    <td>NSString*</td>
+    <td>string</td>
     <td>-</td>
     <td>歩行状態。<br>
     <ul>
@@ -132,7 +132,7 @@
 
     <td>WalkStateのタイムスタンプ文字列</td>
     <td >timeStampNSString*</td>
-    <td>NSString*</td>
+    <td>string</td>
     <td>-</td>
     <td>タイムスタンプと同じタイムスタンプを「YYYYMMDDHHMMSS.sss+/-HHMM」の形式で返す。</td>
   </tr>
