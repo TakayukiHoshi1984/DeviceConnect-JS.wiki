@@ -986,7 +986,7 @@ GET  http://localhost:4035/gotapi/mediaPlayer/mute?serviceId=xxxxx.localhost.dev
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|onstatuschange|application/json|
+|/gotapi/mediaPlayer/onStatusChange|application/json|
 
 ### メッセージ
 <table>
