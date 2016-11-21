@@ -21,7 +21,7 @@ http://dev.w3.org/geo/api/spec-source-orientation.html
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|onDeviceOrientation|application/json|
+|/gotapi/deviceOrientation/onDeviceOrientation|application/json|
 
 
 ### メッセージ
