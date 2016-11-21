@@ -379,7 +379,7 @@ PUT  http://localhost:4035/gotapi/mediastreamRecording/pause
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/authorization/create_client|
+|PUT|/gotapi/MediaStreamRecording/resume|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
