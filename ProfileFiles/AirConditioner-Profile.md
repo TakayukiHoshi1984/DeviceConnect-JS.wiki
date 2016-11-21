@@ -573,7 +573,7 @@ PUT  http://localhost:4035/gotapi/airConditioner/airflowvalue
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airConditioner/enlproperty|
+|GET|/gotapi/airConditioner/enlproperty|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
