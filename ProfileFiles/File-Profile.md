@@ -128,7 +128,7 @@ GET  http://localhost:4035/gotapi/file/receive?serviceId=localhost.deviceconnect
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET/gotapi/file/list|
+|GET|/gotapi/file/list|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
