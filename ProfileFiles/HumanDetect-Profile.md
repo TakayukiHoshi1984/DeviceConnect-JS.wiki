@@ -1019,11 +1019,11 @@ PUT http://localhost:4035/gotapi/humandetect/onhanddetection
 }
 ```
 
-## <a name="face_detect_event">Face Detect EVENT API
+## <a name="face_detect_event">Face Detect Event API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Hand Detect EVENT API|2.0.0|同期I/F|
+|Face Detect Event API|2.0.0|同期I/F|
 
 ### 概要
 デバイスが顔検出したときにイベントを返す。
