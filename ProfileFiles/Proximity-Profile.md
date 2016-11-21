@@ -111,6 +111,10 @@ http://www.w3.org/TR/2013/CR-proximity-20131001/
 スマートデバイスの近接センサーのユーザ検知を通知する。
 ユーザ検知とは、例えば通話時にスマートフォンの画面を耳元に近接させた場合等に発生する。
 
+### イベント情報
+|イベント名|Content-Type|
+|:--|:--|
+|/gotapi/proximity/onuserproximity|application/json|
 
 
 
