@@ -942,7 +942,7 @@ DELETE  http://localhost:4035/gotapi/mediaPlayer/mute?serviceId=xxxxx.localhost.
 |Media Player Mute API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスのメディアプレイヤー再生音量のミュートを解除する。
+スマートデバイスのメディアプレイヤー再生音量のミュート状態を取得する。
 
 ### リクエスト
 |HTTPメソッド|URI|
