@@ -157,7 +157,7 @@ DELETE  http://localhost:4035/gotapi/notification/notify?serviceId=localhost.dev
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/battery/onchargingchange|application/json|
+|/gotapi/notification/onshow|application/json|
 
 
 ### メッセージ
