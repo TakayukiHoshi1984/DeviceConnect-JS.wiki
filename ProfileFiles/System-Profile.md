@@ -111,7 +111,7 @@ Device Connect ManagerのバージョンやサポートするAPI一覧、イン�
 ### リクエストサンプル
 
 ```
-GET  http://localhost:4035/gotapi/system
+GET  http://localhost:4035/gotapi/system?accessToken=yyyyy
 ```
 
 ### レスポンスサンプル
@@ -197,7 +197,7 @@ PUT  http://localhost:4035/gotapi/system/device/wakeup					```
 
 |PUTデータ|
 |:--|
-|pluginId=xxxxx.localhost.deviceconnect.org|
+|pluginId=xxxxx.localhost.deviceconnect.org&accessToken=yyyy|
 
 ### レスポンスサンプル
 ```
