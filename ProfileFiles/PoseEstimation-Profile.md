@@ -8,7 +8,8 @@
 デバイスの姿勢推定のイベントを通知するための機能。
 
 ## 参考API
-なし
+### HitoeSDK
+https://dev.smt.docomo.ne.jp/?p=docs.api.page&api_name=iot_control&p_name=sdk#tag01
 
 ## <a name="PoseEstimation">Pose Estimation API</a>
 |インターフェース名称|Version|種別|
