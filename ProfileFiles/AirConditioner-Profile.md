@@ -568,7 +568,8 @@ PUT  http://localhost:4035/gotapi/airConditioner/airflowvalue
 |AirConditioner Get ECHONET Lite  Property API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）
+スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |HTTPメソッド|URI|
@@ -660,7 +661,8 @@ GET http://localhost:4035/gotapi/airConditioner/enlproperty&serviceId=localhost.
 |AirConditioner Set ECHONET Lite Property API|2.0.0|同期I/F|
 
 ### 概要
-スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）
+スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）。<br>
+※enlproperty:ECHONET Lite Propertyのこと。
 
 ### リクエスト
 |HTTPメソッド|URI|
