@@ -9,7 +9,8 @@
 ※ECG:Electrocardiogram(心電図)のこと。
 
 ## 参考API
-なし
+### HitoeSDK
+https://dev.smt.docomo.ne.jp/?p=docs.api.page&api_name=iot_control&p_name=sdk#tag01
 
 ## <a name="ecg">ECG API</a>
 |インターフェース名称|Version|種別|
