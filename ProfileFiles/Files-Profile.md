@@ -5,7 +5,11 @@
 
 ## 機能概要
 各デバイスプラグインが持っているファイルにアクセスするためのAPI。<br>
-Javascriptからは、バイナリを直接操作することができない。その為にURIという形にして返却することになる。<br>その為にFile Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>例えば、Javascriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>テキストの場合には、XMLHttpRequestでテキストを取得する。
+Javascriptからは、バイナリを直接操作することができない。その為にURIという形にして返却することになる。<br>
+その為にFile Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
+例えば、Javascriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
+テキストの場合には、XMLHttpRequestでテキストを取得する。
+
 
 ##  <a name="files_get">Files API</a>
 
@@ -23,7 +27,6 @@ Javascriptからは、バイナリを直接操作することができない。�
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
-|サービスID|serviceId|string|-|取得対象スマートデバイス|
 |リソースのURL|uri|string|-|デバイスプラグインが持つファイルのURI。<br>|
 
 ### レスポンス
