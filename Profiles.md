@@ -44,4 +44,5 @@
 |[[StressEstimation|StressEstimation-Profile]]|ストレス推定を通知する機能を提供するProfile|
 |[[PoseEstimation|PoseEstimation-Profile]]|姿勢推定を通知する機能を提供するProfile|
 |[[WalkState|WalkState-Profile]]|歩行状態を通知する機能を提供するProfile|
+|[[Files|Files-Profile]]|各デバイスプラグインが持っているファイルにアクセスするためのProfile|
 
