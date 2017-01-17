@@ -16,7 +16,8 @@
 スマートデバイスが持つTV機器を操作する機能を提供するAPI。<br>
 ※TV:television
 ## 参考API
-なし
+### ECHONET Lite
+http://echonet.jp/spec_g/
 
 ## <a name="tv_get_power_status">TV Get Power Status API
 
