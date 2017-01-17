@@ -6,7 +6,8 @@
 |[ROI View Stop API](#roi_view_stop)|ROI画像の受信を終了する。|
 
 ### 機能概要
-全方位パノラマ画像をROI画像へ変換する機能を提供する。
+全方位パノラマ画像をROI画像へ変換する機能を提供する。<br>
+※ROI:Region of Imageのこと。
 
 ### 参考API
 なし
