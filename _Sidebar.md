@@ -47,5 +47,6 @@
         * 42 [[StressEstimation|StressEstimation-Profile]]
         * 43 [[PoseEstimation|PoseEstimation-Profile]]
         * 44 [[WalkState|WalkState-Profile]]
+        * 45 [[Files|Files-Profile]]
     * 4 [[Reserved Word]]
 1. [[dConnectSDKForJavascriptTest]]
