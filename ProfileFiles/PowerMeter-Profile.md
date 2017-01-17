@@ -11,7 +11,8 @@
 スマートデバイスが計測した電力を取得する機能を提供するAPI。
 
 ## 参考API
-なし
+### ECHONET Lite
+http://echonet.jp/spec_g/
 
 ## <a name="powermeter_get_power_state">PowerMeter Get Power State API
 
