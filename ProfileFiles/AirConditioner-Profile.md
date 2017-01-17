@@ -21,7 +21,8 @@
 スマートデバイスが持つエアーコンディショナー機器を操作する機能を提供するAPI。
 
 ## 参考API
-なし
+### ECHONET Lite
+http://echonet.jp/spec_g/
 
 ## <a name="airConditioner_get_power_status">AirConditioner Get Power Status API
 
