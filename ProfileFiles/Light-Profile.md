@@ -141,7 +141,7 @@ GET  http://localhost:4035/gotapi/light?servieId=localhost.dconnect.com&accessTo
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|対象スマートデバイス|
-|ライトID|lightId|string|-|対象ライト|
+|ライトID|lightId|string|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 |ライトの明るさ|brightness|string|○|ライトの明るさを0.0-1.0で表す。|
 |ライトの色|color|string|○|RGB形式の16進数で指定。|
 |ライトの点滅間隔|flashing|string|○|点滅間隔をカンマ区切りの msecで点灯、消灯を繰り返し指定できる。このパラメータを指定しなかった場合は、 常時点灯。|
@@ -191,7 +191,7 @@ POST http://localhost:4035/gotapi/light
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象スマートデバイス|
-|ライトID|lightId|string|-|対象ライト|
+|ライトID|lightId|string|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 
 ### レスポンス
 |論理名|物理名|データ型|省略|設定値|
@@ -233,7 +233,7 @@ DELETE http://localhost:4035/gotapi/light?serviceId=localhost.deviceconnect.org&
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|対象スマートデバイス|
-|ライトID|lightId|string|-|対象ライト|
+|ライトID|lightId|string|○|操作の対象となるライト。省略された場合、デフォルトのライトが選択される。|
 |ライト名|name|string|-|ライト名|
 |ライトの明るさ|brightness|string|○|ライトの明るさを0.0-1.0で表す。|
 |ライトの色|color|string|○|RGB形式の16進数で指定。|
