@@ -1,4 +1,16 @@
-この文書のキーワード「しなければならない（ MUST ）」、 「してはならない（ MUST NOT ）」、「要求されている（ REQUIRED ）」、 「することになる（ SHALL ）」、「することはない（ SHALL NOT ）」、 「する必要がある（ SHOULD ）」、「しないほうがよい（ SHOULD NOT ）」、 「推奨される（ RECOMMENDED ）」、「してもよい（ MAY ）」、 「選択できる（ OPTIONAL ）」、 [RFC 2119](https://www.ipa.go.jp/security/rfc/RFC2119JA.html)に記述されているように解釈される。
+この文書のキーワード
+* 「しなければならない（ MUST ）」
+* 「してはならない（ MUST NOT ）」
+* 「要求されている（ REQUIRED ）」
+* 「することになる（ SHALL ）」
+* 「することはない（ SHALL NOT ）」
+* 「する必要がある（ SHOULD ）」
+* 「しないほうがよい（ SHOULD NOT ）」
+* 「推奨される（ RECOMMENDED ）」
+* 「してもよい（ MAY ）」
+* 「選択できる（ OPTIONAL ）」
+
+は、[RFC 2119](https://www.ipa.go.jp/security/rfc/RFC2119JA.html)に記述されているように解釈される。
 
 # 序論
   Device Connect APIにおける、URLのパス名を定義する時に、ある程度のリクエストURIの仕様を統一するためのものである。
@@ -15,11 +27,11 @@ Device Connectでは、GET/POST/PUT/DELETE以外は使用することはでき�
 
 
 ## method
-Device Connect APIは、POSTやPUT,DELETEのAPIをGETで代替操作を行うことができる。
-URIにGET/POST/PUT/DELETEを指定することによって、HTTPメソッドがGETでもPOSTのリクエストを投げることができる。
-しかし、methodが指定できるのはHTTPメソッドがGETのときのみである。
-HTTPメソッドがGET以外のときにリクエストURLにmethodが指定された場合は、エラコード3の未サポートアクション(HTTPメソッド)エラーを返す。
-ただし、マルチパートには対応していないため、エラーコード10の不正なリクエストパラメータエラーを返す。
+Device Connect APIは、POSTやPUT,DELETEのAPIをGETで代替操作を行うことができる。<br>
+URIにGET/POST/PUT/DELETEを指定することによって、HTTPメソッドがGETでもPOSTのリクエストを投げることができる。<br>
+しかし、methodが指定できるのはHTTPメソッドがGETのときのみである。<br>
+HTTPメソッドがGET以外のときにリクエストURLにmethodが指定された場合は、エラコード3の未サポートアクション(HTTPメソッド)エラーを返す。<br>
+ただし、マルチパートには対応していないため、エラーコード10の不正なリクエストパラメータエラーを返す。<br>
 
 ## api
 Device Connect APIが使用するAPIの名前を指している。
