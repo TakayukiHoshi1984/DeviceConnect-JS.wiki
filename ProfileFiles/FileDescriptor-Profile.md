@@ -2,7 +2,7 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[FileDescriptor Open API](#filedescriptor_open)|スマートデバイスのファイルを開くように要求する。ここで使用するメディアIDは、File APIで取得できる。|
+|[FileDescriptor Open API](#filedescriptor_open)|スマートデバイスのファイルを開くように要求する。ここで使用するpathは、File APIで取得できる。|
 |[FileDescriptor Close API](#filedescriptor_close)|スマートデバイスのファイルを閉じるように要求する。|
 |[FileDescriptor Read API](#filedescriptor_read)|スマートデバイスのファイルを指定したサイズ分取得する。スマートデバイスのファイルが読み込み完了していない場合には、再度このAPIを呼び出して取得を行う。|
 |[FileDescriptor Write API](#filedescriptor_write)|ススマートデバイスのファイルへの書き込みを要求する。|
