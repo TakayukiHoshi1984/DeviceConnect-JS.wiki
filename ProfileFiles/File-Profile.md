@@ -177,7 +177,7 @@ GET  http://localhost:4035/gotapi/file/receive?serviceId=localhost.deviceconnect
   </tr>
   <tr>
     <td>属性値</td>
-    <td rowspan="6"></td>
+    <td rowspan="7"></td>
     <td >path</td>
     <td>string</td>
     <td>-</td>
