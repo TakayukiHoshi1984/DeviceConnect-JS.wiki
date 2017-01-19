@@ -436,7 +436,17 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
 
+# リソースへのアクセス方法
+各デバイスプラグインが持っているリソースにアクセスするために、DeviceConnectManagerのFilesプロファイルを使用している。<br>
+JavaScriptからは、リソースを直接操作することができない。そのために、URIという形にして返却することになる。<br>
+そのために、File Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
+JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
+テキストの場合には、XMLHttpRequestでテキストを取得する。
 
+<a href="img_Specification/resource_sequence.png" target="_blank">
+<img src="img_Specification/resource_sequence.png" border="0"
+ width="862" height="608" alt="" /></a><br>
+<center>図1. Filesプロファイル</center>
 
 
 # 参考
