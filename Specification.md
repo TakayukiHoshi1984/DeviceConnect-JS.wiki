@@ -12,17 +12,11 @@
 
 は、[RFC 2119](https://www.ipa.go.jp/security/rfc/RFC2119JA.html)に記述されているように解釈される。
 
-## API仕様
+# API仕様
 本ページではDevice Connect RESTful APIの共通仕様について定義する。
 
-# 改訂履歴
-|バージョン|日付|内容|
-|:--|:--|:--|
-|1.0|2017/01/18|初回リリース|
 
-
-
-## リクエスト
+# リクエスト
 ### 概要
 ProfileのAPI仕様書において、リクエストのRESTは、Architectural Styles and the Design of Network-based Software Architectures CHAPTER 5 Representational State Transfer (REST)に基づいたフォーマットで定義している。
 
@@ -59,17 +53,17 @@ Notification API
 POST http://localhost:4035/notification/notify?serviceId=取得済みサービスID&type=3&body=文字列&accessToken=xxxxxx
 ```
 
-## APIアクセスデザインパターン
+# APIアクセスデザインパターン
 シンプルで手軽なHTTPアクセスと、効率的なWebSocketによるイベント処理のパターン。
 ### One shot data
-HTTP GET /POST/PUT/DELETEでの単純アクセス。
+HTTP GET/POST/PUT/DELETEでの単純アクセス。
 
 |HTTPメソッド|内容|
 |:--|:--|:--|
-|GET|デバイスあるいは、リソースの情報取得。データ取得。|
+|GET|デバイスあるいは、リソースの情報取得。|
 |POST|リソースの新規作成。デバイスの操作。|
 |PUT|デバイスあるいは、リソースの状態変更、設定。|
-|DELETE|リソースの削除。デバイスの電源のOFF。|
+|DELETE|リソースの削除。デバイスの電源OFF。|
 
 ```
 例)
@@ -86,13 +80,13 @@ PUT/DELETE, WebSocketでのイベント処理
 
 
 ### Streaming data
-PUT / DELETE, URIの直接参照
+PUT/DELETE, URIの直接参照
 ```
 例)
 カメラ映像を要求した場合に、OSやGotAPIの内部構造を経由せずに映像リソースとしてアプリから直接利用
 ```
 
-## リクエストURL仕様
+# リクエストURIの規則
 ### 1.URIの階層
 URIは、基本的に/api/profile/interface/attributeの4階層で定義される。
 
@@ -100,17 +94,25 @@ URIは、基本的に/api/profile/interface/attributeの4階層で定義され�
 ```
 /api/method/profile/interface/attribute
 ```
+- profile以降は、profileを含め3階層以上は存在しない。
+- method,interface,attributeは省略可能である(/api/profile, /api/profile/attribute)。
+- interfaceが存在するときには、attributeは省略不可とする。
+
+各パスのセグメントの説明は以下の通りである。
 
 #### method
 Device Connect APIは、POSTやPUT,DELETEのAPIをGETで代替操作を行うことができる。<br>
-URIにGET/POST/PUT/DELETEを指定することによって、HTTPメソッドがGETでもPOSTのリクエストを投げることができる。<br>
-しかし、methodが指定できるのはHTTPメソッドがGETのときのみである。<br>
-HTTPメソッドがGET以外のときにリクエストURLにmethodが指定された場合は、エラコード3の未サポートアクション(HTTPメソッド)エラーを返す。<br>
+リクエストURIの以下のmethodの場所にget,post,put,deleteを指定することで代替操作を行うことができる。<br>
+<br>
+methodが指定できるのはHTTPメソッドがGETのときのみである。<br>
+HTTPメソッドがGET以外のときにリクエストURLにmethodが指定された場合は、リクエストURIが不正であるエラーを返す。<br>
 ただし、マルチパートには対応していないため、エラーコード10の不正なリクエストパラメータエラーを返す。<br>
 
 ```
 例)
-$ curl -X GET http://localhost:4035/gotapi/post/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
+正：$ curl -X GET http://localhost:4035/gotapi/post/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
+
+誤：$ curl -X POST http://localhost:4035/gotapi/get/serviceDiscovery
 ```
 
 #### api
@@ -133,8 +135,8 @@ $ curl -X GET http://localhost:4035/gotapi/airConditioner?serviceId=xxxxxxx&acce
 ```
 
 #### interface
-Device Connect APIで提供されるプロファイルで、細分化できる機能がある場合にはinterfaceとして割り当てる。
-Device Connect APIのinterface名は、ローワキャメルケースで定義する必要がある。
+Device Connect APIで提供されるプロファイルで、細分化できる機能がある場合にはinterfaceとして割り当てる。<br>
+Device Connect APIのinterface名は、ローワキャメルケースで定義する必要がある。<br>
 
 ```
 例)
@@ -143,8 +145,9 @@ $ curl -X POST http://localhost:4035/gotapi/humanDetect/detection/body -d "servi
 
 
 #### attribute
-Device Connect APIで提供されるプロファイルで、取得・操作が可能な属性を持つ場合にattributeとして割り当てる。
-Device Connect APIのattribute名は、ローワキャメルケースで定義する必要がある。
+Device Connect APIで提供されるプロファイルで、取得・操作が可能な属性を持つ場合にattributeとして割り当てる。<br>
+Device Connect APIのattribute名は、ローワキャメルケースで定義する必要がある。<br>
+
 
 ```
 例)
@@ -152,19 +155,6 @@ $ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&access
 ```
 
 
-
-- profile以降は、profileを含め3階層以上は存在しない。
-- methodとinterface,attributeは省略可能である(/api/profile, /api/profile/attribute)。
-- interfaceが存在するときには、attributeは省略不可とする。
-
-```
-例)
-- GET /gotapi/availability
-- GET /gotapi/battery/level
-- POST /gotapi/humandetect/detection/body
-- POST /gotapi/humandetect/detection/hand
-- POST /gotapi/humandetect/detection/face
-```
 
 ### 2. URIの命名規則
 * profile、interface、attributeの各セグメントは、以下のことを守らなければならない。
@@ -194,16 +184,16 @@ $ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&access
 ```
 
 ```
-例) 
+例) mkdirはUnixコマンドであるため使用できない。
 誤: POST /gotapi/file/mkdir
 ```
 
 
 ### 3. 一般的な略語
 
-- 一般的な略語は使用してもよい。
-- 一般的ではない略語、複数の意味がある略語については、Wikiなどに説明を追加しなければならない。
-- BLE,NFCなど、一般的なものは説明を省略してもよい。
+* 一般的な略語は使用してもよい。
+* 一般的ではない略語、複数の意味がある略語については、Wikiなどに説明を追加しなければならない。
+* BLE,NFCなど、一般的なものは説明を省略してもよい。
 
 ```
 - PUT /gotapi/omnidirectionalImage/roi/settings
@@ -219,9 +209,9 @@ ROIは、「Region Of Image」の意味で使用しているが、「Return On I
 ```
 
 ### 4. 数値
-- 値の範囲が決まっているのならば、/profile/interface/attributeに数字などを使っても良い。
-- 可変的な値をattributeなどに使用してはいけない。
-- 推奨範囲として0〜10程度の数値を使用しても良い。
+* 値の範囲が決まっているのならば、/profile/interface/attributeに数字などを使っても良い。
+* 可変的な値をattributeなどに使用してはいけない。
+* 推奨範囲として0〜10程度の数値を使用しても良い。
 
 
 ```
@@ -237,8 +227,8 @@ ROIは、「Region Of Image」の意味で使用しているが、「Return On I
 
 
 ### 5. 同じ綴り
-- 同じ綴りのAPIは用意しないようにする必要がある。
-- 用意された場合、デバイスプラグイン側の実装により処理が異なる。
+* 同じ綴りのAPIは用意しないようにする必要がある。
+* 用意された場合、デバイスプラグイン側の実装により処理が異なる。
 
 ```
 例)
@@ -248,7 +238,7 @@ ROIは、「Region Of Image」の意味で使用しているが、「Return On I
 
 
 ### 6. 商品名等
-- 造語、商品名などは、汎用性のない操作を定義する時に使用する必要がある。
+* 造語、商品名などは、汎用性のない操作を定義する時に使用する必要がある。
 
 ```
 例)
@@ -258,9 +248,9 @@ ROIは、「Region Of Image」の意味で使用しているが、「Return On I
 
 
 ### 7. 動詞
-- わかりやすさ重視でRESTfulでも動詞をつかってもよい。
-- attributeは動詞にしても良い。
-- profileだけは名詞にすること。
+* わかりやすさ重視でRESTfulでも動詞をつかってもよい。
+* attributeは動詞にしても良い。
+* profileだけは名詞にすること。
 
 ```
 例)
@@ -270,18 +260,18 @@ ROIは、「Region Of Image」の意味で使用しているが、「Return On I
 ```
 
 ### 8. 予約語
-- 既存のDeviceConnectで定義されているProfileは、予約語とするため、独自Profileを定義するときは、既存のものを使用することはできない。
-- 既存のProfileの拡張は、基本的には行えない。
--- GitHubのISSUEとしてあげることで、変更が可能になる。
+* 既存のDeviceConnectで定義されているProfileは、予約語とするため、独自Profileを定義するときは、既存のものを使用することはできない。
+* 既存のProfileの拡張は、基本的には行えない。
+ * GitHubのISSUEとしてあげることで、変更が可能になる。
 ```
 例)filesは予約語なので、使えない。
 GET /gotapi/files
 ```
 
 ### 9. 他仕様との関連
-- W3C等の既存のAPIを参考にする場合は、それに沿った粒度・ネーミングにする必要がある。
-- パス名 • リクエストパラメータ • レスポンスパラメータ程度を参考とする必要がある。
-- ローワキャメルケースでない場合は、ローワキャメルケースに修正しなければならない。
+* W3C等の既存のAPIを参考にする場合は、それに沿った粒度・ネーミングにする必要がある。
+* パス名 • リクエストパラメータ • レスポンスパラメータ程度を参考とする必要がある。
+* ローワキャメルケースでない場合など、DeviceConnectの規則に従っていない場合は、従うように修正しなければならない。
 
 ```
 例) GotAPI Authorization API
@@ -300,7 +290,7 @@ DELETE /gotapi/vibration/vibrate
 ```
 
 ### 10. Event
-- Event処理の設定のAPIはattributeがon〜となっている必要がある。
+* Event処理の設定のAPIはattributeがon〜となっている必要がある。
 
 ```
 例)
@@ -324,7 +314,7 @@ DELETE /gotapi/vibration/vibrate
 
 
 ### 12. Streaming Data
-- Streaming Dataは、Event処理のように見えるが、参照先を返すだけなので、onをつける必要はない。
+* Streaming Dataは、Event処理のように見えるが、参照先を返すだけなので、onをつける必要はない。
 
 ```
 例)
@@ -334,7 +324,7 @@ DELETE /gotapi/vibration/vibrate
 
 
 
-## レスポンス
+# レスポンス
 ### 概要
 ProfileのAPI仕様書において、以下のようなレスポンス、メッセージは本資料下部の例のようなJSONとして返される。
 各Profileで対応できないレスポンスのパラメータは、省略すること。
@@ -415,7 +405,7 @@ Device Connect Managerはレスポンスを返却する際に下記のパラメ�
 ```
 
 
-## エラーレスポンス
+# エラーレスポンス
 ### 概要
 ProfileのAPI仕様書において、リクエストに対するレスポンスは result が 0以外 のとき、以下の項目を含む。
 
@@ -450,7 +440,7 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 
 
 # 参考
-## ※1 API策定時に元となった資料
+### ※1 API策定時に元となった資料
 |Profile名|参考区分|参考URL|
 |:--|:--|:--|
 |AirConditioner|EchonetLite|http://echonet.jp/spec_g/|
