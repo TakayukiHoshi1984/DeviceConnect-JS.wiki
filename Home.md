@@ -2,7 +2,7 @@
 1. [[Device Connect RESTful API Specification]]
     * 1 [[Term Definition]]
     * 2 [[Specification]]
-    * 3 [[Profiles] 
+    * 3 [[Profiles]]
         * 1 [[AirConditioner|Airconditioner-Profile]]
         * 2 [[AtmosphericPressure|AtmosphericPressure-Profile]]
         * 3 [[Authorization|Authorization-Profile]]
