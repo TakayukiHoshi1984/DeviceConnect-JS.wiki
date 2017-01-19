@@ -445,8 +445,7 @@ JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに�
 
 <a href="img_Specification/resource_sequence.png" target="_blank">
 <img src="img_Specification/resource_sequence.png" border="0"
- width="431" height="304" alt="" /></a><br>
-<center>図1. Filesプロファイル</center>
+ width="574" height="405" alt="" /></a><br>
 
 
 # 参考
