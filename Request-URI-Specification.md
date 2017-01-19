@@ -45,7 +45,7 @@ $ curl -X GET http://localhost:4035/gotapi/availability
 
 ```
 例)
-$ curl -X GET http://localhost:4035/gotapi/POST/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
+$ curl -X GET http://localhost:4035/gotapi/post/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
 ```
 
 
