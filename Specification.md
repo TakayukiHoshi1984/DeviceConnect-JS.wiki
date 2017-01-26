@@ -49,17 +49,6 @@ PUT/DELETE, URIの直接参照
 ```
 
 
-# リソースへのアクセス方法
-各デバイスプラグインが持っているリソースにアクセスするために、DeviceConnectManagerのFilesプロファイルを使用している。<br>
-JavaScriptからは、リソースを直接操作することができない。そのために、URIという形にして返却することになる。<br>
-そのために、File Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
-JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
-テキストの場合には、XMLHttpRequestでテキストを取得する。
-
-<a href="img_Specification/resource_sequence.png" target="_blank">
-<img src="img_Specification/resource_sequence.png" border="0"
- width="574" height="405" alt="" /></a><br>
-
 
 # リクエスト
 ### 概要
@@ -451,6 +440,17 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |15|認証時にクライアントIDを発見できなかったエラー|
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
+
+# リソースへのアクセス方法
+各デバイスプラグインが持っているリソースにアクセスするために、DeviceConnectManagerのFilesプロファイルを使用している。<br>
+JavaScriptからは、リソースを直接操作することができない。そのために、URIという形にして返却することになる。<br>
+そのために、File Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
+JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
+テキストの場合には、XMLHttpRequestでテキストを取得する。
+
+<a href="img_Specification/resource_sequence.png" target="_blank">
+<img src="img_Specification/resource_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
 
 # 参考
 ### ※1 API策定時に元となった資料
