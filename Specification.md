@@ -15,6 +15,51 @@
 # API仕様
 本ページではDevice Connect RESTful APIの共通仕様について定義する。
 
+# APIアクセスデザインパターン
+シンプルで手軽なHTTPアクセスと、効率的なWebSocketによるイベント処理のパターン。
+### One shot data
+HTTP GET/POST/PUT/DELETEでの単純アクセス。
+
+|HTTPメソッド|内容|
+|:--|:--|:--|
+|GET|デバイスあるいは、リソースの情報取得。|
+|POST|リソースの新規作成。デバイスの操作。|
+|PUT|デバイスあるいは、リソースの状態変更、設定。|
+|DELETE|リソースの削除。デバイスの電源OFF。|
+
+```
+例)
+アクセスした瞬間の加速度センサーの値を取得（繰り返し値が欲しい場合はポーリング)
+```
+
+### Event driven data
+PUT/DELETE, WebSocketでのイベント処理
+
+```
+例)
+加速度センサーの値に変化があった瞬間の値を連続的に自動取得
+```
+
+
+### Streaming data
+PUT/DELETE, URIの直接参照
+```
+例)
+カメラ映像を要求した場合に、OSやGotAPIの内部構造を経由せずに映像リソースとしてアプリから直接利用
+```
+
+
+# リソースへのアクセス方法
+各デバイスプラグインが持っているリソースにアクセスするために、DeviceConnectManagerのFilesプロファイルを使用している。<br>
+JavaScriptからは、リソースを直接操作することができない。そのために、URIという形にして返却することになる。<br>
+そのために、File Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
+JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
+テキストの場合には、XMLHttpRequestでテキストを取得する。
+
+<a href="img_Specification/resource_sequence.png" target="_blank">
+<img src="img_Specification/resource_sequence.png" border="0"
+ width="574" height="405" alt="" /></a><br>
+
 
 # リクエスト
 ### 概要
@@ -53,39 +98,6 @@ Notification API
 POST http://localhost:4035/notification/notify?serviceId=取得済みサービスID&type=3&body=文字列&accessToken=xxxxxx
 ```
 
-# APIアクセスデザインパターン
-シンプルで手軽なHTTPアクセスと、効率的なWebSocketによるイベント処理のパターン。
-### One shot data
-HTTP GET/POST/PUT/DELETEでの単純アクセス。
-
-|HTTPメソッド|内容|
-|:--|:--|:--|
-|GET|デバイスあるいは、リソースの情報取得。|
-|POST|リソースの新規作成。デバイスの操作。|
-|PUT|デバイスあるいは、リソースの状態変更、設定。|
-|DELETE|リソースの削除。デバイスの電源OFF。|
-
-```
-例)
-アクセスした瞬間の加速度センサーの値を取得（繰り返し値が欲しい場合はポーリング)
-```
-
-### Event driven data
-PUT/DELETE, WebSocketでのイベント処理
-
-```
-例)
-加速度センサーの値に変化があった瞬間の値を連続的に自動取得
-```
-
-
-### Streaming data
-PUT/DELETE, URIの直接参照
-```
-例)
-カメラ映像を要求した場合に、OSやGotAPIの内部構造を経由せずに映像リソースとしてアプリから直接利用
-```
-
 # リクエストURIの規則
 ### 1.URIの階層
 URIは、基本的に/api/profile/interface/attributeの4階層で定義される。
@@ -110,9 +122,9 @@ HTTPメソッドがGET以外のときにリクエストURLにmethodが指定さ�
 
 ```
 例)
-正：$ curl -X GET http://localhost:4035/gotapi/post/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
+正：GET http://localhost:4035/gotapi/post/humanDetect/detection/body?serviceId=xxxxxx&accessToken=yyyyy
 
-誤：$ curl -X POST http://localhost:4035/gotapi/get/serviceDiscovery
+誤：POST http://localhost:4035/gotapi/get/serviceDiscovery
 ```
 
 #### api
@@ -121,7 +133,7 @@ OMAのGotAPIを元にしているため、apiは「gotapi」を指定してい�
 
 ```
 例)
-$ curl -X GET http://localhost:4035/gotapi/availability
+- GET http://localhost:4035/gotapi/availability
 ```
 
 
@@ -131,7 +143,7 @@ Device Connect APIのprofile名は、ローワキャメルケースで定義す�
 
 ```
 例)
-$ curl -X GET http://localhost:4035/gotapi/airConditioner?serviceId=xxxxxxx&accessToken=yyyyy
+- GET http://localhost:4035/gotapi/airConditioner?serviceId=xxxxxxx&accessToken=yyyyy
 ```
 
 #### interface
@@ -140,7 +152,7 @@ Device Connect APIのinterface名は、ローワキャメルケースで定義�
 
 ```
 例)
-$ curl -X POST http://localhost:4035/gotapi/humanDetect/detection/body -d "serviceId=xxxxxx&accessToken=yyyyy"
+- POST http://localhost:4035/gotapi/humanDetect/detection/body -d "serviceId=xxxxxx&accessToken=yyyyy"
 ```
 
 
@@ -151,7 +163,7 @@ Device Connect APIのattribute名は、ローワキャメルケースで定義�
 
 ```
 例)
-$ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&accessToken=yyyyy
+- GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&accessToken=yyyyy
 ```
 
 
@@ -167,7 +179,7 @@ $ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&access
 ただし、Device Connectシステムでは、送られてきたprofile、interface、attributeの大文字小文字を無視して処理を行います。
 
 ```
-例)
+例)単語の間に「_」や「-」で区切らないこと。
 正: GET /gotapi/mediaPlayer 
 
 誤: GET /gotapi/media_player
@@ -176,15 +188,19 @@ $ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&access
 
 ```
 例) Valueをとっても意味が通じるため、冗長である。
- - GET /gotapi/airConditioner/roomTemperatureValue    ->  roomTemperature
-- GET /gotapi/powermeter/integratedPowerValue  -> integratedPower
+正: GET /gotapi/airConditioner/roomTemperature
+誤: GET /gotapi/airConditioner/roomTemperatureValue
+正: GET /gotapi/powermeter/integratedPower
+誤: GET /gotapi/powermeter/integratedPowerValue
 
 例) operationをとっても意味が通じるため、冗長である。
-- GET /gotapi/airConditioner/operationPowerSaving    ->  powerSaving
+正: GET /gotapi/airConditioner/powerSaving
+誤: GET /gotapi/airConditioner/operationPowerSaving
 ```
 
 ```
 例) mkdirはUnixコマンドであるため使用できない。
+正: POST /gotapi/file/directory
 誤: POST /gotapi/file/mkdir
 ```
 
@@ -193,10 +209,10 @@ $ curl -X GET http://localhost:4035/gotapi/battery/level?serviceId=xxxxxx&access
 
 * 一般的な略語は使用してもよい。
 * 一般的ではない略語、複数の意味がある略語については、Wikiなどに説明を追加しなければならない。
-* BLE,NFCなど、一般的なものは説明を省略してもよい。
 
 ```
-- PUT /gotapi/omnidirectionalImage/roi/settings
+例)
+- NFC,BLE
 ```
 ROIは、「Region Of Image」の意味で使用しているが、「Return On Investment」などの略語の可能性もあるため、説明を追加する必要がある。
 以下の例の場合も同様。
@@ -435,18 +451,6 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |15|認証時にクライアントIDを発見できなかったエラー|
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
-
-# リソースへのアクセス方法
-各デバイスプラグインが持っているリソースにアクセスするために、DeviceConnectManagerのFilesプロファイルを使用している。<br>
-JavaScriptからは、リソースを直接操作することができない。そのために、URIという形にして返却することになる。<br>
-そのために、File Receive APIでファイルを取得する際には、Filesプロファイルを経由して取得できるURIにしている。<br>
-JavaScriptでは、取得したURIが画像の場合には、imgタグのsrcに設定して画像を表示する。<br>
-テキストの場合には、XMLHttpRequestでテキストを取得する。
-
-<a href="img_Specification/resource_sequence.png" target="_blank">
-<img src="img_Specification/resource_sequence.png" border="0"
- width="574" height="405" alt="" /></a><br>
-
 
 # 参考
 ### ※1 API策定時に元となった資料
