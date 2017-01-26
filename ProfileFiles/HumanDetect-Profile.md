@@ -462,54 +462,7 @@ boundaryに指定はない。
     <td>0.0~1.0</td>
   </tr>
 
-  <tr>
-
-    <td >口の座標推定結果</td>
-    <td colspan="2">mouthPoints</td>
-    <td>object</td>
-    <td>○</td>
-    <td>結果を受信し、しきい値以上のスコアが出たときに出現する。</td>
-  </tr>
-  <tr>
-
-    <td>口の座標(x)</td>
-    <td rowspan="5"></td>
-    <td >mouthX</td>
-    <td>number</td>
-    <td>○</td>
-    <td>0.0~1.0</td>
-  </tr>
-  <tr>
-
-    <td>口の座標(y)</td>
-    <td >mouthY</td>
-    <td>number</td>
-    <td>○</td>
-    <td>0.0~1.0</td>
-  </tr>
-  <tr>
-
-   <td>口の領域幅(w)</td>
-    <td >mouthWidth</td>
-    <td>number</td>
-    <td>○</td>
-    <td>検出領域のX方向の幅<br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td>
-  </tr>
-
-  <tr>
-    <td>口の領域幅(h)</td>
-    <td >mouthHeight</td>
-    <td>number</td>
-    <td>-</td>
-    <td>検出領域のY方向の幅<br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td>
-  </tr>
-  <tr>
-    <td>信頼度</td>
-    <td >confidence</td>
-    <td>number</td>
-    <td>-</td>
-    <td>0.0~1.0</td>
-  </tr>
+ 
   <tr>
 
     <td >口の座標推定結果</td>
@@ -1260,57 +1213,6 @@ PUT http://localhost:4035/gotapi/humandetect/onhanddetection
     <td>0.0~1.0</td>
   </tr>
   <tr>
-
-    <td >口の座標推定結果</td>
-    <td colspan="2">mouthPoints</td>
-    <td>object</td>
-    <td>○</td>
-    <td>結果を受信し、しきい値以上のスコアが出たときに出現する。</td>
-  </tr>
-  <tr>
-
-    <td>口の座標(x)</td>
-    <td rowspan="5"></td>
-    <td >mouthX</td>
-    <td>number</td>
-    <td>○</td>
-    <td>0.0~1.0</td>
-  </tr>
-  <tr>
-
-    <td>口の座標(y)</td>
-    <td >mouthY</td>
-    <td>number</td>
-    <td>○</td>
-    <td>0.0~1.0</td>
-  </tr>
-  <tr>
-
-    <td>口の領域幅(w)</td>
-    <td >mouthWidth</td>
-    <td>number</td>
-    <td>○</td>
-    <td>検出領域のX方向の幅<br>※領域幅が提供できない場合は出現しない<br>0.0~1.0</td>
-  </tr>
-    <tr>
-
-    <td>口の領域幅(h)</td>
-    <td >mouthHeight</td>
-    <td>number</td>
-    <td>○</td>
-    <td>検出領域のY方向の幅<br>※領域幅が提供できない場合は出現しない。<br>0.0~1.0</td>
-  </tr>
-  <tr>
-
-    <td>信頼度</td>
-    <td >confidence</td>
-    <td>number</td>
-    <td>○</td>
-    <td>0.0~1.0</td>
-  </tr>
-
-
-
   <tr>
 
     <td >目つむり推定結果</td>
