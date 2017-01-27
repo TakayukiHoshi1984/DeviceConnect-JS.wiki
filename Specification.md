@@ -507,11 +507,20 @@ UIアプリからデバイスへバイナリデータを送信する場合の処
   width="574" height="405" alt="" /></a><br>
  
 # イベント
-　デバイスの情報を、デバイスプラグインを通じて、非同期でHTMLアプリへ通知する機能である。<br>
-例えば、ネットワーク検知情報、センサーイベント情報、楽曲再生状態変更(再生/一時停止/再開/停止)情報などの通知情報を指す。イベントの受信を開始するためには、それぞれのプロファイルで定義されているEvent APIをHTMLアプリ側で実行する。<br>
-　イベントは、WebSocketを通して通知される。WebSocketを開く時に、識別子としてアクセストークンの指定が必要になる。アクセストークンの値は、基本的に[Authorization](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/Authorization-Profile)で取得した値を指定することが推奨される。ただし、Authorizationを使用していない場合のアクセストークンの値は、可能なかぎり長くランダムな文字列とすることが推奨される。<br>
-　WebSocketを開く時に指定したアクセストークンは、イベントの通知先の識別子とするために、イベントを登録・解除するときにも指定が必要となる。ただし、WebSocketを閉じる時には必要ない。<br>
+　デバイスの情報を、デバイスプラグインを通じて、非同期でHTMLアプリへ配信する機能である。<br>
+例えば、ネットワーク検知情報、センサーイベント情報、楽曲再生状態変更(再生/一時停止/再開/停止)情報などの配信情報を指す。イベントの受信を開始するためには、それぞれのプロファイルで定義されているEvent APIをHTMLアプリ側で実行する。<br>
+　イベントは、WebSocketを通して配信される。WebSocketを開く時に、識別子としてアクセストークンの指定が必要になる。アクセストークンの値は、基本的に[Authorization](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/Authorization-Profile)で取得した値を指定することが推奨される。ただし、Authorizationを使用していない場合のアクセストークンの値は、可能なかぎり長くランダムな文字列とすることが推奨される。<br>
+　WebSocketを開く時に指定したアクセストークンは、イベントの配信先の識別子とするために、イベントを登録・解除するときにも指定が必要となる。ただし、WebSocketを閉じる時には必要ない。<br>
 　アクセストークンを取り直した場合には、WebSocketも作り直す必要があるため、注意すること。<br>
+　
+#### イベント配信の流れ
+1. UIアプリ側でイベントを受け取るためのWebSocketを開く。
+2. DeviceConnectManagerにイベントの配信登録をする。
+3. イベントの配信登録を受け取ったデバイスプラグインはデバイスに対してイベント配信要求をする。
+4. WebSocketを通じて、デバイスからデータを受け取ったデバイスプラグインが配信しているデータを受け取る。
+5. イベントを停止する場合は、DeviceConnectManagerにイベントの配信解除をする。
+6. イベントの配信解除を受け取ったデバイスプラグインは、デバイスに対してイベント配信停止要求をする。
+7. イベントの配信を完全に終了する場合は、WebSocketを閉じる。
 <a href="img_Specification/event_sequence.png" target="_blank">
 <img src="img_Specification/event_sequence.png" border="0"
  width="574" height="405" alt="" /></a><br>
@@ -524,6 +533,15 @@ Device Connect APIでは、レスポンスにURIを返却して、アプリか�
 例えば、カメラのプレビュー画像を取得し続け、Webサーバを通して配信することができる。<br>
 [PUT /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/MediaStreamRecording-Profile#mediastream_preview_put)により、Previewの開始を行う。<br>
 [DELETE /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/MediaStreamRecording-Profile#mediastream_preview_delete)により、Previewの停止を行う。<br>
+
+#### ストリーミングの流れ
+1. UIアプリ側でDeviceConnectManagerにストリーミング開始要求をする。
+3. ストリーミング開始要求を受け取ったデバイスプラグインはデバイスに対してストリーミングの開始を要求をする。
+4. Webサーバを通じてストリーミングデータの配信を行う。
+5. デバイスプラグインは、DeviceConnectManagerを経由してUIアプリにストリーミング先のURIを返す。
+6. UIアプリは、受け取ったURIにアクセスし、ストリーミングデータを取得する。
+7. ストリーミングを停止する場合は、UIアプリ側でDeviceConnectManagerにストリーミング終了要求をする。
+8. 終了要求を受け取ったデバイスプラグインは、ストリーミングを停止する。
 以下にPreviewの流れを記す。
 <a href="img_Specification/streaming_sequence.png" target="_blank">
 <img src="img_Specification/streaming_sequence.png" border="0"
