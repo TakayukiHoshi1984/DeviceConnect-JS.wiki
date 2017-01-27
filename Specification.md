@@ -501,7 +501,7 @@ UIアプリからデバイスへバイナリデータを送信する場合の処
 以下に大まかなシーケンス図を示す。<br>
 <a href="img_Specification/android_js_files_send_sequence.png" target="_blank">
 <img src="img_Specification/android_js_files_send_sequence.png" border="0"
- width="862" height="608" alt="" /></a><br>
+ width="862" height="508" alt="" /></a><br>
  
 # イベント
 　デバイスの情報を、デバイスプラグインを通じて、非同期でHTMLアプリへ通知する機能である。<br>
