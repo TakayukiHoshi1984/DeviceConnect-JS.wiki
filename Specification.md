@@ -441,6 +441,9 @@ ProfileのAPI仕様書において、リクエストに対するレスポンス�
 |15|認証時にクライアントIDを発見できなかったエラー|
 |16|デバイス状態異常エラー|
 |17|サーバー状態異常エラー|
+|18|リクエストの発行元が不正|
+|19|リクエストURLが不正|
+|20|Profile名が不正|
 
 # リソースへのアクセス方法
  DeviceConnectでは、リソースへのアクセス方法として、Webサーバを利用する場合とfilesプロファイルを利用する場合の二つの場合がある。ここでは、それぞれの場合のリソースへのアクセス方法について説明する。
@@ -501,7 +504,7 @@ UIアプリからデバイスへバイナリデータを送信する場合の処
 以下に大まかなシーケンス図を示す。<br>
 <a href="img_Specification/android_js_files_send_sequence.png" target="_blank">
 <img src="img_Specification/android_js_files_send_sequence.png" border="0"
- width="862" height="508" alt="" /></a><br>
+  width="574" height="405" alt="" /></a><br>
  
 # イベント
 　デバイスの情報を、デバイスプラグインを通じて、非同期でHTMLアプリへ通知する機能である。<br>
