@@ -1,7 +1,7 @@
 # はじめに
  DeviceConnectAPIはスマートフォン上で仮想サーバとして動作するWebAPIで、様々なウェアラブルデバイスやIoTデバイスをWebブラウザやアプリから統一的な記述で簡単に利用することができる。<br>
+本ページでは、Device Connect RESTful APIの共通仕様について定義する。<br>
 DeviceConnect-JSはJavaScript版のDeviceConnectのライブラリである。<br>
-本ページでは、DeviceConnect-JSの共通仕様について定義する。
 
 この文書のキーワード
 * 「しなければならない（ MUST ）」
