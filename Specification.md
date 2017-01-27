@@ -127,7 +127,7 @@ OMAのGotAPIを元にしているため、apiは「gotapi」を指定してい�
 
 #### profile
 Device Connect APIは、ユニークな機能ごとにそれぞれprofile名を割り当てる。
-Device Connect APIのprofile名は、ローワキャメルケースで定義する必要がある。
+Device Connect APIのprofile名は、ローワキャメルケースで定義する。
 
 ```
 例)
