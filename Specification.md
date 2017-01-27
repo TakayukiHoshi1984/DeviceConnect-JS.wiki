@@ -1,3 +1,7 @@
+# はじめに
+ Device Connect APIはスマートフォン上で仮想サーバとして動作するWebAPIで、様々なウェアラブルデバイスやIoTデバイスをWebブラウザやアプリから統一的な記述で簡単に利用することができる。<br>
+Device Connect JSはJavaScript版のDeviceConnectのライブラリである。<br>
+
 この文書のキーワード
 * 「しなければならない（ MUST ）」
 * 「してはならない（ MUST NOT ）」
@@ -59,7 +63,7 @@ ProfileのAPI仕様書において、リクエストのRESTは、Architectural S
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
-|アクセストークン|accessToken|string|右記参照|Authorization Create Access Token APIで取得したアクセストークン。Availability APIのみ省略可。それ以外のAPIでは必須。|
+|アクセストークン|accessToken|string|右記参照|Authorization Create Access Token APIで取得したアクセストークン。Availability APIのみ省略可。それ以外のAPIでは必須。GotAPIの仕様のため、詳細は[こちら](http://www.openmobilealliance.org/release/GOTAPI/)を参照。|
 
 ### 注意事項
 + サービスIDを除くリクエストパラメータは、URLエンコードすること。
