@@ -522,8 +522,8 @@ UIアプリからデバイスへバイナリデータを送信する場合の処
 # ストリーミング
 Device Connect APIでは、レスポンスにURIを返却して、アプリから直接デバイスプラグインが立ち上げたサーバにアクセスして、自由なデータのやり取りを提供する。<br>
 例えば、カメラのプレビュー画像を取得し続け、Webサーバを通して配信することができる。<br>
-[PUT /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-Android/wiki/MediaStreamRecording-Profile#mediastream_preview_put)により、Previewの開始を行う。<br>
-[DELETE /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-Android/wiki/MediaStreamRecording-Profile#mediastream_preview_delete)により、Previewの停止を行う。<br>
+[PUT /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/MediaStreamRecording-Profile#mediastream_preview_put)により、Previewの開始を行う。<br>
+[DELETE /mediaStreamRecording/preview](https://github.com/DeviceConnect/DeviceConnect-JS/wiki/MediaStreamRecording-Profile#mediastream_preview_delete)により、Previewの停止を行う。<br>
 以下にPreviewの流れを記す。
 <a href="img_Specification/streaming_sequence.png" target="_blank">
 <img src="img_Specification/streaming_sequence.png" border="0"
