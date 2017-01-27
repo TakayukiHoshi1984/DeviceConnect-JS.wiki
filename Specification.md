@@ -346,6 +346,7 @@ Device Connect Managerはレスポンスを返却する際に下記のパラメ�
 |マネージャ名|product|string|-|Device Connect Managerの名前。|
 |バージョン|version|string|-|Device Connect Managerのバージョン名。|
 |HMAC|hmac|string|右記参照|Device Connect Managerの正当性を示すための署名。アプリケーションが事前にHMAC生成鍵を送信していなかった場合は省略される。|
+|処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
 
 ### 仕様例
 
