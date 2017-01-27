@@ -65,7 +65,7 @@ ProfileのAPI仕様書において、リクエストのRESTは、Architectural S
 + サービスIDを除くリクエストパラメータは、URLエンコードすること。
 + マルチパートで送信できるファイルは1つのみなので、その点を考慮した実装をすること。
 + HTTPリクエストにマルチパートとuriパラメータを同時に指定した場合、マルチパートが優先され、uriパラメータによるファイル指定は無視されます。
-+ 各プロファイルにアクセスするために、リクエストのパラメータとしてアクセストークンが必要になります。ただし、Authorizationプロファイル、SystemプロファイルとService Discoveryプロファイルは、例外的にアクセストークン無しでもアクセスすることができます。
++ 各プロファイルにアクセスするために、リクエストのパラメータとしてアクセストークンが必要になります。ただし、Availabilityプロファイル、Authorizationプロファイルは、例外的にアクセストークン無しでもアクセスすることができます。
 + Formのデータを送っても、Queryのデータを送っても同じように処理されるが、Queryで送るバイナリーデータは非推奨としている。
 
 ### HTTPメソッド一覧
@@ -79,12 +79,10 @@ ProfileのAPI仕様書において、リクエストのRESTは、Architectural S
 
 ### リクエスト例
 ```
-Service Discovery API
-
+例)Service Discovery API
 GET http://localhost:4035/serviceDiscovery&accessToken=xxxxxxx
 
-Notification API
-
+例)Notification API
 POST http://localhost:4035/notification/notify?serviceId=取得済みサービスID&type=3&body=文字列&accessToken=xxxxxx
 ```
 
