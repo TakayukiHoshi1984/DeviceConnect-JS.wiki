@@ -10,7 +10,7 @@
         * 5 [[Battery|Battery-Profile]]
         * 6 [[Camera|Camera-Profile]]
         * 7 [[Canvas|Canvas-Profile]]
-        * 8 [[Connect|Connect-Profile]]
+        * 8 [[Connection|Connection-Profile]]
         * 9 [[DeviceOrientation|DeviceOrientation-Profile]]
         * 10 [[Dice|Dice-Profile]]
         * 11 [[DriveController|DriveController-Profile]]

@@ -1,24 +1,24 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[WIFI Connect API](#connect_wifi_get)|スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。|
-|[WIFI Connect API](#connect_wifi_put)|スマートデバイスのWIFI機能有効状態を有効に設定する。|
-|[WIFI Connect API](#connect_wifi_delete)|スマートデバイスのWIFI機能有効状態を無効に設定する。|
-|[WIFI Connect Status Change Event API](#connect_wifi_event)|スマートデバイスのWIFI機能有効状態(ON/OFF)の変化通知を受領する。WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
-|[Bluetooth Connect API](#connect_bluetooth_get)|スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。|
-|[Bluetooth Connect API](#connect_bluetooth_put)|スマートデバイスのBluetooth機能有効状態を有効に設定する。|
-|[Bluetooth Connect API](#connect_bluetooth_delete)|スマートデバイスのBluetooth機能有効状態を無効に設定する。|
-|[Bluetooth Connect Status Change Event API](#connect_bluetooth_event)|スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化通知を受領する。Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
-|[Bluetooth Discoverable Status API](#connect_bluetooth_discoverable_put)|スマートデバイスのBluetooth検索可能状態を有効に設定する。|
-|[Bluetooth Discoverable Status API](#connect_bluetooth_discoverable_delete)|スマートデバイスのBluetooth検索可能状態を無効に設定する。|
-|[NFC Connect API](#connect_nfc_get)|スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。|
-|[NFC Connect API](#connect_nfc_put)|スマートデバイスのNFC機能有効状態を有効に設定する。|
-|[NFC Connect API](#connect_nfc_delete)|スマートデバイスのNFC機能有効状態を無効に設定する。|
-|[NFC Connect Status Change Event API](#connect_nfc_event)|スマートデバイスのNFC機能有効状態(ON/OFF)の変化通知を受領する。NFC機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
-|[BLE Connect API](#connect_ble_get)|スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。|
-|[BLE Connect API](#connect_ble_put)|スマートデバイスのBLE機能有効状態を有効に設定する。|
-|[BLE Connect API](#connect_ble_delete)|スマートデバイスのBLE機能有効状態を無効に設定する。|
-|[BLE Connect Status Change Event API](#connect_ble_event)|スマートデバイスのBLE機能有効状態(ON/OFF)の変化通知を受領する。BLE機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
+|[WIFI Connection API](#Connection_wifi_get)|スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。|
+|[WIFI Connection API](#Connection_wifi_put)|スマートデバイスのWIFI機能有効状態を有効に設定する。|
+|[WIFI Connection API](#Connection_wifi_delete)|スマートデバイスのWIFI機能有効状態を無効に設定する。|
+|[WIFI Connection Status Change Event API](#Connection_wifi_event)|スマートデバイスのWIFI機能有効状態(ON/OFF)の変化通知を受領する。WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
+|[Bluetooth Connection API](#Connection_bluetooth_get)|スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。|
+|[Bluetooth Connection API](#Connection_bluetooth_put)|スマートデバイスのBluetooth機能有効状態を有効に設定する。|
+|[Bluetooth Connection API](#Connection_bluetooth_delete)|スマートデバイスのBluetooth機能有効状態を無効に設定する。|
+|[Bluetooth Connection Status Change Event API](#Connection_bluetooth_event)|スマートデバイスのBluetooth機能有効状態(ON/OFF)の変化通知を受領する。Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
+|[Bluetooth Discoverable Status API](#Connection_bluetooth_discoverable_put)|スマートデバイスのBluetooth検索可能状態を有効に設定する。|
+|[Bluetooth Discoverable Status API](#Connection_bluetooth_discoverable_delete)|スマートデバイスのBluetooth検索可能状態を無効に設定する。|
+|[NFC Connection API](#Connection_nfc_get)|スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。|
+|[NFC Connection API](#Connection_nfc_put)|スマートデバイスのNFC機能有効状態を有効に設定する。|
+|[NFC Connection API](#Connection_nfc_delete)|スマートデバイスのNFC機能有効状態を無効に設定する。|
+|[NFC Connection Status Change Event API](#Connection_nfc_event)|スマートデバイスのNFC機能有効状態(ON/OFF)の変化通知を受領する。NFC機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
+|[BLE Connection API](#Connection_ble_get)|スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。|
+|[BLE Connection API](#Connection_ble_put)|スマートデバイスのBLE機能有効状態を有効に設定する。|
+|[BLE Connection API](#Connection_ble_delete)|スマートデバイスのBLE機能有効状態を無効に設定する。|
+|[BLE Connection Status Change Event API](#Connection_ble_event)|スマートデバイスのBLE機能有効状態(ON/OFF)の変化通知を受領する。BLE機能有効状態がONからOFFまたはOFFからONに変化したときに通知される。|
 
 ## 機能概要
 スマートデバイスとのネットワーク接続情報を提供するAPI
@@ -27,10 +27,10 @@
 無し
 
 
-## <a name="connect_wifi_get">WIFI Connect API GET
+## <a name="Connection_wifi_get">WIFI Connection API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|WIFI Connect API|2.0.0|同期I/F|
+|WIFI Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。
@@ -38,7 +38,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/connect/wifi|
+|GET|/gotapi/connection/wifi|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -58,14 +58,14 @@
 ### リクエストサンプル
 
 ```
-GET http://localhost:4035/gotpai/connect/wifi?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotpai/connection/wifi?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0,
     "enable": true
@@ -73,11 +73,11 @@ GET http://localhost:4035/gotpai/connect/wifi?serviceId=localhost.deviceconnect.
 ```
 
 
-## <a name="connect_wifi_put">WIFI Connect API PUT
+## <a name="Connection_wifi_put">WIFI Connection API PUT
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|WIFI Connect API|2.0.0|同期I/F|
+|WIFI Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態を有効に設定する。
@@ -85,7 +85,7 @@ GET http://localhost:4035/gotpai/connect/wifi?serviceId=localhost.deviceconnect.
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/connect/wifi|
+|PUT|/gotapi/connection/wifi|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -102,28 +102,28 @@ GET http://localhost:4035/gotpai/connect/wifi?serviceId=localhost.deviceconnect.
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/connect/wifi
+PUT http://localhost:4035/gotapi/connection/wifi
 ```
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceConnection.org&accessToken=xxxxx|
 
 ### レスポンスサンプル
 
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_wifi_delete">WIFI Connect API DELETE
+## <a name="Connection_wifi_delete">WIFI Connection API DELETE
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|WIFI Connect API|2.0.0|同期I/F|
+|WIFI Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態を無効に設定する。
@@ -131,7 +131,7 @@ PUT http://localhost:4035/gotapi/connect/wifi
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/connect/wifi|
+|DELETE|/gotapi/connection/wifi|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -144,23 +144,23 @@ PUT http://localhost:4035/gotapi/connect/wifi
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/connect/wifi?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/connection/wifi?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_wifi_event">WIFI Connect Status Change Event API
+## <a name="Connection_wifi_event">WIFI Connection Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|WIFI Connect Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
+|WIFI Connection Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態(ON/OFF)の変化通知を受領する。
@@ -169,7 +169,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onWifiChange|application/json|
+|/gotapi/connection/onWifiChange|application/json|
 
 
 ### メッセージ
@@ -184,7 +184,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">connectStatus</td>
+    <td colspan="2" text-align="center">ConnectionStatus</td>
     <td>object</td>
     <td>-</td>
     <td>接続状態データ(object)</td>
@@ -203,25 +203,25 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### メッセージ
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
-    "serviceId":  "device1.localhost.deviceconnect.org",
+    "serviceId":  "device1.localhost.deviceConnection.org",
     "api" : "gotapi",
-    "profile" : "connect",
+    "profile" : "Connection",
     "attribute" : "onWifiChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "connectStatus" : {
+    "ConnectionStatus" : {
         "enable": true
     }
 }
 ```
 
 
-## <a name="connect_bluetooth_get">BluetoothConnect API GET
+## <a name="Connection_bluetooth_get">BluetoothConnection API GET
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Bluetooth Connect API|2.0.0|同期I/F|
+|Bluetooth Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。
@@ -229,7 +229,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/connect/bluetooth|
+|GET|/gotapi/connection/bluetooth|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -248,13 +248,13 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/connection/bluetooth?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0,
     "enable": true
@@ -262,11 +262,11 @@ GET http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.devicecon
 ```
 
 
-## <a name="connect_bluetooth_put">BluetoothConnect API PUT
+## <a name="Connection_bluetooth_put">BluetoothConnection API PUT
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Bluetooth Connect API|2.0.0|同期I/F|
+|Bluetooth Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBluetooth機能有効状態を有効に設定する。
@@ -274,7 +274,7 @@ GET http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.devicecon
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/connect/bluetooth|
+|PUT|/gotapi/connection/bluetooth|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -291,28 +291,28 @@ GET http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.devicecon
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/connect/bluetooth
+PUT http://localhost:4035/gotapi/connection/bluetooth
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceConnection.org&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_bluetooth_delete">BluetoothConnect API DELETE
+## <a name="Connection_bluetooth_delete">BluetoothConnection API DELETE
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Bluetooth Connect API|2.0.0|同期I/F|
+|Bluetooth Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBluetooth機能有効状態を無効に設定する。
@@ -320,7 +320,7 @@ PUT http://localhost:4035/gotapi/connect/bluetooth
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/connect/bluetooth|
+|DELETE|/gotapi/connection/bluetooth|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -333,23 +333,23 @@ PUT http://localhost:4035/gotapi/connect/bluetooth
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/connect/bluetooth?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/connection/bluetooth?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_bluetooth_event">Bluetooth Connect Status Change Event API
+## <a name="Connection_bluetooth_event">Bluetooth Connection Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Bluetooth Connect Status Change Event API|2.0.0|非同期I/F(イベントI/F)	|
+|Bluetooth Connection Status Change Event API|2.0.0|非同期I/F(イベントI/F)	|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態(ON/OFF)の変化通知を受領する。
@@ -358,7 +358,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onBluetoothChange|application/json|
+|/gotapi/connection/onBluetoothChange|application/json|
 
 
 
@@ -374,7 +374,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">connectStatus</td>
+    <td colspan="2" text-align="center">ConnectionStatus</td>
     <td>object</td>
     <td>-</td>
     <td>Bluetooth機能有効状態データ(object)</td>
@@ -395,21 +395,21 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### メッセージサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
-    "serviceId":  "device1.localhost.deviceconnect.org",
+    "serviceId":  "device1.localhost.deviceConnection.org",
 	"api" : "gotapi",
-    "profile" : "connect",
+    "profile" : "Connection",
     "attribute" : "onBluetoothChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "connectStatus" : {
+    "ConnectionStatus" : {
         "enable": true
     }
 }
 ```
 
 
-## <a name="connect_bluetooth_discoverable_put">Bluetooth Discoverable API PUT
+## <a name="Connection_bluetooth_discoverable_put">Bluetooth Discoverable API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Bluetooth Discoverable Status API|2.0.0|同期I/F|
@@ -420,7 +420,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/connect/bluetooth/discoverable|
+|PUT|/gotapi/connection/bluetooth/discoverable|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -438,23 +438,23 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotpai/connect/bluetooth/discoverable
+PUT http://localhost:4035/gotpai/connection/bluetooth/discoverable
 ```
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceConnection.org&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_bluetooth_discoverable_delete">Bluetooth Discoverable API DELETE
+## <a name="Connection_bluetooth_discoverable_delete">Bluetooth Discoverable API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
 |Bluetooth Discoverable Status API|2.0.0|同期I/F|
@@ -465,7 +465,7 @@ PUT http://localhost:4035/gotpai/connect/bluetooth/discoverable
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/connect/bluetooth/discoverable|
+|DELETE|/gotapi/connection/bluetooth/discoverable|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -484,23 +484,23 @@ PUT http://localhost:4035/gotpai/connect/bluetooth/discoverable
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/connection/bluetooth/discoverable?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_nfc_get">NFC Connect API GET
+## <a name="Connection_nfc_get">NFC Connection API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|NFC Connect API|2.0.0|同期I/F|
+|NFC Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。
@@ -508,7 +508,7 @@ DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=loc
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/connect/nfc|
+|GET|/gotapi/connection/nfc|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -527,13 +527,13 @@ DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=loc
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotpai/connect/nfc?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotpai/connection/nfc?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0,
     "enable": true
@@ -541,10 +541,10 @@ GET http://localhost:4035/gotpai/connect/nfc?serviceId=localhost.deviceconnect.o
 ```
 
 
-## <a name="connect_nfc_put">NFC Connect API PUT
+## <a name="Connection_nfc_put">NFC Connection API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|NFC Connect API|2.0.0|同期I/F|
+|NFC Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのNFC機能有効状態を有効に設定する。
@@ -552,7 +552,7 @@ GET http://localhost:4035/gotpai/connect/nfc?serviceId=localhost.deviceconnect.o
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/connect/nfc|
+|PUT|/gotapi/connection/nfc|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -570,26 +570,26 @@ GET http://localhost:4035/gotpai/connect/nfc?serviceId=localhost.deviceconnect.o
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/connect/nfc
+PUT http://localhost:4035/gotapi/connection/nfc
 ```
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceConnection.org&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_nfc_delete">NFC Connect API DELETE
+## <a name="Connection_nfc_delete">NFC Connection API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|NFC Connect API|2.0.0|同期I/F|
+|NFC Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのNFC機能有効状態を無効に設定する。
@@ -597,7 +597,7 @@ PUT http://localhost:4035/gotapi/connect/nfc
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/connect/nfc	|
+|DELETE|/gotapi/connection/nfc	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -614,23 +614,23 @@ PUT http://localhost:4035/gotapi/connect/nfc
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/connect/bluetooth/discoverable?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/connection/bluetooth/discoverable?serviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_nfc_event">NFC Connect Status Change Event API
+## <a name="Connection_nfc_event">NFC Connection Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|NFC Connect Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
+|NFC Connection Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
 
 ### 概要
 スマートデバイスのWIFI機能有効状態(ON/OFF)の変化通知を受領する。
@@ -639,7 +639,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onNfcChange|application/json|
+|/gotapi/connection/onNfcChange|application/json|
 
 
 ### メッセージ
@@ -654,7 +654,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">connectStatus</td>
+    <td colspan="2" text-align="center">ConnectionStatus</td>
     <td>object</td>
     <td>-</td>
     <td>NFC機能有効状態データ(object)</td>
@@ -673,14 +673,14 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### メッセージサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
-    "serviceId":  "device1.localhost.deviceconnect.org",
+    "serviceId":  "device1.localhost.deviceConnection.org",
 	"api" : "gotapi",
-    "profile" : "connect",
+    "profile" : "Connection",
     "attribute" : "onNfcChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "connectStatus" : {
+    "ConnectionStatus" : {
         "enable": true
     }
 }
@@ -688,10 +688,10 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 
 
 
-## <a name="connect_ble_get">BLE Connect API GET
+## <a name="Connection_ble_get">BLE Connection API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|BLE Connect API|2.0.0|同期I/F|
+|BLE Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。
@@ -699,7 +699,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/connect/ble|
+|GET|/gotapi/connection/ble|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -717,13 +717,13 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/connect/ble?serviceId=localhost.deviceconnect.org&accessToken=xxxxxx
+GET http://localhost:4035/gotapi/connection/ble?serviceId=localhost.deviceConnection.org&accessToken=xxxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0,
     "enable": true
@@ -731,10 +731,10 @@ GET http://localhost:4035/gotapi/connect/ble?serviceId=localhost.deviceconnect.o
 ```
 
 
-## <a name="connect_ble_put">BLE Connect API PUT
+## <a name="Connection_ble_put">BLE Connection API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|BLE Connect API|2.0.0|同期I/F|
+|BLE Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBLE機能有効状態を有効に設定する。
@@ -742,7 +742,7 @@ GET http://localhost:4035/gotapi/connect/ble?serviceId=localhost.deviceconnect.o
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/connect/ble|
+|PUT|/gotapi/connection/ble|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -760,27 +760,27 @@ GET http://localhost:4035/gotapi/connect/ble?serviceId=localhost.deviceconnect.o
 
 ### リクエストサンプル
 ```
-PUT http://localhost:4035/gotapi/connect/ble
+PUT http://localhost:4035/gotapi/connection/ble
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx|
+|serviceId=localhost.deviceConnection.org&accessToken=xxxxx|
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_ble_delete">BLE Connect API DELETE
+## <a name="Connection_ble_delete">BLE Connection API DELETE
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|BLE Connect API|2.0.0|同期I/F|
+|BLE Connection API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのBLE機能有効状態を有効に設定する。
@@ -788,7 +788,7 @@ PUT http://localhost:4035/gotapi/connect/ble
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|DELETE|/gotapi/connect/ble	|
+|DELETE|/gotapi/connection/ble	|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -805,23 +805,23 @@ PUT http://localhost:4035/gotapi/connect/ble
 
 ### リクエストサンプル
 ```
-DELETE http://localhost:4035/gotapi/connect/ble?deviceId=localhost.deviceconnect.org&accessToken=xxxxx
+DELETE http://localhost:4035/gotapi/connection/ble?deviceId=localhost.deviceConnection.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
     "result": 0
 }
 ```
 
 
-## <a name="connect_ble_event">BLE Connect Status Change Event API
+## <a name="Connection_ble_event">BLE Connection Status Change Event API
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|BLE Connect Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
+|BLE Connection Status Change Event API|2.0.0|非同期I/F(イベントI/F)|
 
 ### 概要
 スマートデバイスのBLE機能有効状態(ON/OFF)の変化通知を受領する。
@@ -830,7 +830,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### イベント情報
 |イベント名|Content-Type|
 |:--|:--|
-|/gotapi/connect/onBleChange|application/json|
+|/gotapi/connection/onBleChange|application/json|
 
 ### メッセージ
 
@@ -844,7 +844,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   </tr>
   <tr>
     <td>オブジェクト</td>
-    <td colspan="2" text-align="center">connectStatus</td>
+    <td colspan="2" text-align="center">ConnectionStatus</td>
     <td>object</td>
     <td>-</td>
     <td>BLE機能有効状態データ(object)</td>
@@ -863,14 +863,14 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### メッセージサンプル
 ```
 {
-    "product":"Device Connect Manager",
+    "product":"Device Connection Manager",
     "version":"x.x",
-    "serviceId":  "device1.localhost.deviceconnect.org",
+    "serviceId":  "device1.localhost.deviceConnection.org",
 	"api" : "gotapi",
-    "profile" : "connect",
+    "profile" : "Connection",
     "attribute" : "onBleChange",
     "sessionKey" : "0a93ac0aade4e046ed63eb24d1172f5f35c88ca60daa901547c28d5827cb418a5de1d7c5f9e62405",
-    "connectStatus" : {
+    "ConnectionStatus" : {
         "enable": true
     }
 }
