@@ -32,7 +32,7 @@
 |[[RemoteController|RemoteController-Profile]]|赤外線などの信号の送受信機能を提供するProfile|
 |[[ServiceDiscovery|ServiceDiscovery-Profile]]|デバイス検索機能を提供するProfile|
 |[[ServiceInformation|ServiceInformation-Profile]]|デバイスの情報を提供するProfile|
-|[[Settings|Settings-Profile]]|各種設定状態の取得および設定機能を提供するProfile|
+|[[Setting|Setting-Profile]]|各種設定状態の取得および設定機能を提供するProfile|
 |[[Sphero|Sphero-Profile]]|Spheroが搭載しているセンサー検知を通知するProfile|
 |[[System|System-Profile]]|デバイスのシステム情報取得機能を提供するProfile|
 |[[Temperature|Temperature-Profile]]|温度を取得する機能を提供するProfile|

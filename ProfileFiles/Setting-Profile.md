@@ -1,14 +1,14 @@
 ## 目次
 |API|機能概要|
 |:--|:--|
-|[Volume Settings API GET](#settings_volume_get)|スマートデバイスの音量を取得する。|
-|[Volume Settings API PUT](#settings_volume_put)|スマートデバイスの音量の設定依頼を送る。|
-|[Date Settings API GET](#settings_date_get)|スマートデバイスの日時を取得する。|
-|[Date Settings API PUT](#settings_date_put)|スマートデバイスの日時の設定依頼を送る。|
-|[Display Light Settings API GET](#settings_light_get)|スマートデバイスのライト明度を取得する。|
-|[Display Light Settings API PUT](#settings_light_put)|スマートデバイスのライト明度の設定依頼を送る。|
-|[Display Sleep Settings API GET](#settings_sleep_get)|スマートデバイスの画面消灯設定を取得する。|
-|[Display Sleep Settings API PUT](#settings_sleep_put)|スマートデバイスの画面消灯設定依頼を送る。|
+|[Volume Setting API GET](#Setting_volume_get)|スマートデバイスの音量を取得する。|
+|[Volume Setting API PUT](#Setting_volume_put)|スマートデバイスの音量の設定依頼を送る。|
+|[Date Setting API GET](#Setting_date_get)|スマートデバイスの日時を取得する。|
+|[Date Setting API PUT](#Setting_date_put)|スマートデバイスの日時の設定依頼を送る。|
+|[Display Light Setting API GET](#Setting_light_get)|スマートデバイスのライト明度を取得する。|
+|[Display Light Setting API PUT](#Setting_light_put)|スマートデバイスのライト明度の設定依頼を送る。|
+|[Display Sleep Setting API GET](#Setting_sleep_get)|スマートデバイスの画面消灯設定を取得する。|
+|[Display Sleep Setting API PUT](#Setting_sleep_put)|スマートデバイスの画面消灯設定依頼を送る。|
 
 ## 機能概要
 スマートデバイスの各種設定状態の取得および設定機能を提供するAPI。
@@ -17,10 +17,10 @@
 無し
 
 
-## <a name="settings_volume_get">Volume Settings API GET
+## <a name="Setting_volume_get">Volume Setting API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Volume Settings API|2.0.0|同期I/F|
+|Volume Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの音量を取得する。
@@ -28,7 +28,7 @@
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/settings/sound/volume|
+|GET|/gotapi/setting/sound/volume|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -62,10 +62,10 @@ GET  http://localhost:4035/gotapi/setting/volume?serviceId=localhost.deviceconne
 }
 ```
 
-## <a name="settings_volume_put">Volume Settings API PUT
+## <a name="Setting_volume_put">Volume Setting API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Volume Settings API|2.0.0|同期I/F|
+|Volume Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの音量設定依頼を送る。
@@ -73,7 +73,7 @@ GET  http://localhost:4035/gotapi/setting/volume?serviceId=localhost.deviceconne
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/settings/sound/volume|
+|PUT|/gotapi/setting/sound/volume|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -107,10 +107,10 @@ PUT  http://localhost:4035/gotapi/setting/volume
 ```
 
 
-## <a name="settings_date_get">Date Settings API GET
+## <a name="Setting_date_get">Date Setting API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Date Settings API|2.0.0|同期I/F|
+|Date Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの日時を取得する。
@@ -118,7 +118,7 @@ PUT  http://localhost:4035/gotapi/setting/volume
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/settings/date|
+|GET|/gotapi/setting/date|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -151,10 +151,10 @@ GET  http://localhost:4035/gotapi/setting/date?serviceId=localhost.deviceconnect
 }
 ```
 
-## <a name="settings_date_put">Date Settings API PUT
+## <a name="Setting_date_put">Date Setting API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Date Settings API|2.0.0|同期I/F|
+|Date Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの日時の設定依頼を送る。
@@ -162,7 +162,7 @@ GET  http://localhost:4035/gotapi/setting/date?serviceId=localhost.deviceconnect
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/settings/date|
+|PUT|/gotapi/setting/date|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -198,10 +198,10 @@ PUT  http://localhost:4035/gotapi/setting/date
 ```
 
 
-## <a name="settings_light_get">Display Light Settings API GET
+## <a name="Setting_light_get">Display Light Setting API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Display Light Settings API|2.0.0|同期I/F|
+|Display Light Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのライト明度を取得する。
@@ -209,7 +209,7 @@ PUT  http://localhost:4035/gotapi/setting/date
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/settings/display/light|
+|GET|/gotapi/setting/display/brightness|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -231,7 +231,7 @@ PUT  http://localhost:4035/gotapi/setting/date
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/setting/brightness?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -244,10 +244,10 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 }
 ```
 
-## <a name="settings_light_put">Display Light Settings API PUT
+## <a name="Setting_light_put">Display Light Setting API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Display Light Settings API|2.0.0|同期I/F|
+|Display Light Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスのライト明度の設定依頼を送る。
@@ -255,7 +255,7 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/settings/display/light|
+|PUT|/gotapi/setting/display/brightness|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -291,10 +291,10 @@ PUT  http://localhost:4035/gotapi/setting/ligh
 ```
 
 
-## <a name="settings_sleep_get">Display Sleep Settings API GET
+## <a name="Setting_sleep_get">Display Sleep Setting API GET
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Display Sleep Settings API|2.0.0|同期I/F|
+|Display Sleep Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの画面消灯設定を取得する。
@@ -302,7 +302,7 @@ PUT  http://localhost:4035/gotapi/setting/ligh
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/settings/display/sleep|
+|GET|/gotapi/setting/display/sleep|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -322,7 +322,7 @@ PUT  http://localhost:4035/gotapi/setting/ligh
 
 ### リクエストサンプル
 ```
-GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET  http://localhost:4035/gotapi/setting/brightness?serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -335,10 +335,10 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 }
 ```
 
-## <a name="settings_sleep_put">Display Sleep Settings API PUT
+## <a name="Setting_sleep_put">Display Sleep Setting API PUT
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|Display Sleep Settings API|2.0.0|同期I/F|
+|Display Sleep Setting API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの画面消灯設定依頼を送る。
@@ -346,7 +346,7 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/settings/display/sleep|
+|PUT|/gotapi/setting/display/sleep|
 
 
 |論理名|物理名|データ型|省略|設定値|
@@ -365,7 +365,7 @@ GET  http://localhost:4035/gotapi/setting/light?serviceId=localhost.deviceconnec
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/setting/light
+PUT  http://localhost:4035/gotapi/setting/brightness
 ```
 
 |PUTデータ|
