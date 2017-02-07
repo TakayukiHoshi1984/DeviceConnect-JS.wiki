@@ -10,10 +10,10 @@
 |[AirConditioner Get Operation Mode Setting API](#airConditioner_get_operation_mode_setting)|スマートデバイスの運転モード設定を取得する。|
 |[AirConditioner Set Operation Mode Setting API](#airConditioner_set_operation_mode_setting)|スマートデバイスの運転モード設定を設定する。|
 |[AirConditioner Get Room Temperature API](#airConditioner_get_room_temperature)|スマートデバイスの室温計測値を取得する。|
-|[AirConditioner Get Temperature Value API](#airConditioner_get_temperature_value)|スマートデバイスの温度設定値を取得する。|
-|[AirConditioner Set Temperature Value API](#airConditioner_set_temperature_value)|スマートデバイスの温度設定値を設定する。|
-|[AirConditioner Get Air Flow Value API](#airConditioner_get_air_flow_value)|スマートデバイスの風量設定値を取得する。|
-|[AirConditioner Set Air Flow Value API](#airConditioner_set_air_flow_value)|スマートデバイスの風量設定値を設定する。|
+|[AirConditioner Get Temperature  API](#airConditioner_get_temperature_)|スマートデバイスの温度設定値を取得する。|
+|[AirConditioner Set Temperature  API](#airConditioner_set_temperature_)|スマートデバイスの温度設定値を設定する。|
+|[AirConditioner Get Air Flow  API](#airConditioner_get_air_flow_)|スマートデバイスの風量設定値を取得する。|
+|[AirConditioner Set Air Flow  API](#airConditioner_set_air_flow_)|スマートデバイスの風量設定値を設定する。|
 |[AirConditioner Get ECHONET Lite Property API](#airConditioner_get_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する。（必須プロパティのみ）|
 |[AirConditioner Set ECHONET Lite Property API](#airConditioner_set_echonet_lite_property)|スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う。（必須プロパティのみ）|
 
@@ -170,7 +170,7 @@ DELETE  http://localhost:4035/gotapi/airConditioner
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airConditioner/operationpowersaving|
+|GET|/gotapi/airConditioner/powersaving|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -184,11 +184,11 @@ DELETE  http://localhost:4035/gotapi/airConditioner
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|節電動作設定|operationpowersaving|string|-|PowerSaving：節電動作中<br>Normal：通常動作中<br>Unknown：不明|
+|節電動作設定|powersaving|string|-|PowerSaving：節電動作中<br>Normal：通常動作中<br>Unknown：不明|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airConditioner/operationpowersaving&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/powersaving&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -197,7 +197,7 @@ GET http://localhost:4035/gotapi/airConditioner/operationpowersaving&serviceId=l
     "product":"Device Connect Manager",
     "version":"x.x",
      "result":0,
-    "operationpowersaving":"PowerSaving"
+    "powersaving":"PowerSaving"
 }
 ```
 
@@ -213,12 +213,12 @@ GET http://localhost:4035/gotapi/airConditioner/operationpowersaving&serviceId=l
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airConditioner/operationpowersaving|
+|PUT|/gotapi/airConditioner/powersaving|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
-|節電動作設定|operationpowersaving|string|-|PowerSaving：節電動作中<br>Normal：通常動作中|
+|節電動作設定|powersaving|string|-|PowerSaving：節電動作中<br>Normal：通常動作中|
 
 ### レスポンス
 |Content-Type|形式|HTTPステータス|
@@ -231,12 +231,12 @@ GET http://localhost:4035/gotapi/airConditioner/operationpowersaving&serviceId=l
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airConditioner/operationpowersaving
+PUT  http://localhost:4035/gotapi/airConditioner/powersaving
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&operationpowersaving=PowerSaving|
+|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&powersaving=PowerSaving|
 
 ### レスポンスサンプル
 ```
@@ -259,7 +259,7 @@ PUT  http://localhost:4035/gotapi/airConditioner/operationpowersaving
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airConditioner/operationmodesetting|
+|GET|/gotapi/airConditioner/modesetting|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -273,11 +273,11 @@ PUT  http://localhost:4035/gotapi/airConditioner/operationpowersaving
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|運転モード設定|operationmodesetting|string|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
+|運転モード設定|modesetting|string|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airConditioner/operationmodesetting&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/modesetting&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -286,7 +286,7 @@ GET http://localhost:4035/gotapi/airConditioner/operationmodesetting&serviceId=l
     "product":"Device Connect Manager",
     "version":"x.x",
     "result":0,
-    "operationmodesetting":"PowerSaving"
+    "modesetting":"PowerSaving"
 }
 ```
 
@@ -302,12 +302,12 @@ GET http://localhost:4035/gotapi/airConditioner/operationmodesetting&serviceId=l
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airConditioner/operationmodesetting|
+|PUT|/gotapi/airConditioner/modesetting|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
-|運転モード設定|operationmodesetting|string|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
+|運転モード設定|modesetting|string|-|Automatic:自動<br>Cooling:冷房<br>Heating:暖房<br>Dehumidification:除湿<br>AirCirculator:送風<br>Other:その他|
 
 ### レスポンス
 |Content-Type|形式|HTTPステータス|
@@ -320,12 +320,12 @@ GET http://localhost:4035/gotapi/airConditioner/operationmodesetting&serviceId=l
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airConditioner/operationmodesetting
+PUT  http://localhost:4035/gotapi/airConditioner/modesetting
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&operationmodesetting=Automatic|
+|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&modesetting=Automatic|
 
 ### レスポンスサンプル
 ```
@@ -379,11 +379,11 @@ GET http://localhost:4035/gotapi/airConditioner/roomtemperature&serviceId=localh
 }
 ```
 
-## <a name="airConditioner_get_temperature_value">AirConditioner Get Temperature Value API
+## <a name="airConditioner_get_temperature_">AirConditioner Get Temperature  API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|AirConditioner Get Temperature Value API|2.0.0|同期I/F|
+|AirConditioner Get Temperature  API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの温度設定値を取得する。
@@ -391,7 +391,7 @@ GET http://localhost:4035/gotapi/airConditioner/roomtemperature&serviceId=localh
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airConditioner/temperaturevalue|
+|GET|/gotapi/airConditioner/temperature|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -405,11 +405,11 @@ GET http://localhost:4035/gotapi/airConditioner/roomtemperature&serviceId=localh
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|温度設定値|temperaturevalue|number|-|0〜50 (℃)|
+|温度設定値|temperature|number|-|0〜50 (℃)|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airConditioner/temperaturevalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/temperature&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -418,15 +418,15 @@ GET http://localhost:4035/gotapi/airConditioner/temperaturevalue&serviceId=local
     "product":"Device Connect Manager",
     "version":"x.x",
 	"result":0,
-    "temperaturevalue":24
+    "temperature":24
 }
 ```
 
-## <a name="airConditioner_set_temperature_value">AirConditioner Set Temperature Value API
+## <a name="airConditioner_set_temperature_">AirConditioner Set Temperature  API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|AirConditioner Set Temperature Value API|2.0.0|同期I/F|
+|AirConditioner Set Temperature  API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの温度設定値を設定する。
@@ -434,12 +434,12 @@ GET http://localhost:4035/gotapi/airConditioner/temperaturevalue&serviceId=local
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airConditioner/temperaturevalue|
+|PUT|/gotapi/airConditioner/temperature|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
-|温度設定値|temperaturevalue|number|-|0〜50 (℃)|
+|温度設定値|temperature|number|-|0〜50 (℃)|
 
 ### レスポンス
 |Content-Type|形式|HTTPステータス|
@@ -452,12 +452,12 @@ GET http://localhost:4035/gotapi/airConditioner/temperaturevalue&serviceId=local
 
 ## リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airConditioner/temperaturevalue
+PUT  http://localhost:4035/gotapi/airConditioner/temperature
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&temperaturevalue=24|
+|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&temperature=24|
 
 ### レスポンスサンプル
 ```
@@ -468,11 +468,11 @@ PUT  http://localhost:4035/gotapi/airConditioner/temperaturevalue
 }
 ```
 
-## <a name="airConditioner_get_air_flow_value">AirConditioner Get Air Flow Value API
+## <a name="airConditioner_get_air_flow_">AirConditioner Get Air Flow  API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|AirConditioner Get Air Flow Value API|2.0.0|同期I/F|
+|AirConditioner Get Air Flow  API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの風量設定値を取得する。
@@ -480,7 +480,7 @@ PUT  http://localhost:4035/gotapi/airConditioner/temperaturevalue
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|GET|/gotapi/airConditioner/airflowvalue|
+|GET|/gotapi/airConditioner/airflow|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
@@ -494,12 +494,12 @@ PUT  http://localhost:4035/gotapi/airConditioner/temperaturevalue
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |処理結果|result|number|-|0:正常応答<br>0以外:異常応答|
-|風量設定値|airflowvalue|number|-|0.0〜1.0|
+|風量設定値|airflow|number|-|0.0〜1.0|
 |風量自動モード設定|airflowauto|boolean|-|“true” : 自動モード有効<br>“false” : 自動モード無効|
 
 ### リクエストサンプル
 ```
-GET http://localhost:4035/gotapi/airConditioner/airflowvalue&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
+GET http://localhost:4035/gotapi/airConditioner/airflow&serviceId=localhost.deviceconnect.org&accessToken=xxxxx
 ```
 
 ### レスポンスサンプル
@@ -508,16 +508,16 @@ GET http://localhost:4035/gotapi/airConditioner/airflowvalue&serviceId=localhost
     "product":"Device Connect Manager",
     "version":"x.x",
     "result":0,
-    "airflowvalue":0.2,
+    "airflow":0.2,
     "airflowauto":true
 }
 ```
 
-## <a name="airConditioner_set_air_flow_value">AirConditioner Set Air Flow Value API
+## <a name="airConditioner_set_air_flow_">AirConditioner Set Air Flow  API
 
 |インターフェース名称|Version|種別|
 |:--|:--|:--|
-|AirConditioner Set Air Flow Value API|2.0.0|同期I/F|
+|AirConditioner Set Air Flow  API|2.0.0|同期I/F|
 
 ### 概要
 スマートデバイスの風量設定値を設定する。
@@ -525,12 +525,12 @@ GET http://localhost:4035/gotapi/airConditioner/airflowvalue&serviceId=localhost
 ### リクエスト
 |HTTPメソッド|URI|
 |:--|:--|
-|PUT|/gotapi/airConditioner/airflowvalue|
+|PUT|/gotapi/airConditioner/airflow|
 
 |論理名|物理名|データ型|省略|設定値|
 |:--|:--|:--|:--|:--|
 |サービスID|serviceId|string|-|取得対象デバイス|
-|風量設定値|airflowvalue|number|○(注1)|0.0〜1.0|
+|風量設定値|airflow|number|○(注1)|0.0〜1.0|
 |風量自動モード設定|airflowauto|boolean|○(注2)|“true” : 自動モード有効<br>“false” : 自動モード無効|
 ※(注1) 風量自動モード設定を"true"設定した時のみ省略可。<br>
 ※(注2) 省略時及びfalse設定時は、「風量設定値」が反映される。
@@ -546,12 +546,12 @@ GET http://localhost:4035/gotapi/airConditioner/airflowvalue&serviceId=localhost
 
 ### リクエストサンプル
 ```
-PUT  http://localhost:4035/gotapi/airConditioner/airflowvalue
+PUT  http://localhost:4035/gotapi/airConditioner/airflow
 ```
 
 |PUTデータ|
 |:--|
-|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&airflowvalue=0.2&airflowauto=true|
+|serviceId=localhost.deviceconnect.org&accessToken=xxxxx&airflow=0.2&airflowauto=true|
 
 ### レスポンスサンプル
 ```
@@ -587,9 +587,6 @@ PUT  http://localhost:4035/gotapi/airConditioner/airflowvalue
 |:--|:--|:--|
 |application/json|JSON|200|
 
-|Content-Type|形式|HTTPステータス|
-|:--|:--|:--|
-|application/json|JSON|200|
 
 <table>
   <tr>
