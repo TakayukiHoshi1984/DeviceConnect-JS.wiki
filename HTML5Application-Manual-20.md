@@ -6,7 +6,8 @@
 * HTML
 * JavaScript
 
-## 1.1. 構成
+## <a name="section1_1">1.1. 構成</a>
+アプリケーションは、スマートフォン内のローカルに起動しているHTTPサーバに問い合わせを行う事で、デバイスの情報取得や操作を行うことを可能にします。
 
 <div>
     <a href="./img_HTMLApplicationManual/diagram_javascript.png">
@@ -18,7 +19,7 @@
 # <a name="section2">2. 準備</a>
 本ドキュメントでは、Android版 Device Connect Managerを使用して、Device Connectシステムの動作確認を行います。<br>
 
-Android版 Device Connect Managerについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android)を参照して、インストールをおこなってください。
+Android版 Device Connect Managerについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android)を参照して、インストールを行ってください。
 
 # <a name="section3">3. Device Connect SDKのインポート</a>
 Device Connect SDKを使用するには、dconnectsdk-2.1.0.jsをインポートする必要があります。<br>
@@ -28,7 +29,7 @@ Device Connect SDKを使用するには、dconnectsdk-2.1.0.jsをインポート
 ```
 
 # <a name="section4">4. Device Connect Manager起動確認</a>
-Device Connect Managerを使用するには、最初に起動しているかを確認する必要があります。<br>
+Device Connect Managerを使用するには、最初に起動しているかを確認する必要があります。
 
 Device Connect Managerが起動確認を行うためには、以下の関数を使用します。
 
@@ -42,9 +43,9 @@ Device Connect Managerが起動確認を行うためには、以下の関数を�
 ```html
 <html>
 <head>
-    <title>Sample01</title>
+    <title>Sample</title>
     <meta name="viewport" content="width=device-width, user-scalable=no" />
-    <script src="dconnectsdk-2.0.0.js" type="text/javascript"></script>
+    <script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
     <script type="text/javascript">
         function getVersion() {
             dConnect.checkDeviceConnect(function(apiVersion) {
@@ -74,16 +75,31 @@ PCなどの外部にある端末からスマートフォンにインストール
 
 ```
 dConnect.setHost("[スマートフォンのIPアドレス]");
+
+dConnect.checkDeviceConnect(function(apiVersion) {
+        alert(apiVersion);
+    }, function(errorCode, errorMessage) {
+        switch (errorCode) {
+        case dConnect.constants.ErrorCode.ACCESS_FAILED:
+            alert("Requested to start Device Connect Manager.");
+            break;
+        default:
+            alert(errorMessage);
+            break;
+        }
+    });
+}
 ```
 
-スマートフォンのIPアドレスは、Device Connect Managerの設定画面で確認することができます。<br>
-この設定に表示されているIPアドレスを`dConnect.setHost()`に設定します。
+スマートフォンのIPアドレスは、Device Connect Managerの設定画面で確認することができます。
 
 <div>
     <a href="./img_HTMLApplicationManual/manager_settings_ip_address.png">
         <img src="./img_HTMLApplicationManual/manager_settings_ip_address.png" width="480">
     </a>
 </div>
+
+この設定に表示されているIPアドレスを`dConnect.setHost()`に設定します。
 
 Device Connect Managerの設定画面で`外部IPを許可`を有効にする必要があります。<br>
 `外部IPを許可`はデフォルトでは無効になっています。
@@ -112,7 +128,7 @@ activityが指定された場合には、起動確認用の画面が表示され
     </a>
 </div>
 
-serverが指定された場合には、起動確認用の画面を表示せずに起動を行います。
+serverが指定された場合には、起動確認用の画面を表示せずに起動を行います。<br>
 ただし、Device Connect Managerの設定において、`外部からの自動起動/終了`が無効になっている場合には、serverが指定されても起動確認画面が表示されます。
 
 # <a name="section6">6. アプリケーションの認可</a>
@@ -127,14 +143,17 @@ Device Connect Managerにアクセスするアプリケーションは、アプ�
 * `successCallback` : アプリケーション認可に成功通知を受け取るコールバック関数
 * `errorCallback` : アプリケーション認可に失敗通知を受け取るコールバック関数
 
+`dConnect.checkDeviceConnect()`は、アクセストークンが必要ありません。<br>
+この関数以外の`dConnect.get()`、`dConnect.put()`、`dConnect.post()`、`dConnect.delete()`などの関数にアクセスする場合に必要になります。
+
 ##### サンプル
 
 ```html
 <html>
 <head>
-    <title>authorization</title>
+    <title>Authorization</title>
     <meta name="viewport" content="width=device-width, user-scalable=no" />
-    <script src="dconnectsdk-2.0.0.js" type="text/javascript"></script>
+    <script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
     <script type="text/javascript">
         // accessTokenを格納する変数
         var accessToken = "";
@@ -182,6 +201,17 @@ Android版Device Connect Managerの場合には以下のような確認ダイア
 また、実際にサービスにアクセスを行う際に、第一引数scopesに渡すプロファイル一覧の中にないプロファイルの場合には、エラー(Out Of Scope)が返却されます。<br>
 アプリケーションで使用するすべてのプロファイルを指定する必要があります。
 
+Device Connect Managerの設定で、アプリケーション認可を無効にすることができます。<br>
+設定画面において、以下の部分のチェックを外して、Device Connect Managerを起動することで、アプリケーション認可は無視されます。
+<div>
+    <a href="./img_HTMLApplicationManual/manager_settings_local_oauth.png">
+        <img src="./img_HTMLApplicationManual/manager_settings_local_oauth.png" width="480">
+    </a>
+</div>
+
+アプリケーション認可が無効の状態では、リクエストにアクセストークンを付加しない状態でも操作することができます。<br>
+ただし、どのアプリケーションからも操作が可能になってしまうので、注意が必要になります。
+
 # <a name="section7">7. サービスの探索</a>
 
 Device Connect Managerと接続しているサービスの一覧を取得するためには、以下の関数を使用します。
@@ -200,7 +230,7 @@ Device Connect Managerと接続しているサービスの一覧を取得する�
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, user-scalable=no" />
-    <title>Sample03(ServiceDiscovery)</title>
+    <title>Service Discovery</title>
     <script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
     <script type="text/javascript">
         // accessTokenを格納する変数
@@ -255,6 +285,7 @@ Device Connect Managerと接続しているサービスの一覧を取得する�
 ```
 
 Service Discoveryによって、Device Connect Managerに接続しているサービスの一覧を取得することができます。<br>
+
 以下のようなレスポンスが返却されてきます。
 
 ```
@@ -304,7 +335,7 @@ Service Discoveryによって、Device Connect Managerに接続しているサ�
 ```
 
 servicesの配列にサービスが格納されています。<br>
-アプリケーションは、このサービスの情報からid(サービスID)を取得して、各サービスにアクセスします。
+アプリケーションは、このサービスの情報からid(サービスID)を取得して、各サービスを操作します。
 
 <div>
     <a href="./img_HTMLApplicationManual/sequence_service_discovery.png">
@@ -313,7 +344,7 @@ servicesの配列にサービスが格納されています。<br>
 </div>
 
 # <a name="section8">8. サービスの情報取得</a>
-サービスの詳細な情報を取得するために以下の関数を使用しまうs。
+サービスの詳細な情報を取得するために以下の関数を使用します。
 
 > dConnect.getSystemDeviceInfo(serviceId, accessToken, successCallback, errorCallback)
 >
@@ -323,7 +354,7 @@ servicesの配列にサービスが格納されています。<br>
 * `errorCallback` : サービス情報取得に失敗通知を受け取るコールバック関数
 
 serviceIdには、dConnect.discoverDevices(accessToken, successCallback, errorCallback)で取得したservicesに格納されているidを指定します。<br>
-一覧にない値を指定した場合には、アクセスできるデバイスが見つかりませんのでエラーを返却します。
+servicesに無いidを指定した場合には、アクセスできるデバイスが見つかりませんのでエラーを返却します。
 
 ##### サンプル
 
@@ -333,7 +364,7 @@ serviceIdには、dConnect.discoverDevices(accessToken, successCallback, errorCa
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, user-scalable=no" />
-    <title>Sample04(ServiceInformation)</title>
+    <title>Service Information</title>
     <script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
     <script type="text/javascript">
         // accessTokenを格納する変数
@@ -406,8 +437,45 @@ serviceIdには、dConnect.discoverDevices(accessToken, successCallback, errorCa
 </html>
 ```
 
+Service Informationによって、サービスが使用できるAPIのリストや接続状態を取得することができます。<br>
+
+以下のようなレスポンスが返却されてきます。
+
+```json
+{
+    "result": 0,
+    "product": "Device Connect Manager",
+    "version": "v2.1.0-release-20160928-278-gd9bc18f",
+    "connect": {},
+    "supports": [
+        "canvas",
+        "serviceInformation",
+        "echo",
+        "deviceOrientation",
+        "battery"
+    ],
+    "supportApis": {
+        "canvas": {
+            "swagger": "2.0",
+            "consumes": [
+                "application/x-www-form-urlencoded",
+                "multipart/form-data"
+            ],
+            "info": {
+                "description": "",
+                "title": "Canvas Profile",
+                "version": "2.0.0"
+            },
+            "paths": {
+            ...　省略 ...
+    }
+}
+```
+
+supportApisには、各APIの情報がswaggerのフォーマットで格納されています。<br>
+
 # <a name="section9">9. サービスの操作</a>
-Device Connect Javascript SDKでは、簡易的にget、put、post、deleteメソッドにアクセスするためのメソッドを用意しています。
+Device Connect Javascript SDKでは、簡易的にGET、PUT、POST、DELETEメソッドにアクセスするためのメソッドを用意しています。
 
 ## <a name="section9_1">9.1. dConnect.URIBuilder</a>
 Device Connect ManagerにアクセスするURIを作成するために以下のクラスを使用します。
@@ -423,10 +491,17 @@ var uri = builder.build();
 
 上記のプログラムを動作させた場合にはuriには、_http://localhost:4035/gotapi/battery/level?serviceId=xxxx&accessToken=xxxx_が格納されます。
 
-この値を`dConnect.get()`、 `dConnect.post()`、 `dConnect.put()`、 `dConnect.delete()`などの関数に渡して処理を行います。
+この値を`dConnect.get()`、 `dConnect.post()`、 `dConnect.put()`、 `dConnect.delete()`などの関数の第一引数に指定して使用します。
 
 Host名やポート番号は、`dConnect.setHost()`や`dConnect.setPort()`で設定した値が格納されます。<br>
 デフォルトでは、Host名はlocalhost、ポート番号は4035が格納されています。
+
+Device Connect Managerにアクセスするためには、アクセストークンが必要になります。<br>
+`dConnect.authorization()`で取得したアクセストークンを以下の関数で設定します。
+
+```
+builder.setAccessToken("アクセストークン")
+```
 
 ## <a name="section9_2">9.2. GET</a>
 Device Connect ManagerにGETメソッドの命令を行うために以下の関数を使用します。
@@ -434,7 +509,7 @@ Device Connect ManagerにGETメソッドの命令を行うために以下の関�
 > dConnect.get(uri, headers, successCallback, errorCallback)
 > 
 * `uri` : Device Connect APIへのURI
-* `headers` : 送信するヘッダー情報(省略する場合はundefineまたはnull)
+* `headers` : 送信するヘッダー情報 (省略する場合はundefineまたはnull)
 * `successCallback` : GET命令成功通知を受け取るコールバック関数
 * `errorCallback` : GET命令失敗通知を受け取るコールバック関数
 
@@ -531,8 +606,8 @@ Device Connect ManagerにPOSTメソッドの命令を行うために以下の関
 > dConnect.post(uri, headers, data, successCallback, errorCallback)
 > 
 * `uri` : Device Connect APIへのURI
-* `headers` : 送信するヘッダー情報(省略する場合はundefineまたはnull)
-* `data` : 送信するデータ(省略する場合はundefineまたはnull)
+* `headers` : 送信するヘッダー情報 (省略する場合はundefineまたはnull)
+* `data` : 送信するデータ (省略する場合はundefineまたはnull)
 * `successCallback` : POST命令成功通知を受け取るコールバック関数
 * `errorCallback` : POST命令失敗通知を受け取るコールバック関数
 
@@ -541,7 +616,7 @@ Device Connect ManagerにPOSTメソッドの命令を行うために以下の関
 
 ##### サンプル
 
-```
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -633,7 +708,7 @@ imgタグのsrcに撮影したURIを指定しますが、クロスドメイン�
 その問題を回避するために、imgタグにcrossorigin="anonymous"を追加します。<br>
 この属性を追加することで、imgタグの通信にオリジンが追加されるようになるためにクロスドメインが正常に動作するようになります。
 
-```
+```html
 <img src="[URI]" crossorigin="anonymous">
 ```
 
@@ -643,8 +718,8 @@ Device Connect ManagerにPUTメソッドの命令を行うために以下の関�
 > dConnect.put(uri, headers, data, successCallback, errorCallback)
 > 
 * `uri` : Device Connect APIへのURI
-* `headers` : 送信するヘッダー情報(省略する場合はundefineまたはnull)
-* `data` : 送信するデータ(省略する場合はundefineまたはnull)
+* `headers` : 送信するヘッダー情報 (省略する場合はundefineまたはnull)
+* `data` : 送信するデータ (省略する場合はundefineまたはnull)
 * `successCallback` : PUT命令成功通知を受け取るコールバック関数
 * `errorCallback` : PUT命令失敗通知を受け取るコールバック関数
 
@@ -658,7 +733,7 @@ Device Connect ManagerにDELETEメソッドの命令を行うために以下の�
 > dConnect.delete(uri, headers, successCallback, errorCallback)
 > 
 * `uri` : Device Connect APIへのURI
-* `headers` : 送信するヘッダー情報(省略する場合はundefineまたはnull)
+* `headers` : 送信するヘッダー情報 (省略する場合はundefineまたはnull)
 * `successCallback` : DELETE命令成功通知を受け取るコールバック関数
 * `errorCallback` : DELETE命令失敗通知を受け取るコールバック関数
 
@@ -843,14 +918,17 @@ WebSocketが接続されていてもサービスに対してイベントの登�
 ## <a name="section11">11. Device Connect Manager検証</a>
 Device Connect Managerがなりすましなどされていないか確認するために、検証を行います。
 
-検証を行うには、`dConnect.setAntiSpoofing()`にtureを設定した状態で、`dConnect.startManager()`を呼び出します。
+検証を行うには、`dConnect.setAntiSpoofing()`に`ture`を設定した状態で、`dConnect.startManager()`を呼び出します。<br>
+デフォルトでは`dConnect.setAntiSpoofing()`は`false`に設定されています。
 
 Device Connect SDKでは、`dConnect.startManager()`の中で、HMACのキーを生成し、Device Connect Managerの起動パラメータとして渡します。
 
-この状態で、`dConnect.get()`などの関数で、nonce(ワンタイムの値)を生成してDevice Connect Managerに命令を送信します。<br>
-レスポンスの中に、dConnect.startManagerで送信したHMACキーとnonceで作成したHMACが格納されてきます。<br>
-SDKは、同じようにHMACキーとnonceからHMACを生成し比較します。
-レスポンスに格納されているHMACと同じHMACが生成されれば、起動したDevice Connect Managerにアクセスしたことと判断します。
+この状態で、`dConnect.get()`などの関数内で、nonce(ワンタイムの値)を生成してDevice Connect Managerに命令を送信します。<br>
+
+Device Connect Managerからのレスポンスの中に、dConnect.startManagerで送信したHMACキーとnonceで作成したHMACが格納されてきます。
+
+SDKは、同じようにHMACキーとnonceからHMACを生成し比較します。<br>
+レスポンスに格納されているHMACと同じHMACが生成されれば、起動したDevice Connect Managerにアクセスしたことと判断します。<br>
 一致しない場合には、別のサーバからのレスポンスとして判別し、エラーを返却します。
 
 <div>
@@ -863,7 +941,7 @@ Device Connect Manager検証機能は、GotAPIの仕様ですので、詳しく�
 
 ##### サンプル
 
-```
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
