@@ -69,11 +69,13 @@ Device Connect Managerが起動確認を行うためには、以下の関数を�
 </html>
 ```
 
+apiVersionが取得できれば、Device Connect Managerが起動していることが確認できます。
+
 上記のプログラムでは、Device Connect Managerがインストールされているスマートフォン上のブラウザでしか動作しません。
 
 PCなどの外部にある端末からスマートフォンにインストールされているDevice Connect Managerにアクセスする場合には、以下のようなソースコードの修正が必要になります。
 
-```
+```javascript
 dConnect.setHost("[スマートフォンのIPアドレス]");
 
 dConnect.checkDeviceConnect(function(apiVersion) {
@@ -109,6 +111,7 @@ Device Connect Managerの設定画面で`外部IPを許可`を有効にする必
         <img src="./img_HTMLApplicationManual/manager_settings_external_ip.png" width="480">
     </a>
 </div>
+
 
 # <a name="section5">5. Device Connect Managerの起動</a>
 Device Connect Managerが起動していなかった時にアプリケーションからDevice Connect Managerを起動する必要があります。<br>
@@ -284,7 +287,7 @@ Device Connect Managerと接続しているサービスの一覧を取得する�
 </html>
 ```
 
-Service Discoveryによって、Device Connect Managerに接続しているサービスの一覧を取得することができます。<br>
+上記のようにdConnect.discoverDevices()を呼び出すことで、Device Connect Managerに接続しているサービスの一覧を取得することができます。<br>
 
 以下のようなレスポンスが返却されてきます。
 
@@ -335,6 +338,7 @@ Service Discoveryによって、Device Connect Managerに接続しているサ�
 ```
 
 servicesの配列にサービスが格納されています。<br>
+
 アプリケーションは、このサービスの情報からid(サービスID)を取得して、各サービスを操作します。
 
 <div>
@@ -342,6 +346,9 @@ servicesの配列にサービスが格納されています。<br>
         <img src="./img_HTMLApplicationManual/sequence_service_discovery.png" width="400">
     </a>
 </div>
+
+サービスの情報にあるonlineの状態は、サービスの接続状態を示しています。<br>
+onlineがfalseの場合には、サービスは接続されていませんので、操作することができません。
 
 # <a name="section8">8. サービスの情報取得</a>
 サービスの詳細な情報を取得するために以下の関数を使用します。
@@ -472,7 +479,8 @@ Service Informationによって、サービスが使用できるAPIのリスト�
 }
 ```
 
-supportApisには、各APIの情報がswaggerのフォーマットで格納されています。<br>
+supportApisには、各APIの情報がswagger2.0のフォーマットで情報が格納されています。<br>
+swaggerについては、[こちら](http://swagger.io/specification/)を参照してください。
 
 # <a name="section9">9. サービスの操作</a>
 Device Connect Javascript SDKでは、簡易的にGET、PUT、POST、DELETEメソッドにアクセスするためのメソッドを用意しています。
@@ -486,22 +494,31 @@ builder.setProfile("battery");
 builder.setAttribute("level");
 builder.setServiceId(service.id);
 builder.setAccessToken(accessToken);
+builder.addParameter("key", "value");
 var uri = builder.build();
 ```
 
-上記のプログラムを動作させた場合にはuriには、_http://localhost:4035/gotapi/battery/level?serviceId=xxxx&accessToken=xxxx_が格納されます。
+上記のプログラムを動作させた場合にはuriには、_http://localhost:4035/gotapi/battery/level?serviceId=xxxx&accessToken=xxxx&key=value_が格納されます。
 
 この値を`dConnect.get()`、 `dConnect.post()`、 `dConnect.put()`、 `dConnect.delete()`などの関数の第一引数に指定して使用します。
 
-Host名やポート番号は、`dConnect.setHost()`や`dConnect.setPort()`で設定した値が格納されます。<br>
-デフォルトでは、Host名はlocalhost、ポート番号は4035が格納されています。
+Host名やポート番号は、`dConnect.setHost()`や`dConnect.setPort()`で設定した値が格納されます。
 
-Device Connect Managerにアクセスするためには、アクセストークンが必要になります。<br>
+```
+dConnect.setHost("192.168.0.1");
+dConnect.setPort(8888);
+```
+
+デフォルトでは、Host名は`localhost`、ポート番号は`4035`が格納されています。<br>
+
+Device Connect Managerにアクセスするためには、パラメータにアクセストークンが必要になります。<br>
 `dConnect.authorization()`で取得したアクセストークンを以下の関数で設定します。
 
 ```
 builder.setAccessToken("アクセストークン")
 ```
+
+アクセストークンが付加されていなかったり、アクセストークンを取得時に指定していないAPIを指定した場合には、Device Connect Managerはエラーを返却します。
 
 ## <a name="section9_2">9.2. GET</a>
 Device Connect ManagerにGETメソッドの命令を行うために以下の関数を使用します。
@@ -761,6 +778,18 @@ WebSocketを接続する際には、`dConnect.authorization()`で取得したア
 
 第２引数のcallbackには、WebSocketの接続、切断、エラーなどが発生した時の状態通知を行います。<br>
 WebSocketが切断された場合には、イベントが停止しますので、再接続する場合にはイベントを登録し直す必要があります。
+
+```javascript
+dConnect.connectWebSocket(accessToken, function(eventCode, message) {
+    if (eventCode == 0) {
+        // オープン
+    } else if (eventCode == 1) {
+        // クローズ
+    } else {
+        // エラー
+    }
+});
+```
 
 ## <a name="section10_2">10.2. WebSocket切断</a>
 Device Connect Managerに接続しているWebSocketを切断するためには以下の関数を使用します。
