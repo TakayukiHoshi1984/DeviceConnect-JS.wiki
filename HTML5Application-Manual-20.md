@@ -167,10 +167,9 @@ Device Connect Managerにアクセスするアプリケーションは、アプ�
         // アクセストークンの発行を要求
         function authorization() {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                               "fileDescriptor", "file", "mediaPlayer",
-                               "mediastreamRecording", "notification", "phone", 
-                               "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
          
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -245,10 +244,9 @@ Device Connect Managerと接続しているサービスの一覧を取得する�
         // アクセストークンの発行を要求
         function authorization() {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                               "fileDescriptor", "file", "mediaPlayer",
-                               "mediastreamRecording", "notification", "phone", 
-                               "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
          
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -383,10 +381,9 @@ servicesに無いidを指定した場合には、アクセスできるデバイ�
         // アクセストークンの発行を要求
         function authorization(callback) {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                               "fileDescriptor", "file", "mediaPlayer",
-                               "mediastreamRecording", "notification", "phone", 
-                               "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
          
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -552,10 +549,9 @@ Device Connect ManagerにGETメソッドの命令を行うために以下の関�
         // アクセストークンの発行を要求
         function authorization(callback) {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                               "fileDescriptor", "file", "mediaPlayer",
-                               "mediastreamRecording", "notification", "phone", 
-                               "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
          
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -570,7 +566,7 @@ Device Connect ManagerにGETメソッドの命令を行うために以下の関�
          
         function searchServiceInternal(callback) {
             dConnect.discoverDevices(accessToken, function(json) {
-                // 名前がHostのデバイスプラグインを探す
+                // 名前がHostのプラグインを探す
                 for (var i = 0; i < json.services.length; i++) {
                     if (json.services[i].name.indexOf('Host') != -1) {
                         callback(json.services[i]);
@@ -651,10 +647,9 @@ Device Connect ManagerにPOSTメソッドの命令を行うために以下の関
         // アクセストークンの発行を要求
         function authorization(callback) {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                            "fileDescriptor", "file", "mediaPlayer",
-                            "mediastreamRecording", "notification", "phone", 
-                            "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
         
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -839,10 +834,9 @@ WebSocketが接続されていてもサービスに対してイベントの登�
         // アクセストークンの発行を要求
         function authorization(callback) {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                            "fileDescriptor", "file", "mediaPlayer",
-                            "mediastreamRecording", "notification", "phone", 
-                            "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
         
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
@@ -988,10 +982,9 @@ Device Connect Manager検証機能は、GotAPIの仕様ですので、詳しく�
         // アクセストークンの発行を要求
         function authorization(callback) {
             var scopes = Array("battery", "connect", "deviceorientation", 
-                            "fileDescriptor", "file", "mediaPlayer",
-                            "mediastreamRecording", "notification", "phone", 
-                            "proximity", "settings", "vibration",
-                                "serviceinformation", "servicediscovery");
+                               "file", "mediaPlayer", "mediastreamRecording",
+                               "notification", "phone", "proximity", "settings",
+                               "vibration", "serviceinformation", "servicediscovery");
         
             dConnect.authorization(scopes, myAppName,
                 function(clientId, newAccessToken) {
