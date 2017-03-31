@@ -6,6 +6,7 @@ Device Connect システムについては、[こちら](https://github.com/Devi
 
 # APIリファレンス
 Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/DeviceConnect/DeviceConnect-Spec/) に移動しました。<br>
+DeviceConnect-Spec の README.md に記載されている手順でドキュメントを出力してください。
 
 # 目次
 1. [[アプリケーション開発マニュアル|HTML5Application-Manual-20]]
