@@ -5,8 +5,7 @@ DeviceConnect-JS は、Device Connectシステムを使用したHTMLアプリケ
 Device Connect システムについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-Docs/wiki)を参照してください。
 
 # APIリファレンス
-Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/DeviceConnect/DeviceConnect-Spec/) に移動しました。<br>
-DeviceConnect-Spec の README.md に記載されている手順でドキュメントを出力してください。
+Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/TakayukiHoshi1984/DeviceConnect-Spec/wiki/Device-Connect-API-Reference) に移動しました。
 
 # 目次
 1. [[アプリケーション開発マニュアル|HTML5Application-Manual-20]]
