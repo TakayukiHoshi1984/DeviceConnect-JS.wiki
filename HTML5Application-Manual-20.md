@@ -22,10 +22,11 @@
 Android版 Device Connect Managerについては、[こちら](https://github.com/DeviceConnect/DeviceConnect-Android)を参照して、インストールを行ってください。
 
 # <a name="section3">3. Device Connect SDKのインポート</a>
-Device Connect SDKを使用するには、dconnectsdk-2.1.0.jsをインポートする必要があります。<br>
+Device Connect SDKを使用するには、dconnectsdk-x.x.x.jsをインポートする必要があります。<br>
+※最新版のSDKをインポートしてください。
 
 ```html
-<script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
+<script src="dconnectsdk-x.x.x.js" type="text/javascript"></script>
 ```
 
 # <a name="section4">4. Device Connect Manager起動確認</a>
@@ -45,7 +46,7 @@ Device Connect Managerが起動確認を行うためには、以下の関数を�
 <head>
     <title>Sample</title>
     <meta name="viewport" content="width=device-width, user-scalable=no" />
-    <script src="dconnectsdk-2.1.0.js" type="text/javascript"></script>
+    <script src="dconnectsdk-x.x.x.js" type="text/javascript"></script>
     <script type="text/javascript">
         function getVersion() {
             dConnect.checkDeviceConnect(function(apiVersion) {
@@ -802,8 +803,8 @@ Device Connect Managerに接続しているWebSocketを切断するためには�
 >
 * `uri` : イベントを登録するURI
 * `eventCallback ` : イベントの通知を受け取るコールバック関数
-* `successCallback ` : イベント登録成功時の通知を受けるコールバッック関数
-* `errorCallback ` : イベント登録失敗時の通知を受けるコールバッック関数
+* `successCallback ` : イベント登録成功時の通知を受けるコールバック関数
+* `errorCallback ` : イベント登録失敗時の通知を受けるコールバック関数
 
 WebSocketが接続されていてもサービスに対してイベントの登録を行わない限りイベントは配送されてきません。
 
@@ -813,8 +814,8 @@ WebSocketが接続されていてもサービスに対してイベントの登�
 > dConnect.removeEventListener(uri, successCallback, errorCallback)
 >
 * `uri` : イベントを解除するURI
-* `successCallback ` : イベント解除成功時の通知を受けるコールバッック関数
-* `errorCallback ` : イベント解除失敗時の通知を受けるコールバッック関数
+* `successCallback ` : イベント解除成功時の通知を受けるコールバック関数
+* `errorCallback ` : イベント解除失敗時の通知を受けるコールバック関数
 
 イベントの解除は、この関数以外でもWebSocketが切断された場合には、行われます。<br>
 
