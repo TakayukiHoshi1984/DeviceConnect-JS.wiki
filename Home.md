@@ -8,5 +8,5 @@ Device Connect システムについては、[こちら](https://github.com/Devi
 Device Connect API のリファレンスは、[DeviceConnect-Spec](https://github.com/TakayukiHoshi1984/DeviceConnect-Spec/wiki/Device-Connect-API-Reference) に移動しました。
 
 # 目次
-1. [[アプリケーション開発マニュアル|HTML5Application-Manual-20]]
+1. [[アプリケーション開発マニュアル|HTML5Application-Manual-30]]
 1. [[単体テスト動作マニュアル|dConnectSDKForJavascriptTest]]
