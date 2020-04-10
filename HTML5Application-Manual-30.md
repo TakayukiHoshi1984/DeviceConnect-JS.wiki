@@ -507,12 +507,18 @@ Device Connect ManagerにアクセスするURIを作成するために以下の�
 let params = {
   profile: 'battery',
   attribute: 'level',
-  serviceId: service.id,
-  key: 'value'
+  params: {
+    serviceId: service.id,
+    key: 'value'
+  }
 };
 ```
 
-上記のプログラムを動作させた場合にはuriには、_http://localhost:4035/gotapi/battery/level?serviceId=xxxx&accessToken=xxxx&key=value_が格納されます。
+
+上記のプログラムを動作させた場合にはuriには、 _http://localhost:4035/gotapi/battery/level?serviceId=xxxx&accessToken=xxxx&key=value_ が格納されます。
+
+リクエストパラメータはparamsオブジェクトの中にkey-value形式で指定していきます。
+HTTPメソッドがGET/DELETEの場合は、このオブジェクトはQuery形式のパラメータと認識され、POST/PUTの場合はFormDataオブジェクトと認識されます。
 
 この値を`sdk.get()`、 `sdk.post()`、 `sdk.put()`、 `sdk.delete()`などの関数の第一引数に指定して使用します。
 
